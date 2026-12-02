@@ -1,0 +1,47 @@
+[
+  {
+    "source": "OpenAlex",
+    "platform": "OpenAlex API",
+    "query": "title.search:cloud AND \"access control\" AND (security OR \"zero trust\" OR forensic),publication_year:2018-2026,has_abstract:true,type:article",
+    "date_run": "2026-12-02",
+    "hits": 92,
+    "fetched": 92,
+    "limits": "2018-2026, has_abstract:true, type:article"
+  },
+  {
+    "source": "OpenAlex",
+    "platform": "OpenAlex API",
+    "query": "title.search:\"shared responsibility\" AND cloud,publication_year:2018-2026,has_abstract:true,type:article",
+    "date_run": "2026-12-02",
+    "hits": 6,
+    "fetched": 6,
+    "limits": "2018-2026, has_abstract:true, type:article"
+  },
+  {
+    "source": "OpenAIRE",
+    "platform": "OpenAIRE Graph API",
+    "query": "title=\"cloud access control zero trust\" AND date=2018-01-01..2026-12-31",
+    "date_run": "2026-12-02",
+    "hits": 50,
+    "fetched": 50,
+    "limits": "2018-2026, publications"
+  },
+  {
+    "source": "OpenAIRE",
+    "platform": "OpenAIRE Graph API",
+    "query": "title=\"cloud shared responsibility security\" AND date=2018-01-01..2026-12-31",
+    "date_run": "2026-12-02",
+    "hits": 9,
+    "fetched": 9,
+    "limits": "2018-2026, publications"
+  },
+  {
+    "source": "arXiv",
+    "platform": "arXiv API",
+    "query": "(cat:cs.CR OR cat:cs.DC) AND (all:cloud AND all:\"access control\" AND (all:\"zero trust\" OR all:\"data security\" OR all:\"shared responsibility\" OR all:container))",
+    "date_run": "2026-12-02",
+    "hits": 31,
+    "fetched": 31,
+    "limits": "cs.CR, cs.DC"
+  }
+]

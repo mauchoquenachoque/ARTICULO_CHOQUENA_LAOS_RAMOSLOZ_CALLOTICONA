@@ -1,0 +1,30 @@
+flowchart TD
+  classDef box fill:#fff,stroke:#333,stroke-width:1px,color:#000;
+  A["Registros identificados en bases de datos (n = 188)<br/>OpenAlex: n = 98<br/>OpenAIRE: n = 59<br/>arXiv: n = 31"]
+  B["Registros eliminados antes del tamizaje:<br/>Duplicados: n = 25"]
+  C["Registros tamizados<br/>(n = 163)"]
+  D["Registros excluidos en tamizaje<br/>(n = 124)"]
+  E["Informes buscados para recuperación<br/>(n = 39)"]
+  F["Informes no recuperados<br/>(n = 19)"]
+  G["Informes evaluados para elegibilidad<br/>(n = 20)"]
+  H["Informes excluidos (n = 3)<br/>Fuera de alcance IaaS/PaaS/SaaS: n = 2<br/>Fuera de alcance y DOI no verificable: n = 1"]
+  I["Estudios y documentos incluidos en la revisión<br/>(n = 26: 17 científicos + 9 normativos)"]
+  O["Registros identificados por otros métodos:<br/>Organizaciones y sitios web (NIST, Microsoft): n = 9"]
+  P["Informes buscados para recuperación<br/>(n = 9)"]
+  Q["Informes no recuperados<br/>(n = 0)"]
+  R["Informes evaluados para elegibilidad<br/>(n = 9)"]
+  S["Informes excluidos<br/>(n = 0)"]
+  A --> B
+  A --> C
+  C --> D
+  C --> E
+  E --> F
+  E --> G
+  G --> H
+  G --> I
+  O --> P
+  P --> Q
+  P --> R
+  R --> S
+  R --> I
+  class A,B,C,D,E,F,G,H,I,O,P,Q,R,S box;

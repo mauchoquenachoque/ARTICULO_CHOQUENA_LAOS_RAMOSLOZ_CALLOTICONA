@@ -1,0 +1,5096 @@
+{
+  "date_run": "2026-12-02",
+  "query": "title.search:\"shared responsibility\" AND cloud,publication_year:2018-2026,has_abstract:true,type:article",
+  "url": "https://api.openalex.org/works?filter=title.search%3A%22shared%20responsibility%22%20AND%20cloud%2Cpublication_year%3A2018-2026%2Chas_abstract%3Atrue%2Ctype%3Aarticle&per-page=200&mailto=prisma.review@example.org",
+  "response": {
+    "meta": {
+      "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. The mailto parameter doesn't raise this limit. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+      "count": 6,
+      "db_response_time_ms": 33,
+      "page": 1,
+      "per_page": 200,
+      "groups_count": null,
+      "x_query": {
+        "oql": "get articles from 2018–2026 with (stemmed \"shared responsibility\" AND cloud) in the title where it has an abstract",
+        "x_new_oql": "get articles from 2018–2026 with (stemmed \"shared responsibility\" AND cloud) in the title where it has an abstract",
+        "oqo": {
+          "get_rows": "works",
+          "filter_rows": [
+            {
+              "column_id": "display_name.search",
+              "value": "\"shared responsibility\"",
+              "operator": "has"
+            },
+            {
+              "column_id": "display_name.search",
+              "value": "cloud",
+              "operator": "has"
+            },
+            {
+              "column_id": "has_abstract",
+              "value": true
+            },
+            {
+              "column_id": "publication_year",
+              "value": 2018,
+              "operator": ">="
+            },
+            {
+              "column_id": "publication_year",
+              "value": 2026,
+              "operator": "<="
+            },
+            {
+              "column_id": "type",
+              "value": "article"
+            }
+          ]
+        },
+        "url": "/works?filter=display_name.search:%22shared responsibility%22,display_name.search:cloud,has_abstract:true,publication_year:2018-2026,type:article&per_page=200",
+        "order": "best matches first",
+        "order_default": true
+      },
+      "cost_usd": 0.001
+    },
+    "results": [
+      {
+        "id": "https://openalex.org/W4407923536",
+        "doi": "https://doi.org/10.34218/ijitmis_16_01_026",
+        "title": "DEMYSTIFYING CLOUD SECURITY: UNDERSTANDING SHARED RESPONSIBILITY MODELS",
+        "display_name": "DEMYSTIFYING CLOUD SECURITY: UNDERSTANDING SHARED RESPONSIBILITY MODELS",
+        "alternate_titles": [],
+        "relevance_score": 23.787525,
+        "publication_year": 2025,
+        "publication_date": "2025-02-24",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W4407923536",
+          "doi": "https://doi.org/10.34218/ijitmis_16_01_026"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.34218/ijitmis_16_01_026",
+          "doi": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "pdf_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "source": {
+            "id": "https://openalex.org/S4210188035",
+            "display_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+            "issn_l": "0976-6405",
+            "issn": [
+              "0976-6405",
+              "0976-6413"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W4407923536"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref"
+        ],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "https://openalex.org/A5116406986",
+              "display_name": "Prakash Reddy Vanga",
+              "type": null,
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "contributor_roles": [],
+            "raw_author_name": "Prakash Reddy Vanga",
+            "raw_affiliation_strings": [
+              "Sriven Technologies LLC , USA"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Sriven Technologies LLC , USA",
+                "institution_ids": []
+              }
+            ]
+          }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 0,
+        "institutions_distinct_count": 0,
+        "corresponding_author_ids": [
+          "https://openalex.org/A5116406986"
+        ],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0.3826,
+        "is_authors_truncated": false,
+        "has_fulltext": true,
+        "cited_by_count": 1,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0.57382287,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": {
+          "min": 69,
+          "max": 79
+        },
+        "biblio": {
+          "volume": "16",
+          "issue": "1",
+          "first_page": "347",
+          "last_page": "357"
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T11614",
+          "display_name": "Cloud Data Security Solutions",
+          "score": 0.9800000190734863,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T11614",
+            "display_name": "Cloud Data Security Solutions",
+            "score": 0.9800000190734863,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.014100000262260437,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10734",
+            "display_name": "Information and Cyber Security",
+            "score": 0.002099999925121665,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/cloud-security",
+            "display_name": "cloud security",
+            "score": 1
+          },
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.9950000047683716
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-service-providers",
+            "display_name": "cloud service providers",
+            "score": 0.8149999976158142
+          },
+          {
+            "id": "https://openalex.org/keywords/infrastructure-as-a-service",
+            "display_name": "Infrastructure as a Service",
+            "score": 0.8740000128746033
+          },
+          {
+            "id": "https://openalex.org/keywords/platform-as-a-service",
+            "display_name": "Platform as a Service",
+            "score": 1
+          },
+          {
+            "id": "https://openalex.org/keywords/software-as-a-service",
+            "display_name": "software as a service",
+            "score": 1
+          },
+          {
+            "id": "https://openalex.org/keywords/security-boundaries",
+            "display_name": "security boundaries",
+            "score": 0.7540000081062317
+          },
+          {
+            "id": "https://openalex.org/keywords/security-controls",
+            "display_name": "security countermeasures",
+            "score": 0.8820000290870667
+          },
+          {
+            "id": "https://openalex.org/keywords/security-audit",
+            "display_name": "security audit",
+            "score": 0.8420000076293945
+          },
+          {
+            "id": "https://openalex.org/keywords/security-documentation",
+            "display_name": "security documentation",
+            "score": 0.7059999704360962
+          },
+          {
+            "id": "https://openalex.org/keywords/security-training",
+            "display_name": "security training",
+            "score": 0.6259999871253967
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.6513468027114868
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.43791574239730835
+          },
+          {
+            "id": "https://openalex.org/C184842701",
+            "wikidata": "https://www.wikidata.org/wiki/Q370563",
+            "display_name": "Cloud computing security",
+            "level": 3,
+            "score": 0.42836347222328186
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.42755380272865295
+          },
+          {
+            "id": "https://openalex.org/C144133560",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.3539152145385742
+          },
+          {
+            "id": "https://openalex.org/C111919701",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.05239367485046387
+          }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+          {
+            "id": "doi:10.34218/ijitmis_16_01_026",
+            "doi": "https://doi.org/10.34218/ijitmis_16_01_026",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+            "pdf_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+            "source": {
+              "id": "https://openalex.org/S4210188035",
+              "display_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+              "issn_l": "0976-6405",
+              "issn": [
+                "0976-6405",
+                "0976-6413"
+              ],
+              "is_oa": true,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+            "raw_type": "journal-article"
+          }
+        ],
+        "best_oa_location": {
+          "id": "doi:10.34218/ijitmis_16_01_026",
+          "doi": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "pdf_url": "https://doi.org/10.34218/ijitmis_16_01_026",
+          "source": {
+            "id": "https://openalex.org/S4210188035",
+            "display_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+            "issn_l": "0976-6405",
+            "issn": [
+              "0976-6405",
+              "0976-6413"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+          "raw_type": "journal-article"
+        },
+        "sustainable_development_goals": [
+          {
+            "id": "https://metadata.un.org/sdg/16",
+            "score": 0.47620001435279846,
+            "display_name": "Peace, justice, and strong institutions"
+          }
+        ],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": true,
+          "grobid_xml": true
+        },
+        "content_urls": {
+          "pdf": "https://content.openalex.org/works/W4407923536.pdf",
+          "grobid_xml": "https://content.openalex.org/works/W4407923536.grobid-xml"
+        },
+        "referenced_works_count": 0,
+        "referenced_works": [],
+        "related_works": [
+          "https://openalex.org/W2518161860",
+          "https://openalex.org/W4200058614",
+          "https://openalex.org/W2917741518",
+          "https://openalex.org/W3043828724",
+          "https://openalex.org/W3142196852",
+          "https://openalex.org/W4406553688",
+          "https://openalex.org/W2327358571",
+          "https://openalex.org/W2939393448",
+          "https://openalex.org/W2601702277",
+          "https://openalex.org/W2625855165"
+        ],
+        "abstract_inverted_index": {
+          "This": [
+            0
+          ],
+          "comprehensive": [
+            1,
+            140
+          ],
+          "article": [
+            2,
+            59,
+            93,
+            131
+          ],
+          "explores": [
+            3
+          ],
+          "the": [
+            4,
+            11,
+            14,
+            62,
+            76,
+            92,
+            107,
+            114,
+            121,
+            133,
+            149
+          ],
+          "critical": [
+            5
+          ],
+          "aspects": [
+            6
+          ],
+          "of": [
+            7,
+            13,
+            65,
+            81,
+            86,
+            110,
+            116,
+            123,
+            135,
+            151
+          ],
+          "cloud": [
+            8,
+            23,
+            38,
+            82,
+            103,
+            111,
+            118
+          ],
+          "security": [
+            9,
+            20,
+            34,
+            72,
+            100,
+            112,
+            137,
+            145,
+            159
+          ],
+          "through": [
+            10
+          ],
+          "lens": [
+            12
+          ],
+          "shared": [
+            15,
+            66
+          ],
+          "responsibility": [
+            16
+          ],
+          "model,": [
+            17
+          ],
+          "which": [
+            18
+          ],
+          "defines": [
+            19
+          ],
+          "obligations": [
+            21
+          ],
+          "between": [
+            22,
+            126
+          ],
+          "service": [
+            24,
+            39
+          ],
+          "providers": [
+            25,
+            127
+          ],
+          "and": [
+            26,
+            52,
+            79,
+            89,
+            120,
+            128,
+            142,
+            154
+          ],
+          "their": [
+            27
+          ],
+          "customers.": [
+            28,
+            129
+          ],
+          "It": [
+            29,
+            105
+          ],
+          "examines": [
+            30
+          ],
+          "how": [
+            31
+          ],
+          "organizations": [
+            32
+          ],
+          "navigate": [
+            33
+          ],
+          "responsibilities": [
+            35
+          ],
+          "across": [
+            36
+          ],
+          "different": [
+            37
+          ],
+          "models,": [
+            40
+          ],
+          "including": [
+            41
+          ],
+          "Infrastructure": [
+            42
+          ],
+          "as": [
+            43,
+            48,
+            54
+          ],
+          "a": [
+            44,
+            49,
+            55
+          ],
+          "Service": [
+            45,
+            50,
+            56
+          ],
+          "(IaaS),": [
+            46
+          ],
+          "Platform": [
+            47
+          ],
+          "(PaaS),": [
+            51
+          ],
+          "Software": [
+            53
+          ],
+          "(SaaS).": [
+            57
+          ],
+          "The": [
+            58,
+            130
+          ],
+          "delves": [
+            60
+          ],
+          "into": [
+            61
+          ],
+          "foundational": [
+            63
+          ],
+          "elements": [
+            64
+          ],
+          "responsibility,": [
+            67
+          ],
+          "drawing": [
+            68
+          ],
+          "parallels": [
+            69
+          ],
+          "with": [
+            70
+          ],
+          "traditional": [
+            71
+          ],
+          "models": [
+            73
+          ],
+          "while": [
+            74,
+            147
+          ],
+          "highlighting": [
+            75,
+            148
+          ],
+          "unique": [
+            77
+          ],
+          "challenges": [
+            78
+          ],
+          "requirements": [
+            80
+          ],
+          "environments.": [
+            83
+          ],
+          "Through": [
+            84
+          ],
+          "analysis": [
+            85
+          ],
+          "industry": [
+            87
+          ],
+          "reports": [
+            88
+          ],
+          "expert": [
+            90
+          ],
+          "recommendations,": [
+            91
+          ],
+          "outlines": [
+            94
+          ],
+          "best": [
+            95
+          ],
+          "practices": [
+            96
+          ],
+          "for": [
+            97
+          ],
+          "implementing": [
+            98,
+            143
+          ],
+          "effective": [
+            99
+          ],
+          "measures": [
+            101
+          ],
+          "in": [
+            102,
+            156
+          ],
+          "deployments.": [
+            104
+          ],
+          "addresses": [
+            106
+          ],
+          "evolving": [
+            108
+          ],
+          "nature": [
+            109
+          ],
+          "paradigms,": [
+            113
+          ],
+          "complexity": [
+            115
+          ],
+          "modern": [
+            117
+          ],
+          "environments,": [
+            119
+          ],
+          "importance": [
+            122
+          ],
+          "clear": [
+            124
+          ],
+          "communication": [
+            125
+          ],
+          "emphasizes": [
+            132
+          ],
+          "significance": [
+            134
+          ],
+          "understanding": [
+            136
+          ],
+          "boundaries,": [
+            138
+          ],
+          "maintaining": [
+            139,
+            157
+          ],
+          "documentation,": [
+            141
+          ],
+          "robust": [
+            144
+          ],
+          "controls": [
+            146
+          ],
+          "role": [
+            150
+          ],
+          "regular": [
+            152
+          ],
+          "audits": [
+            153
+          ],
+          "training": [
+            155
+          ],
+          "strong": [
+            158
+          ],
+          "postures.": [
+            160
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4407923536",
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 1
+          }
+        ],
+        "updated_date": "2026-11-29T10:15:13.290424",
+        "created_date": "2025-02-26T00:00:00"
+      },
+      {
+        "id": "https://openalex.org/W4414271577",
+        "doi": "https://doi.org/10.17705/1jais.00946",
+        "title": "An Empirical Investigation of Cloud Computing and Environmental Performance of Nations: Implications for Shared Responsibility in Cloud Computing",
+        "display_name": "An Empirical Investigation of Cloud Computing and Environmental Performance of Nations: Implications for Shared Responsibility in Cloud Computing",
+        "alternate_titles": [],
+        "relevance_score": 22.352205,
+        "publication_year": 2025,
+        "publication_date": "2025-01-01",
+        "publication_date_precision": "year",
+        "ids": {
+          "openalex": "https://openalex.org/W4414271577",
+          "doi": "https://doi.org/10.17705/1jais.00946"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.17705/1jais.00946",
+          "doi": "https://doi.org/10.17705/1jais.00946",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.17705/1jais.00946",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S30879505",
+            "display_name": "Journal of the Association for Information Systems",
+            "issn_l": "1536-9323",
+            "issn": [
+              "1536-9323"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "abdc-a-star",
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "fnege-1",
+              "jufo-3",
+              "norway-2",
+              "poland-140",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310321080",
+            "host_organization_name": "Association for Information Systems",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321080"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Information Systems"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of the Association for Information Systems",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W4414271577"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref"
+        ],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "green",
+          "oa_url": "https://aisel.aisnet.org/context/jais/article/2278/viewcontent/0359_Kim_to_journal_MB.pdf",
+          "any_repository_has_fulltext": true
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "https://openalex.org/A5020487480",
+              "display_name": "Jooho Kim",
+              "type": null,
+              "orcid": "https://orcid.org/0000-0002-0395-5107",
+              "observed_orcids": [
+                "https://orcid.org/0000-0002-0395-5107"
+              ]
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [
+              {
+                "id": "https://openalex.org/I141810926",
+                "display_name": "Baruch College",
+                "ror": "https://ror.org/023qavy03",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "https://openalex.org/I141810926"
+                ]
+              },
+              {
+                "id": "https://openalex.org/I174216632",
+                "display_name": "City University of New York",
+                "ror": "https://ror.org/00453a208",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "https://openalex.org/I174216632"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "Jooho Kim",
+            "raw_affiliation_strings": [
+              "Baruch College, City University of New York"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Baruch College, City University of New York",
+                "institution_ids": [
+                  "https://openalex.org/I141810926",
+                  "https://openalex.org/I174216632"
+                ]
+              }
+            ]
+          },
+          {
+            "author_position": "middle",
+            "author": {
+              "id": "https://openalex.org/A5100625766",
+              "display_name": "Jiyong Park",
+              "type": null,
+              "orcid": "https://orcid.org/0000-0003-4444-7261",
+              "observed_orcids": [
+                "https://orcid.org/0000-0003-4444-7261"
+              ]
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [
+              {
+                "id": "https://openalex.org/I165733156",
+                "display_name": "University of Georgia",
+                "ror": "https://ror.org/00te3t702",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "https://openalex.org/I165733156"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "Jiyong Park",
+            "raw_affiliation_strings": [
+              "University of Georgia"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "University of Georgia",
+                "institution_ids": [
+                  "https://openalex.org/I165733156"
+                ]
+              }
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "https://openalex.org/A5006245814",
+              "display_name": "Jason Dedrick",
+              "type": null,
+              "orcid": "https://orcid.org/0000-0002-8857-4054",
+              "observed_orcids": [
+                "https://orcid.org/0000-0002-8857-4054"
+              ]
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [
+              {
+                "id": "https://openalex.org/I70983195",
+                "display_name": "Syracuse University",
+                "ror": "https://ror.org/025r5qe02",
+                "country_code": "US",
+                "type": "education",
+                "lineage": [
+                  "https://openalex.org/I70983195"
+                ]
+              }
+            ],
+            "countries": [
+              "US"
+            ],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "Jason Dedrick",
+            "raw_affiliation_strings": [
+              "Syracuse University"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Syracuse University",
+                "institution_ids": [
+                  "https://openalex.org/I70983195"
+                ]
+              }
+            ]
+          }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 1,
+        "institutions_distinct_count": 4,
+        "corresponding_author_ids": [],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 1.3393,
+        "is_authors_truncated": false,
+        "has_fulltext": false,
+        "cited_by_count": 8,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0.77945909,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": {
+          "min": 94,
+          "max": 95
+        },
+        "biblio": {
+          "volume": "26",
+          "issue": "5",
+          "first_page": "1239",
+          "last_page": "1267"
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T12238",
+          "display_name": "Green IT and Sustainability",
+          "score": 0.9984999895095825,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2208",
+            "display_name": "Electrical and Electronic Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T12238",
+            "display_name": "Green IT and Sustainability",
+            "score": 0.9984999895095825,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2208",
+              "display_name": "Electrical and Electronic Engineering"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/22",
+              "display_name": "Engineering"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.0006000000284984708,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10438",
+            "display_name": "Energy, Environment, Economic Growth",
+            "score": 0.00009999999747378752,
+            "subfield": {
+              "id": "https://openalex.org/subfields/2002",
+              "display_name": "Economics and Econometrics"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/20",
+              "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/2",
+              "display_name": "Social Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/cloud-computing",
+            "display_name": "cloud computing",
+            "score": 0.9869999885559082
+          },
+          {
+            "id": "https://openalex.org/keywords/environmental-performance",
+            "display_name": "environmental performance",
+            "score": 0.7919999957084656
+          },
+          {
+            "id": "https://openalex.org/keywords/co2-emissions",
+            "display_name": "CO2 emissions",
+            "score": 0.9480000138282776
+          },
+          {
+            "id": "https://openalex.org/keywords/energy-intensity",
+            "display_name": "energy intensity",
+            "score": 0.9070000052452087
+          },
+          {
+            "id": "https://openalex.org/keywords/data-centers",
+            "display_name": "data centers",
+            "score": 0.7229999899864197
+          },
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.6589999794960022
+          },
+          {
+            "id": "https://openalex.org/keywords/accountability",
+            "display_name": "accountability",
+            "score": 0.843999981880188
+          },
+          {
+            "id": "https://openalex.org/keywords/transboundary-pollution",
+            "display_name": "transboundary pollution",
+            "score": 0.5720000267028809
+          },
+          {
+            "id": "https://openalex.org/keywords/geographic-proximity",
+            "display_name": "geographic proximity",
+            "score": 0.5059999823570251
+          },
+          {
+            "id": "https://openalex.org/keywords/digital-responsibility",
+            "display_name": "digital responsibility",
+            "score": 0.4169999957084656
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.9373000264167786
+          },
+          {
+            "id": "https://openalex.org/C2776007630",
+            "wikidata": "https://www.wikidata.org/wiki/Q2798912",
+            "display_name": "Accountability",
+            "level": 2,
+            "score": 0.5896000266075134
+          },
+          {
+            "id": "https://openalex.org/C184842701",
+            "wikidata": "https://www.wikidata.org/wiki/Q370563",
+            "display_name": "Cloud computing security",
+            "level": 3,
+            "score": 0.4738999903202057
+          },
+          {
+            "id": "https://openalex.org/C134560507",
+            "wikidata": "https://www.wikidata.org/wiki/Q753291",
+            "display_name": "Environmental economics",
+            "level": 1,
+            "score": 0.44359999895095825
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4180999994277954
+          },
+          {
+            "id": "https://openalex.org/C2780378061",
+            "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+            "display_name": "Service (business)",
+            "level": 2,
+            "score": 0.41440001130104065
+          },
+          {
+            "id": "https://openalex.org/C144133560",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.40470001101493835
+          },
+          {
+            "id": "https://openalex.org/C116537",
+            "wikidata": "https://www.wikidata.org/wiki/Q2169973",
+            "display_name": "Service provider",
+            "level": 3,
+            "score": 0.4011000096797943
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.3483999967575073
+          },
+          {
+            "id": "https://openalex.org/C85106507",
+            "wikidata": "https://www.wikidata.org/wiki/Q1188445",
+            "display_name": "Utility computing",
+            "level": 4,
+            "score": 0.32190001010894775
+          },
+          {
+            "id": "https://openalex.org/C120115606",
+            "wikidata": "https://www.wikidata.org/wiki/Q5135723",
+            "display_name": "Cloud testing",
+            "level": 4,
+            "score": 0.31940001249313354
+          },
+          {
+            "id": "https://openalex.org/C97300177",
+            "wikidata": "https://www.wikidata.org/wiki/Q1994744",
+            "display_name": "Data as a service",
+            "level": 3,
+            "score": 0.29809999465942383
+          },
+          {
+            "id": "https://openalex.org/C75027835",
+            "wikidata": "https://www.wikidata.org/wiki/Q1064746",
+            "display_name": "Green computing",
+            "level": 3,
+            "score": 0.29030001163482666
+          },
+          {
+            "id": "https://openalex.org/C172497479",
+            "wikidata": "https://www.wikidata.org/wiki/Q302208",
+            "display_name": "Capital expenditure",
+            "level": 2,
+            "score": 0.288100004196167
+          },
+          {
+            "id": "https://openalex.org/C2909468537",
+            "wikidata": "https://www.wikidata.org/wiki/Q58734",
+            "display_name": "Environmental pollution",
+            "level": 2,
+            "score": 0.28690001368522644
+          },
+          {
+            "id": "https://openalex.org/C2780110086",
+            "wikidata": "https://www.wikidata.org/wiki/Q161837",
+            "display_name": "Public service",
+            "level": 2,
+            "score": 0.26980000734329224
+          }
+        ],
+        "mesh": [],
+        "locations_count": 3,
+        "locations": [
+          {
+            "id": "doi:10.17705/1jais.00946",
+            "doi": "https://doi.org/10.17705/1jais.00946",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.17705/1jais.00946",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S30879505",
+              "display_name": "Journal of the Association for Information Systems",
+              "issn_l": "1536-9323",
+              "issn": [
+                "1536-9323"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "abdc-a-star",
+                "anvur-scientific",
+                "cwts-core",
+                "dongbi-a",
+                "fnege-1",
+                "jufo-3",
+                "norway-2",
+                "poland-140",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310321080",
+              "host_organization_name": "Association for Information Systems",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310321080"
+              ],
+              "host_organization_lineage_names": [
+                "Association for Information Systems"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of the Association for Information Systems",
+            "raw_type": "journal-article"
+          },
+          {
+            "id": "pmh:oai:aisel.aisnet.org:jais-2278",
+            "doi": null,
+            "is_oa": true,
+            "landing_page_url": "https://aisel.aisnet.org/jais/vol26/iss5/9",
+            "pdf_url": "https://aisel.aisnet.org/context/jais/article/2278/viewcontent/0359_Kim_to_journal_MB.pdf",
+            "source": {
+              "id": "https://openalex.org/S7407122630",
+              "display_name": "AIS Electronic Library (AISeL)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/P4310321080",
+              "host_organization_name": "Association for Information Systems",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310321080"
+              ],
+              "host_organization_lineage_names": [
+                "Association for Information Systems"
+              ],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "submittedVersion",
+            "is_accepted": false,
+            "is_published": false,
+            "raw_source_name": "Journal of the Association for Information Systems",
+            "raw_type": "text"
+          },
+          {
+            "id": "pmh:oai:aisel.aisnet.org:jais_preprints-1189",
+            "doi": null,
+            "is_oa": false,
+            "landing_page_url": "https://aisel.aisnet.org/jais_preprints/193",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S7407122630",
+              "display_name": "AIS Electronic Library (AISeL)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/P4310321080",
+              "host_organization_name": "Association for Information Systems",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310321080"
+              ],
+              "host_organization_lineage_names": [
+                "Association for Information Systems"
+              ],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "submittedVersion",
+            "is_accepted": false,
+            "is_published": false,
+            "raw_source_name": "JAIS Preprints (Forthcoming)",
+            "raw_type": "text"
+          }
+        ],
+        "best_oa_location": {
+          "id": "pmh:oai:aisel.aisnet.org:jais-2278",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://aisel.aisnet.org/jais/vol26/iss5/9",
+          "pdf_url": "https://aisel.aisnet.org/context/jais/article/2278/viewcontent/0359_Kim_to_journal_MB.pdf",
+          "source": {
+            "id": "https://openalex.org/S7407122630",
+            "display_name": "AIS Electronic Library (AISeL)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310321080",
+            "host_organization_name": "Association for Information Systems",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321080"
+            ],
+            "host_organization_lineage_names": [
+              "Association for Information Systems"
+            ],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Journal of the Association for Information Systems",
+          "raw_type": "text"
+        },
+        "sustainable_development_goals": [
+          {
+            "id": "https://metadata.un.org/sdg/13",
+            "score": 0.9786999821662903,
+            "display_name": "Climate action"
+          }
+        ],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": false,
+          "grobid_xml": false
+        },
+        "content_urls": null,
+        "referenced_works_count": 0,
+        "referenced_works": [],
+        "related_works": [
+          "https://openalex.org/W7000916527",
+          "https://openalex.org/W7001208751",
+          "https://openalex.org/W3185062962",
+          "https://openalex.org/W4377121620",
+          "https://openalex.org/W4210572958",
+          "https://openalex.org/W7135396705",
+          "https://openalex.org/W4396951789",
+          "https://openalex.org/W7165116758",
+          "https://openalex.org/W2585933695",
+          "https://openalex.org/W4405211330"
+        ],
+        "abstract_inverted_index": {
+          "51": [
+            97
+          ],
+          "1995": [
+            100
+          ],
+          "Cloud": [
+            0
+          ],
+          "computing": [
+            1,
+            50,
+            60,
+            215,
+            242
+          ],
+          "separates": [
+            2
+          ],
+          "service": [
+            3,
+            94,
+            189,
+            233
+          ],
+          "users": [
+            4
+          ],
+          "from": [
+            5,
+            48,
+            99,
+            142,
+            155
+          ],
+          "carbon": [
+            6,
+            65,
+            140,
+            171
+          ],
+          "emission": [
+            7
+          ],
+          "sources,": [
+            8
+          ],
+          "obscuring": [
+            9
+          ],
+          "IT’s": [
+            10
+          ],
+          "ecological": [
+            11
+          ],
+          "responsibility": [
+            12,
+            21,
+            227,
+            243
+          ],
+          "across": [
+            13
+          ],
+          "national": [
+            14
+          ],
+          "boundaries.": [
+            15
+          ],
+          "This": [
+            16
+          ],
+          "study": [
+            17
+          ],
+          "dissects": [
+            18
+          ],
+          "the": [
+            19,
+            37,
+            53,
+            62,
+            125,
+            134,
+            143,
+            197,
+            218,
+            238
+          ],
+          "digital": [
+            20
+          ],
+          "of": [
+            22,
+            45,
+            67,
+            112,
+            128,
+            136,
+            200,
+            220
+          ],
+          "cloud": [
+            23,
+            49,
+            59,
+            73,
+            110,
+            115,
+            122,
+            156,
+            162,
+            188,
+            201,
+            214,
+            241
+          ],
+          "computing,": [
+            24
+          ],
+          "with": [
+            25,
+            104
+          ],
+          "a": [
+            26,
+            225
+          ],
+          "focus": [
+            27
+          ],
+          "on": [
+            28,
+            36,
+            88,
+            106,
+            204,
+            240
+          ],
+          "obligations": [
+            29,
+            195
+          ],
+          "and": [
+            30,
+            43,
+            51,
+            64,
+            70,
+            92,
+            139,
+            170,
+            191,
+            235,
+            244
+          ],
+          "accountability,": [
+            31
+          ],
+          "to": [
+            32,
+            101,
+            109,
+            153,
+            216
+          ],
+          "address": [
+            33
+          ],
+          "its": [
+            34
+          ],
+          "impact": [
+            35
+          ],
+          "environment.": [
+            38
+          ],
+          "To": [
+            39
+          ],
+          "identify": [
+            40
+          ],
+          "direct": [
+            41
+          ],
+          "emitters": [
+            42
+          ],
+          "beneficiaries": [
+            44
+          ],
+          "pollution": [
+            46,
+            160
+          ],
+          "resulting": [
+            47
+          ],
+          "define": [
+            52
+          ],
+          "associated": [
+            54
+          ],
+          "obligations,": [
+            55
+          ],
+          "we": [
+            56,
+            208
+          ],
+          "estimate": [
+            57
+          ],
+          "how": [
+            58
+          ],
+          "alters": [
+            61
+          ],
+          "energy": [
+            63,
+            138,
+            169
+          ],
+          "intensities": [
+            66,
+            141,
+            172
+          ],
+          "IT": [
+            68,
+            89,
+            93,
+            130,
+            144,
+            175
+          ],
+          "capital": [
+            69,
+            90,
+            145
+          ],
+          "services": [
+            71,
+            131,
+            157
+          ],
+          "in": [
+            72,
+            82,
+            121,
+            161,
+            173,
+            213
+          ],
+          "region": [
+            74,
+            123,
+            163
+          ],
+          "countries": [
+            75,
+            98,
+            151,
+            193
+          ],
+          "hosting": [
+            76,
+            190
+          ],
+          "data": [
+            77,
+            87,
+            105
+          ],
+          "centers,": [
+            78
+          ],
+          "as": [
+            79,
+            81,
+            165
+          ],
+          "well": [
+            80
+          ],
+          "neighboring": [
+            83,
+            150
+          ],
+          "countries.": [
+            84
+          ],
+          "Using": [
+            85
+          ],
+          "country-level": [
+            86
+          ],
+          "stock": [
+            91
+          ],
+          "expenditures": [
+            95
+          ],
+          "for": [
+            96,
+            196,
+            211,
+            247
+          ],
+          "2016,": [
+            102
+          ],
+          "combined": [
+            103
+          ],
+          "geographical": [
+            107
+          ],
+          "proximity": [
+            108
+          ],
+          "regions": [
+            111
+          ],
+          "global": [
+            113
+          ],
+          "public": [
+            114
+          ],
+          "services,": [
+            116,
+            176
+          ],
+          "our": [
+            117,
+            205
+          ],
+          "results": [
+            118
+          ],
+          "show": [
+            119
+          ],
+          "that": [
+            120,
+            158,
+            186,
+            229
+          ],
+          "countries,": [
+            124,
+            164
+          ],
+          "environmental": [
+            126,
+            181,
+            198
+          ],
+          "benefits": [
+            127
+          ],
+          "cloud-based": [
+            129,
+            174
+          ],
+          "come": [
+            132
+          ],
+          "at": [
+            133
+          ],
+          "expense": [
+            135
+          ],
+          "increased": [
+            137
+          ],
+          "providing": [
+            146
+          ],
+          "those": [
+            147
+          ],
+          "services.": [
+            148
+          ],
+          "Conversely,": [
+            149
+          ],
+          "seem": [
+            152
+          ],
+          "benefit": [
+            154
+          ],
+          "generate": [
+            159
+          ],
+          "evidenced": [
+            166
+          ],
+          "by": [
+            167
+          ],
+          "lower": [
+            168
+          ],
+          "without": [
+            177
+          ],
+          "compromising": [
+            178
+          ],
+          "their": [
+            179
+          ],
+          "own": [
+            180
+          ],
+          "performance.": [
+            182
+          ],
+          "Our": [
+            183
+          ],
+          "findings": [
+            184
+          ],
+          "suggest": [
+            185
+          ],
+          "both": [
+            187
+          ],
+          "using": [
+            192
+          ],
+          "share": [
+            194
+          ],
+          "impacts": [
+            199
+          ],
+          "computing.": [
+            202
+          ],
+          "Building": [
+            203
+          ],
+          "empirical": [
+            206
+          ],
+          "findings,": [
+            207
+          ],
+          "discuss": [
+            209
+          ],
+          "implications": [
+            210
+          ],
+          "accountability": [
+            212,
+            231
+          ],
+          "facilitate": [
+            217
+          ],
+          "fulfillment": [
+            219
+          ],
+          "these": [
+            221
+          ],
+          "obligations.": [
+            222
+          ],
+          "We": [
+            223
+          ],
+          "propose": [
+            224
+          ],
+          "shared": [
+            226
+          ],
+          "model": [
+            228
+          ],
+          "allocates": [
+            230
+          ],
+          "between": [
+            232
+          ],
+          "providers": [
+            234
+          ],
+          "users,": [
+            236
+          ],
+          "advancing": [
+            237
+          ],
+          "discourse": [
+            239
+          ],
+          "outlining": [
+            245
+          ],
+          "directions": [
+            246
+          ],
+          "future": [
+            248
+          ],
+          "research.": [
+            249
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414271577",
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 6
+          },
+          {
+            "year": 2025,
+            "cited_by_count": 2
+          }
+        ],
+        "updated_date": "2026-11-30T10:53:49.223530",
+        "created_date": "2025-10-10T00:00:00"
+      },
+      {
+        "id": "https://openalex.org/W4406553688",
+        "doi": "https://doi.org/10.34218/ijcet_16_01_058",
+        "title": "CLOUD SECURITY 101: UNDERSTANDING SHARED RESPONSIBILITY AND SECURING YOUR DATA",
+        "display_name": "CLOUD SECURITY 101: UNDERSTANDING SHARED RESPONSIBILITY AND SECURING YOUR DATA",
+        "alternate_titles": [],
+        "relevance_score": 21.556314,
+        "publication_year": 2025,
+        "publication_date": "2025-01-17",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W4406553688",
+          "doi": "https://doi.org/10.34218/ijcet_16_01_058"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.34218/ijcet_16_01_058",
+          "doi": "https://doi.org/10.34218/ijcet_16_01_058",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.34218/ijcet_16_01_058",
+          "pdf_url": "https://doi.org/10.34218/ijcet_16_01_058",
+          "source": {
+            "id": "https://openalex.org/S4210225229",
+            "display_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY",
+            "issn_l": "0976-6367",
+            "issn": [
+              "0976-6367",
+              "0976-6375"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W4406553688"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref"
+        ],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.34218/ijcet_16_01_058",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "https://openalex.org/A5035187001",
+              "display_name": "Deneesh Narayanasamy",
+              "type": null,
+              "orcid": "https://orcid.org/0009-0005-8377-5745",
+              "observed_orcids": [
+                "https://orcid.org/0009-0005-8377-5745"
+              ]
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": true,
+            "contributor_roles": [],
+            "raw_author_name": "Deneesh Narayanasamy",
+            "raw_affiliation_strings": [
+              "TikTok U.S. Data Security, USA"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "TikTok U.S. Data Security, USA",
+                "institution_ids": []
+              }
+            ]
+          }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 0,
+        "institutions_distinct_count": 0,
+        "corresponding_author_ids": [
+          "https://openalex.org/A5035187001"
+        ],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0,
+        "is_authors_truncated": false,
+        "has_fulltext": true,
+        "cited_by_count": 0,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": null,
+        "biblio": {
+          "volume": "16",
+          "issue": "1",
+          "first_page": "704",
+          "last_page": "716"
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T11614",
+          "display_name": "Cloud Data Security Solutions",
+          "score": 0.9955999851226807,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T11614",
+            "display_name": "Cloud Data Security Solutions",
+            "score": 0.9955999851226807,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.0027000000700354576,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T13983",
+            "display_name": "Cybersecurity and Information Systems",
+            "score": 0.0005000000237487257,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1705",
+              "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/cloud-security",
+            "display_name": "cloud security",
+            "score": 1
+          },
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.9959999918937683
+          },
+          {
+            "id": "https://openalex.org/keywords/data-protection",
+            "display_name": "data protection",
+            "score": 0.7450000047683716
+          },
+          {
+            "id": "https://openalex.org/keywords/encryption",
+            "display_name": "encryption",
+            "score": 0.925000011920929
+          },
+          {
+            "id": "https://openalex.org/keywords/access-control",
+            "display_name": "access control",
+            "score": 1
+          },
+          {
+            "id": "https://openalex.org/keywords/security-surveillance",
+            "display_name": "security monitoring",
+            "score": 0.949999988079071
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-migration",
+            "display_name": "cloud migration",
+            "score": 0.6159999966621399
+          },
+          {
+            "id": "https://openalex.org/keywords/security-best-practices",
+            "display_name": "security best practices",
+            "score": 0.6660000085830688
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.621195375919342
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.5562929511070251
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4282894730567932
+          },
+          {
+            "id": "https://openalex.org/C184842701",
+            "wikidata": "https://www.wikidata.org/wiki/Q370563",
+            "display_name": "Cloud computing security",
+            "level": 3,
+            "score": 0.4228164851665497
+          },
+          {
+            "id": "https://openalex.org/C144133560",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.32942691445350647
+          },
+          {
+            "id": "https://openalex.org/C111919701",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.08241933584213257
+          }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+          {
+            "id": "doi:10.34218/ijcet_16_01_058",
+            "doi": "https://doi.org/10.34218/ijcet_16_01_058",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.34218/ijcet_16_01_058",
+            "pdf_url": "https://doi.org/10.34218/ijcet_16_01_058",
+            "source": {
+              "id": "https://openalex.org/S4210225229",
+              "display_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY",
+              "issn_l": "0976-6367",
+              "issn": [
+                "0976-6367",
+                "0976-6375"
+              ],
+              "is_oa": true,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "cwts-core"
+              ],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY",
+            "raw_type": "journal-article"
+          }
+        ],
+        "best_oa_location": {
+          "id": "doi:10.34218/ijcet_16_01_058",
+          "doi": "https://doi.org/10.34218/ijcet_16_01_058",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.34218/ijcet_16_01_058",
+          "pdf_url": "https://doi.org/10.34218/ijcet_16_01_058",
+          "source": {
+            "id": "https://openalex.org/S4210225229",
+            "display_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY",
+            "issn_l": "0976-6367",
+            "issn": [
+              "0976-6367",
+              "0976-6375"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY",
+          "raw_type": "journal-article"
+        },
+        "sustainable_development_goals": [],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": true,
+          "grobid_xml": true
+        },
+        "content_urls": {
+          "pdf": "https://content.openalex.org/works/W4406553688.pdf",
+          "grobid_xml": "https://content.openalex.org/works/W4406553688.grobid-xml"
+        },
+        "referenced_works_count": 1,
+        "referenced_works": [
+          "https://openalex.org/W4391523937"
+        ],
+        "related_works": [
+          "https://openalex.org/W6930799367",
+          "https://openalex.org/W4407923536",
+          "https://openalex.org/W4393204851",
+          "https://openalex.org/W7130617174",
+          "https://openalex.org/W7223559808",
+          "https://openalex.org/W7134070464",
+          "https://openalex.org/W4402672183",
+          "https://openalex.org/W4253131502",
+          "https://openalex.org/W7119536611",
+          "https://openalex.org/W4415299027"
+        ],
+        "abstract_inverted_index": {
+          "Cloud": [
+            0
+          ],
+          "security": [
+            1,
+            40,
+            55
+          ],
+          "has": [
+            2
+          ],
+          "become": [
+            3
+          ],
+          "a": [
+            4
+          ],
+          "critical": [
+            5
+          ],
+          "concern": [
+            6
+          ],
+          "as": [
+            7
+          ],
+          "organizations": [
+            8
+          ],
+          "increasingly": [
+            9
+          ],
+          "migrate": [
+            10
+          ],
+          "their": [
+            11
+          ],
+          "operations": [
+            12
+          ],
+          "to": [
+            13
+          ],
+          "cloud": [
+            14,
+            24,
+            32,
+            54
+          ],
+          "environments.": [
+            15
+          ],
+          "This": [
+            16
+          ],
+          "comprehensive": [
+            17
+          ],
+          "article": [
+            18,
+            37
+          ],
+          "explores": [
+            19
+          ],
+          "the": [
+            20,
+            27
+          ],
+          "evolving": [
+            21
+          ],
+          "landscape": [
+            22
+          ],
+          "of": [
+            23
+          ],
+          "security,": [
+            25
+          ],
+          "examining": [
+            26
+          ],
+          "shared": [
+            28
+          ],
+          "responsibility": [
+            29
+          ],
+          "model": [
+            30
+          ],
+          "between": [
+            31
+          ],
+          "providers": [
+            33
+          ],
+          "and": [
+            34,
+            46
+          ],
+          "customers.": [
+            35
+          ],
+          "The": [
+            36
+          ],
+          "investigates": [
+            38
+          ],
+          "essential": [
+            39
+          ],
+          "measures,": [
+            41
+          ],
+          "including": [
+            42
+          ],
+          "encryption,": [
+            43
+          ],
+          "access": [
+            44
+          ],
+          "control,": [
+            45
+          ],
+          "monitoring": [
+            47
+          ],
+          "capabilities,": [
+            48
+          ],
+          "while": [
+            49
+          ],
+          "highlighting": [
+            50
+          ],
+          "common": [
+            51
+          ],
+          "pitfalls": [
+            52
+          ],
+          "in": [
+            53
+          ],
+          "implementations.": [
+            56
+          ],
+          "Through": [
+            57
+          ],
+          "detailed": [
+            58
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4406553688",
+        "counts_by_year": [],
+        "updated_date": "2026-11-29T10:15:13.290424",
+        "created_date": "2025-01-18T00:00:00"
+      },
+      {
+        "id": "https://openalex.org/W7217062321",
+        "doi": null,
+        "title": "Securing The Perimeter Shared Responsibility Models In Cloud Vs. On-Premises Environments",
+        "display_name": "Securing The Perimeter Shared Responsibility Models In Cloud Vs. On-Premises Environments",
+        "alternate_titles": [],
+        "relevance_score": 21.517338,
+        "publication_year": 2019,
+        "publication_date": "2019-12-25",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W7217062321"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "pmh:oai:ojs2.kuey.net:article/7975",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://kuey.net/index.php/kuey/article/view/7975",
+          "pdf_url": "https://kuey.net/index.php/kuey/article/download/7975/5972",
+          "source": {
+            "id": "https://openalex.org/S4210183223",
+            "display_name": "Educational Administration Theory and Practice journal",
+            "issn_l": "1300-4832",
+            "issn": [
+              "1300-4832",
+              "2148-2403"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "poland-20",
+              "russia-white-list-3"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "10.67145/kuey.v25i4",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W7217062321"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://kuey.net/index.php/kuey/article/download/7975/5972",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "https://openalex.org/A5114338962",
+              "display_name": "Rajashekar Reddy Yasani",
+              "type": null,
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "Rajashekar Reddy Yasani",
+            "raw_affiliation_strings": [],
+            "raw_orcid": null,
+            "affiliations": []
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "https://openalex.org/A5155807508",
+              "display_name": "Karthik Venkatesh Ratnam",
+              "type": null,
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [],
+            "countries": [],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "Karthik Venkatesh Ratnam",
+            "raw_affiliation_strings": [
+              "Cloud"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Cloud",
+                "institution_ids": []
+              }
+            ]
+          }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 0,
+        "institutions_distinct_count": 0,
+        "corresponding_author_ids": [],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0,
+        "is_authors_truncated": false,
+        "has_fulltext": true,
+        "cited_by_count": 0,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": null,
+        "biblio": {
+          "volume": "25",
+          "issue": "4",
+          "first_page": null,
+          "last_page": null
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T11614",
+          "display_name": "Cloud Data Security Solutions",
+          "score": 0.9970999956130981,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T11614",
+            "display_name": "Cloud Data Security Solutions",
+            "score": 0.9970999956130981,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.0010000000474974513,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10927",
+            "display_name": "Access Control and Trust",
+            "score": 0.00039999998989515007,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1705",
+              "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/cloud-security",
+            "display_name": "cloud security",
+            "score": 0.8140000104904175
+          },
+          {
+            "id": "https://openalex.org/keywords/perimeter-security",
+            "display_name": "perimeter security",
+            "score": 0.800000011920929
+          },
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.9229999780654907
+          },
+          {
+            "id": "https://openalex.org/keywords/identity-and-access-management",
+            "display_name": "identity and access management",
+            "score": 0.9580000042915344
+          },
+          {
+            "id": "https://openalex.org/keywords/authentication",
+            "display_name": "authentication",
+            "score": 0.7039999961853027
+          },
+          {
+            "id": "https://openalex.org/keywords/access-control",
+            "display_name": "access control",
+            "score": 0.9980000257492065
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-service-providers",
+            "display_name": "cloud service providers",
+            "score": 0.8040000200271606
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-consumers",
+            "display_name": "cloud consumers",
+            "score": 0.9869999885559082
+          },
+          {
+            "id": "https://openalex.org/keywords/network-attacks",
+            "display_name": "network attacks",
+            "score": 0.7319999933242798
+          },
+          {
+            "id": "https://openalex.org/keywords/multi-tenancy",
+            "display_name": "multi-tenancy",
+            "score": 0.9150000214576721
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.9257000088691711
+          },
+          {
+            "id": "https://openalex.org/C184842701",
+            "wikidata": "https://www.wikidata.org/wiki/Q370563",
+            "display_name": "Cloud computing security",
+            "level": 3,
+            "score": 0.7001000046730042
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.6811000108718872
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.6272000074386597
+          },
+          {
+            "id": "https://openalex.org/C2776035091",
+            "wikidata": "https://www.wikidata.org/wiki/Q7928819",
+            "display_name": "Viewpoints",
+            "level": 2,
+            "score": 0.5521000027656555
+          },
+          {
+            "id": "https://openalex.org/C555379026",
+            "wikidata": "https://www.wikidata.org/wiki/Q977772",
+            "display_name": "Identity management",
+            "level": 3,
+            "score": 0.5248000025749207
+          },
+          {
+            "id": "https://openalex.org/C116537",
+            "wikidata": "https://www.wikidata.org/wiki/Q2169973",
+            "display_name": "Service provider",
+            "level": 3,
+            "score": 0.46860000491142273
+          },
+          {
+            "id": "https://openalex.org/C2778355321",
+            "wikidata": "https://www.wikidata.org/wiki/Q17079427",
+            "display_name": "Identity (music)",
+            "level": 2,
+            "score": 0.3840999901294708
+          },
+          {
+            "id": "https://openalex.org/C2780378061",
+            "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+            "display_name": "Service (business)",
+            "level": 2,
+            "score": 0.37560001015663147
+          },
+          {
+            "id": "https://openalex.org/C2778002324",
+            "wikidata": "https://www.wikidata.org/wiki/Q4488810",
+            "display_name": "Access management",
+            "level": 2,
+            "score": 0.3698999881744385
+          },
+          {
+            "id": "https://openalex.org/C120115606",
+            "wikidata": "https://www.wikidata.org/wiki/Q5135723",
+            "display_name": "Cloud testing",
+            "level": 4,
+            "score": 0.3582000136375427
+          },
+          {
+            "id": "https://openalex.org/C108827166",
+            "wikidata": "https://www.wikidata.org/wiki/Q175975",
+            "display_name": "Internet privacy",
+            "level": 1,
+            "score": 0.34700000286102295
+          },
+          {
+            "id": "https://openalex.org/C527821871",
+            "wikidata": "https://www.wikidata.org/wiki/Q228502",
+            "display_name": "Access control",
+            "level": 2,
+            "score": 0.3305000066757202
+          },
+          {
+            "id": "https://openalex.org/C123201435",
+            "wikidata": "https://www.wikidata.org/wiki/Q456632",
+            "display_name": "Information privacy",
+            "level": 2,
+            "score": 0.30820000171661377
+          },
+          {
+            "id": "https://openalex.org/C2983819522",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud service provider",
+            "level": 4,
+            "score": 0.3005000054836273
+          },
+          {
+            "id": "https://openalex.org/C542858634",
+            "wikidata": "https://www.wikidata.org/wiki/Q7455845",
+            "display_name": "Services computing",
+            "level": 3,
+            "score": 0.2743000090122223
+          },
+          {
+            "id": "https://openalex.org/C513985346",
+            "wikidata": "https://www.wikidata.org/wiki/Q270471",
+            "display_name": "Virtualization",
+            "level": 3,
+            "score": 0.257099986076355
+          },
+          {
+            "id": "https://openalex.org/C10511746",
+            "wikidata": "https://www.wikidata.org/wiki/Q899388",
+            "display_name": "Data security",
+            "level": 3,
+            "score": 0.2567000091075897
+          },
+          {
+            "id": "https://openalex.org/C62793504",
+            "wikidata": "https://www.wikidata.org/wiki/Q228327",
+            "display_name": "Access network",
+            "level": 2,
+            "score": 0.25270000100135803
+          }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+          {
+            "id": "pmh:oai:ojs2.kuey.net:article/7975",
+            "doi": null,
+            "is_oa": true,
+            "landing_page_url": "https://kuey.net/index.php/kuey/article/view/7975",
+            "pdf_url": "https://kuey.net/index.php/kuey/article/download/7975/5972",
+            "source": {
+              "id": "https://openalex.org/S4210183223",
+              "display_name": "Educational Administration Theory and Practice journal",
+              "issn_l": "1300-4832",
+              "issn": [
+                "1300-4832",
+                "2148-2403"
+              ],
+              "is_oa": true,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "cwts-core",
+                "poland-20",
+                "russia-white-list-3"
+              ],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "10.67145/kuey.v25i4",
+            "raw_type": "info:eu-repo/semantics/article"
+          }
+        ],
+        "best_oa_location": {
+          "id": "pmh:oai:ojs2.kuey.net:article/7975",
+          "doi": null,
+          "is_oa": true,
+          "landing_page_url": "https://kuey.net/index.php/kuey/article/view/7975",
+          "pdf_url": "https://kuey.net/index.php/kuey/article/download/7975/5972",
+          "source": {
+            "id": "https://openalex.org/S4210183223",
+            "display_name": "Educational Administration Theory and Practice journal",
+            "issn_l": "1300-4832",
+            "issn": [
+              "1300-4832",
+              "2148-2403"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "poland-20",
+              "russia-white-list-3"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "10.67145/kuey.v25i4",
+          "raw_type": "info:eu-repo/semantics/article"
+        },
+        "sustainable_development_goals": [],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": true,
+          "grobid_xml": true
+        },
+        "content_urls": {
+          "pdf": "https://content.openalex.org/works/W7217062321.pdf",
+          "grobid_xml": "https://content.openalex.org/works/W7217062321.grobid-xml"
+        },
+        "referenced_works_count": 15,
+        "referenced_works": [
+          "https://openalex.org/W1984027084",
+          "https://openalex.org/W2005430048",
+          "https://openalex.org/W2014169107",
+          "https://openalex.org/W2044005711",
+          "https://openalex.org/W2106953071",
+          "https://openalex.org/W2109026747",
+          "https://openalex.org/W2154107289",
+          "https://openalex.org/W2211642199",
+          "https://openalex.org/W2264699053",
+          "https://openalex.org/W2316487359",
+          "https://openalex.org/W2338828827",
+          "https://openalex.org/W2498755361",
+          "https://openalex.org/W2516477161",
+          "https://openalex.org/W2566705247",
+          "https://openalex.org/W7096554964"
+        ],
+        "related_works": [
+          "https://openalex.org/W2803262603",
+          "https://openalex.org/W6981672197",
+          "https://openalex.org/W3006818603",
+          "https://openalex.org/W2385066879",
+          "https://openalex.org/W3012549874",
+          "https://openalex.org/W4395003351",
+          "https://openalex.org/W3146024529",
+          "https://openalex.org/W3193761457",
+          "https://openalex.org/W6996262997",
+          "https://openalex.org/W3169554634"
+        ],
+        "abstract_inverted_index": {
+          "A": [
+            0
+          ],
+          "complex": [
+            1
+          ],
+          "infrastructure": [
+            2
+          ],
+          "of": [
+            3,
+            26,
+            32,
+            57,
+            92,
+            111,
+            172
+          ],
+          "many": [
+            4,
+            73
+          ],
+          "interconnected": [
+            5
+          ],
+          "devices": [
+            6
+          ],
+          "is": [
+            7
+          ],
+          "what": [
+            8
+          ],
+          "makes": [
+            9
+          ],
+          "cloud": [
+            10,
+            27,
+            54,
+            83,
+            93,
+            116,
+            135,
+            153,
+            173,
+            177
+          ],
+          "computing": [
+            11,
+            28
+          ],
+          "possible": [
+            12
+          ],
+          "and": [
+            13,
+            43,
+            66,
+            76,
+            98,
+            105,
+            128,
+            134,
+            149,
+            157,
+            159,
+            165,
+            176
+          ],
+          "allows": [
+            14
+          ],
+          "it": [
+            15
+          ],
+          "to": [
+            16,
+            51,
+            53,
+            72,
+            115
+          ],
+          "deliver": [
+            17
+          ],
+          "the": [
+            18,
+            59,
+            80,
+            170
+          ],
+          "services": [
+            19,
+            136
+          ],
+          "that": [
+            20,
+            36,
+            82
+          ],
+          "customers": [
+            21
+          ],
+          "require.": [
+            22
+          ],
+          "The": [
+            23,
+            90,
+            109
+          ],
+          "building": [
+            24
+          ],
+          "blocks": [
+            25
+          ],
+          "are": [
+            29,
+            49,
+            70,
+            87,
+            137
+          ],
+          "several": [
+            30
+          ],
+          "kinds": [
+            31
+          ],
+          "adaptable": [
+            33
+          ],
+          "distributed": [
+            34
+          ],
+          "systems": [
+            35
+          ],
+          "can": [
+            37
+          ],
+          "be": [
+            38
+          ],
+          "linked": [
+            39
+          ],
+          "in": [
+            40,
+            125,
+            141
+          ],
+          "various": [
+            41,
+            46
+          ],
+          "ways": [
+            42
+          ],
+          "utilised": [
+            44
+          ],
+          "for": [
+            45
+          ],
+          "tasks.": [
+            47
+          ],
+          "Businesses": [
+            48
+          ],
+          "rushing": [
+            50
+          ],
+          "switch": [
+            52
+          ],
+          "networks": [
+            55,
+            69
+          ],
+          "because": [
+            56
+          ],
+          "all": [
+            58,
+            138
+          ],
+          "advantages,": [
+            60
+          ],
+          "including": [
+            61
+          ],
+          "low": [
+            62
+          ],
+          "costs,": [
+            63
+          ],
+          "scalability,": [
+            64
+          ],
+          "reliability,": [
+            65
+          ],
+          "flexibility.": [
+            67
+          ],
+          "Cloud": [
+            68
+          ],
+          "vulnerable": [
+            71
+          ],
+          "network": [
+            74
+          ],
+          "attacks": [
+            75
+          ],
+          "privacy": [
+            77
+          ],
+          "problems,": [
+            78
+          ],
+          "despite": [
+            79
+          ],
+          "fact": [
+            81
+          ],
+          "computing's": [
+            84
+          ],
+          "primary": [
+            85
+          ],
+          "benefits": [
+            86
+          ],
+          "encouraging": [
+            88
+          ],
+          "facts.": [
+            89
+          ],
+          "features": [
+            91
+          ],
+          "computing,": [
+            94
+          ],
+          "such": [
+            95
+          ],
+          "as": [
+            96
+          ],
+          "multi-tenancy": [
+            97
+          ],
+          "third-party": [
+            99
+          ],
+          "managed": [
+            100
+          ],
+          "infrastructure,": [
+            101
+          ],
+          "necessitate": [
+            102
+          ],
+          "an": [
+            103
+          ],
+          "identity": [
+            104,
+            158
+          ],
+          "access": [
+            106,
+            114,
+            131,
+            160
+          ],
+          "management": [
+            107
+          ],
+          "system.": [
+            108
+          ],
+          "problem": [
+            110
+          ],
+          "ensuring": [
+            112
+          ],
+          "secure": [
+            113
+          ],
+          "resources": [
+            117
+          ],
+          "has": [
+            118
+          ],
+          "been": [
+            119
+          ],
+          "taken": [
+            120
+          ],
+          "up": [
+            121
+          ],
+          "by": [
+            122
+          ],
+          "numerous": [
+            123
+          ],
+          "experts": [
+            124
+          ],
+          "both": [
+            126
+          ],
+          "academia": [
+            127
+          ],
+          "industry.": [
+            129
+          ],
+          "Authentication,": [
+            130
+          ],
+          "control,": [
+            132
+          ],
+          "security,": [
+            133
+          ],
+          "covered": [
+            139
+          ],
+          "thoroughly": [
+            140
+          ],
+          "this": [
+            142,
+            162
+          ],
+          "essay,": [
+            143
+          ],
+          "along": [
+            144
+          ],
+          "with": [
+            145
+          ],
+          "their": [
+            146
+          ],
+          "respective": [
+            147
+          ],
+          "issues": [
+            148
+          ],
+          "solutions.": [
+            150
+          ],
+          "Focussing": [
+            151
+          ],
+          "on": [
+            152
+          ],
+          "services,": [
+            154
+          ],
+          "security": [
+            155
+          ],
+          "concerns,": [
+            156
+          ],
+          "managemen,": [
+            161
+          ],
+          "study": [
+            163
+          ],
+          "compares": [
+            164
+          ],
+          "contrasts": [
+            166
+          ],
+          "current": [
+            167
+          ],
+          "approaches": [
+            168
+          ],
+          "from": [
+            169
+          ],
+          "viewpoints": [
+            171
+          ],
+          "service": [
+            174
+          ],
+          "providers": [
+            175
+          ],
+          "consumers.": [
+            178
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7217062321",
+        "counts_by_year": [],
+        "updated_date": "2026-11-23T12:01:36.302904",
+        "created_date": "2026-10-03T00:00:00"
+      },
+      {
+        "id": "https://openalex.org/W4410964578",
+        "doi": "https://doi.org/10.17148/iarjset.2025.12604",
+        "title": "Addressing the Shared Responsibility Model in Google Cloud: A Practical Guide to Data Security and Compliance",
+        "display_name": "Addressing the Shared Responsibility Model in Google Cloud: A Practical Guide to Data Security and Compliance",
+        "alternate_titles": [],
+        "relevance_score": 19.76241,
+        "publication_year": 2025,
+        "publication_date": "2025-06-01",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W4410964578",
+          "doi": "https://doi.org/10.17148/iarjset.2025.12604"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.17148/iarjset.2025.12604",
+          "doi": "https://doi.org/10.17148/iarjset.2025.12604",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.17148/iarjset.2025.12604",
+          "pdf_url": "https://doi.org/10.17148/iarjset.2025.12604",
+          "source": {
+            "id": "https://openalex.org/S4210224374",
+            "display_name": "IARJSET",
+            "issn_l": "2393-8021",
+            "issn": [
+              "2393-8021",
+              "2394-1588"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "IARJSET",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W4410964578"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref"
+        ],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "diamond",
+          "oa_url": "https://doi.org/10.17148/iarjset.2025.12604",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [],
+        "institutions": [],
+        "countries_distinct_count": 0,
+        "institutions_distinct_count": 0,
+        "corresponding_author_ids": [],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0,
+        "is_authors_truncated": false,
+        "has_fulltext": true,
+        "cited_by_count": 0,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": null,
+        "biblio": {
+          "volume": "12",
+          "issue": "6",
+          "first_page": null,
+          "last_page": null
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T11614",
+          "display_name": "Cloud Data Security Solutions",
+          "score": 0.9926999807357788,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T11614",
+            "display_name": "Cloud Data Security Solutions",
+            "score": 0.9926999807357788,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.004800000227987766,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10734",
+            "display_name": "Information and Cyber Security",
+            "score": 0.000699999975040555,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.9869999885559082
+          },
+          {
+            "id": "https://openalex.org/keywords/google-cloud-platform",
+            "display_name": "Google Cloud Platform",
+            "score": 0.9700000286102295
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-security",
+            "display_name": "cloud security",
+            "score": 0.9909999966621399
+          },
+          {
+            "id": "https://openalex.org/keywords/data-security",
+            "display_name": "data security",
+            "score": 0.8370000123977661
+          },
+          {
+            "id": "https://openalex.org/keywords/regulatory-compliance",
+            "display_name": "regulatory compliance",
+            "score": 0.8700000047683716
+          },
+          {
+            "id": "https://openalex.org/keywords/access-management",
+            "display_name": "access management",
+            "score": 0.9120000004768372
+          },
+          {
+            "id": "https://openalex.org/keywords/incident-response",
+            "display_name": "incident response",
+            "score": 0.9890000224113464
+          },
+          {
+            "id": "https://openalex.org/keywords/security-obligations",
+            "display_name": "security obligations",
+            "score": 0.5529999732971191
+          },
+          {
+            "id": "https://openalex.org/keywords/risk-reduction",
+            "display_name": "risk mitigation",
+            "score": 0.48899999260902405
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C2781460075",
+            "wikidata": "https://www.wikidata.org/wiki/Q1399332",
+            "display_name": "Compliance (psychology)",
+            "level": 2,
+            "score": 0.7661720514297485
+          },
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.6401858329772949
+          },
+          {
+            "id": "https://openalex.org/C108827166",
+            "wikidata": "https://www.wikidata.org/wiki/Q175975",
+            "display_name": "Internet privacy",
+            "level": 1,
+            "score": 0.5176806449890137
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.46083858609199524
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4283655881881714
+          },
+          {
+            "id": "https://openalex.org/C144133560",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.34917116165161133
+          },
+          {
+            "id": "https://openalex.org/C15744967",
+            "wikidata": "https://www.wikidata.org/wiki/Q9418",
+            "display_name": "Psychology",
+            "level": 0,
+            "score": 0.15081721544265747
+          },
+          {
+            "id": "https://openalex.org/C111919701",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0
+          },
+          {
+            "id": "https://openalex.org/C77805123",
+            "wikidata": "https://www.wikidata.org/wiki/Q161272",
+            "display_name": "Social psychology",
+            "level": 1,
+            "score": 0
+          }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+          {
+            "id": "doi:10.17148/iarjset.2025.12604",
+            "doi": "https://doi.org/10.17148/iarjset.2025.12604",
+            "is_oa": true,
+            "landing_page_url": "https://doi.org/10.17148/iarjset.2025.12604",
+            "pdf_url": "https://doi.org/10.17148/iarjset.2025.12604",
+            "source": {
+              "id": "https://openalex.org/S4210224374",
+              "display_name": "IARJSET",
+              "issn_l": "2393-8021",
+              "issn": [
+                "2393-8021",
+                "2394-1588"
+              ],
+              "is_oa": true,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "cwts-core"
+              ],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "IARJSET",
+            "raw_type": "journal-article"
+          }
+        ],
+        "best_oa_location": {
+          "id": "doi:10.17148/iarjset.2025.12604",
+          "doi": "https://doi.org/10.17148/iarjset.2025.12604",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.17148/iarjset.2025.12604",
+          "pdf_url": "https://doi.org/10.17148/iarjset.2025.12604",
+          "source": {
+            "id": "https://openalex.org/S4210224374",
+            "display_name": "IARJSET",
+            "issn_l": "2393-8021",
+            "issn": [
+              "2393-8021",
+              "2394-1588"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core"
+            ],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "IARJSET",
+          "raw_type": "journal-article"
+        },
+        "sustainable_development_goals": [
+          {
+            "id": "https://metadata.un.org/sdg/16",
+            "score": 0.6601999998092651,
+            "display_name": "Peace, justice, and strong institutions"
+          }
+        ],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": true,
+          "grobid_xml": true
+        },
+        "content_urls": {
+          "pdf": "https://content.openalex.org/works/W4410964578.pdf",
+          "grobid_xml": "https://content.openalex.org/works/W4410964578.grobid-xml"
+        },
+        "referenced_works_count": 30,
+        "referenced_works": [
+          "https://openalex.org/W51022818",
+          "https://openalex.org/W2911160660",
+          "https://openalex.org/W2941921633",
+          "https://openalex.org/W3007751824",
+          "https://openalex.org/W3159056321",
+          "https://openalex.org/W4386495480",
+          "https://openalex.org/W4393205793",
+          "https://openalex.org/W4399127387",
+          "https://openalex.org/W4399563761",
+          "https://openalex.org/W4399707954",
+          "https://openalex.org/W4399714463",
+          "https://openalex.org/W4400233612",
+          "https://openalex.org/W4401154886",
+          "https://openalex.org/W4402504896",
+          "https://openalex.org/W4402507945",
+          "https://openalex.org/W4405847310",
+          "https://openalex.org/W4406151166",
+          "https://openalex.org/W4406522235",
+          "https://openalex.org/W4406903342",
+          "https://openalex.org/W4407169129",
+          "https://openalex.org/W4408470281",
+          "https://openalex.org/W4408711277",
+          "https://openalex.org/W4409047291",
+          "https://openalex.org/W4410205357",
+          "https://openalex.org/W4410227569",
+          "https://openalex.org/W4410630881",
+          "https://openalex.org/W4410630910",
+          "https://openalex.org/W4410631107",
+          "https://openalex.org/W4410770994",
+          "https://openalex.org/W4410779788"
+        ],
+        "related_works": [
+          "https://openalex.org/W7117967621",
+          "https://openalex.org/W4413152252",
+          "https://openalex.org/W4393204851",
+          "https://openalex.org/W4406553688",
+          "https://openalex.org/W2092708554",
+          "https://openalex.org/W4240661647",
+          "https://openalex.org/W6930799367",
+          "https://openalex.org/W4399586781",
+          "https://openalex.org/W2792054523",
+          "https://openalex.org/W2946364701"
+        ],
+        "abstract_inverted_index": {
+          "The": [
+            0
+          ],
+          "Google": [
+            1,
+            47,
+            49,
+            79,
+            131
+          ],
+          "Cloud": [
+            2,
+            50,
+            80,
+            132
+          ],
+          "Platform": [
+            3
+          ],
+          "requires": [
+            4
+          ],
+          "customers": [
+            5,
+            56
+          ],
+          "who": [
+            6
+          ],
+          "want": [
+            7
+          ],
+          "cloud": [
+            8,
+            70,
+            97
+          ],
+          "security": [
+            9,
+            19,
+            41,
+            76,
+            87,
+            98,
+            124
+          ],
+          "to": [
+            10,
+            38,
+            60
+          ],
+          "fully": [
+            11
+          ],
+          "understand": [
+            12
+          ],
+          "the": [
+            13,
+            23,
+            30,
+            69,
+            75,
+            134,
+            138
+          ],
+          "shared": [
+            14,
+            139
+          ],
+          "responsibility": [
+            15,
+            140
+          ],
+          "model,": [
+            16
+          ],
+          "as": [
+            17
+          ],
+          "their": [
+            18,
+            62
+          ],
+          "obligations": [
+            20,
+            77
+          ],
+          "differ": [
+            21
+          ],
+          "from": [
+            22
+          ],
+          "provider's": [
+            24
+          ],
+          "duties.": [
+            25
+          ],
+          "Through": [
+            26
+          ],
+          "an": [
+            27
+          ],
+          "in-depth": [
+            28
+          ],
+          "analysis,": [
+            29
+          ],
+          "paper": [
+            31,
+            73
+          ],
+          "presents": [
+            32
+          ],
+          "organizations": [
+            33
+          ],
+          "with": [
+            34,
+            43,
+            66,
+            114
+          ],
+          "a": [
+            35
+          ],
+          "practical": [
+            36,
+            86
+          ],
+          "approach": [
+            37
+          ],
+          "achieve": [
+            39,
+            119
+          ],
+          "data": [
+            40,
+            63,
+            105
+          ],
+          "along": [
+            42,
+            65
+          ],
+          "compliance": [
+            44,
+            111
+          ],
+          "standards": [
+            45,
+            129
+          ],
+          "in": [
+            46,
+            130
+          ],
+          "Cloud.": [
+            48
+          ],
+          "secures": [
+            51
+          ],
+          "its": [
+            52,
+            82,
+            101
+          ],
+          "underlying": [
+            53
+          ],
+          "infrastructure,": [
+            54
+          ],
+          "yet": [
+            55
+          ],
+          "accept": [
+            57
+          ],
+          "full": [
+            58
+          ],
+          "accountability": [
+            59
+          ],
+          "protect": [
+            61
+          ],
+          "applications": [
+            64
+          ],
+          "configurations": [
+            67
+          ],
+          "within": [
+            68
+          ],
+          "system.": [
+            71
+          ],
+          "This": [
+            72,
+            93
+          ],
+          "explains": [
+            74
+          ],
+          "between": [
+            78
+          ],
+          "and": [
+            81,
+            110,
+            122
+          ],
+          "users": [
+            83
+          ],
+          "by": [
+            84
+          ],
+          "providing": [
+            85
+          ],
+          "implementation": [
+            88
+          ],
+          "guidelines": [
+            89
+          ],
+          "for": [
+            90
+          ],
+          "robust": [
+            91
+          ],
+          "safeguards.": [
+            92
+          ],
+          "document": [
+            94
+          ],
+          "examines": [
+            95
+          ],
+          "complete": [
+            96
+          ],
+          "management": [
+            99,
+            109
+          ],
+          "through": [
+            100,
+            133
+          ],
+          "key": [
+            102
+          ],
+          "components": [
+            103
+          ],
+          "of": [
+            104,
+            137
+          ],
+          "protection,": [
+            106
+          ],
+          "alongside": [
+            107
+          ],
+          "access": [
+            108
+          ],
+          "guidelines,": [
+            112
+          ],
+          "together": [
+            113
+          ],
+          "incident": [
+            115
+          ],
+          "response": [
+            116
+          ],
+          "systems.": [
+            117
+          ],
+          "Organizations": [
+            118
+          ],
+          "risk": [
+            120
+          ],
+          "reduction": [
+            121
+          ],
+          "improve": [
+            123
+          ],
+          "standing": [
+            125
+          ],
+          "while": [
+            126
+          ],
+          "meeting": [
+            127
+          ],
+          "regulatory": [
+            128
+          ],
+          "proper": [
+            135
+          ],
+          "use": [
+            136
+          ],
+          "model.": [
+            141
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4410964578",
+        "counts_by_year": [],
+        "updated_date": "2026-11-30T10:53:49.223530",
+        "created_date": "2025-10-10T00:00:00"
+      },
+      {
+        "id": "https://openalex.org/W4387844134",
+        "doi": "https://doi.org/10.56726/irjmets45402",
+        "title": "Strategizing Cloud Security: A Comparative Analysis of Vendor and Non-Vendor Cloud Security Maturity Models (CSMM) amidst the Shared Responsibility Paradigm and its practical implementation",
+        "display_name": "Strategizing Cloud Security: A Comparative Analysis of Vendor and Non-Vendor Cloud Security Maturity Models (CSMM) amidst the Shared Responsibility Paradigm and its practical implementation",
+        "alternate_titles": [],
+        "relevance_score": 17.056843,
+        "publication_year": 2023,
+        "publication_date": "2023-10-21",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W4387844134",
+          "doi": "https://doi.org/10.56726/irjmets45402"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.56726/irjmets45402",
+          "doi": "https://doi.org/10.56726/irjmets45402",
+          "is_oa": true,
+          "landing_page_url": "http://doi.org/10.56726/irjmets45402",
+          "pdf_url": "https://doi.org/10.56726/irjmets45402",
+          "source": {
+            "id": "https://openalex.org/S4387282513",
+            "display_name": "International Research Journal of Modernization in Engineering Technology and Science",
+            "issn_l": "2582-5208",
+            "issn": [
+              "2582-5208"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Research Journal of Modernization in Engineering Technology and Science",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W4387844134"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref"
+        ],
+        "open_access": {
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "oa_url": "https://doi.org/10.56726/irjmets45402",
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [],
+        "institutions": [],
+        "countries_distinct_count": 0,
+        "institutions_distinct_count": 0,
+        "corresponding_author_ids": [],
+        "corresponding_institution_ids": [],
+        "apc_list": null,
+        "apc_paid": null,
+        "fwci": 0.2646,
+        "is_authors_truncated": false,
+        "has_fulltext": true,
+        "cited_by_count": 2,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 0.52906762,
+          "is_in_top_1_percent": false,
+          "is_in_top_10_percent": false
+        },
+        "cited_by_percentile_year": {
+          "min": 63,
+          "max": 68
+        },
+        "biblio": {
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T11614",
+          "display_name": "Cloud Data Security Solutions",
+          "score": 0.9717000126838684,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T11614",
+            "display_name": "Cloud Data Security Solutions",
+            "score": 0.9717000126838684,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.01119999960064888,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10734",
+            "display_name": "Information and Cyber Security",
+            "score": 0.009800000116229057,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1710",
+              "display_name": "Information Systems"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/17",
+              "display_name": "Computer Science"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/3",
+              "display_name": "Physical Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/cloud-security",
+            "display_name": "cloud security",
+            "score": 0.9169999957084656
+          },
+          {
+            "id": "https://openalex.org/keywords/shared-responsibility-model",
+            "display_name": "shared responsibility model",
+            "score": 0.9020000100135803
+          },
+          {
+            "id": "https://openalex.org/keywords/cloud-computing-adoption",
+            "display_name": "cloud computing adoption",
+            "score": 0.6990000009536743
+          },
+          {
+            "id": "https://openalex.org/keywords/security-strategy",
+            "display_name": "security strategy",
+            "score": 0.6259999871253967
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C2777338717",
+            "wikidata": "https://www.wikidata.org/wiki/Q1762621",
+            "display_name": "Vendor",
+            "level": 2,
+            "score": 0.9391611814498901
+          },
+          {
+            "id": "https://openalex.org/C79974875",
+            "wikidata": "https://www.wikidata.org/wiki/Q483639",
+            "display_name": "Cloud computing",
+            "level": 2,
+            "score": 0.873607873916626
+          },
+          {
+            "id": "https://openalex.org/C101433766",
+            "wikidata": "https://www.wikidata.org/wiki/Q3543263",
+            "display_name": "Maturity (psychological)",
+            "level": 2,
+            "score": 0.7541084289550781
+          },
+          {
+            "id": "https://openalex.org/C184842701",
+            "wikidata": "https://www.wikidata.org/wiki/Q370563",
+            "display_name": "Cloud computing security",
+            "level": 3,
+            "score": 0.6094766855239868
+          },
+          {
+            "id": "https://openalex.org/C85890633",
+            "wikidata": "https://www.wikidata.org/wiki/Q929673",
+            "display_name": "Capability Maturity Model",
+            "level": 3,
+            "score": 0.5936400890350342
+          },
+          {
+            "id": "https://openalex.org/C41008148",
+            "wikidata": "https://www.wikidata.org/wiki/Q21198",
+            "display_name": "Computer science",
+            "level": 0,
+            "score": 0.4546109437942505
+          },
+          {
+            "id": "https://openalex.org/C38652104",
+            "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+            "display_name": "Computer security",
+            "level": 1,
+            "score": 0.44368869066238403
+          },
+          {
+            "id": "https://openalex.org/C144133560",
+            "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+            "display_name": "Business",
+            "level": 0,
+            "score": 0.3156512975692749
+          },
+          {
+            "id": "https://openalex.org/C162853370",
+            "wikidata": "https://www.wikidata.org/wiki/Q39809",
+            "display_name": "Marketing",
+            "level": 1,
+            "score": 0.13049638271331787
+          },
+          {
+            "id": "https://openalex.org/C17744445",
+            "wikidata": "https://www.wikidata.org/wiki/Q36442",
+            "display_name": "Political science",
+            "level": 0,
+            "score": 0.1253226101398468
+          },
+          {
+            "id": "https://openalex.org/C111919701",
+            "wikidata": "https://www.wikidata.org/wiki/Q9135",
+            "display_name": "Operating system",
+            "level": 1,
+            "score": 0.11376655101776123
+          },
+          {
+            "id": "https://openalex.org/C2777904410",
+            "wikidata": "https://www.wikidata.org/wiki/Q7397",
+            "display_name": "Software",
+            "level": 2,
+            "score": 0
+          },
+          {
+            "id": "https://openalex.org/C199539241",
+            "wikidata": "https://www.wikidata.org/wiki/Q7748",
+            "display_name": "Law",
+            "level": 1,
+            "score": 0
+          }
+        ],
+        "mesh": [],
+        "locations_count": 1,
+        "locations": [
+          {
+            "id": "doi:10.56726/irjmets45402",
+            "doi": "https://doi.org/10.56726/irjmets45402",
+            "is_oa": true,
+            "landing_page_url": "http://doi.org/10.56726/irjmets45402",
+            "pdf_url": "https://doi.org/10.56726/irjmets45402",
+            "source": {
+              "id": "https://openalex.org/S4387282513",
+              "display_name": "International Research Journal of Modernization in Engineering Technology and Science",
+              "issn_l": "2582-5208",
+              "issn": [
+                "2582-5208"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": null,
+              "host_organization_name": null,
+              "host_organization_lineage": [],
+              "host_organization_lineage_names": [],
+              "type": "journal"
+            },
+            "license": "other-oa",
+            "license_id": "https://openalex.org/licenses/other-oa",
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "International Research Journal of Modernization in Engineering Technology and Science",
+            "raw_type": "journal-article"
+          }
+        ],
+        "best_oa_location": {
+          "id": "doi:10.56726/irjmets45402",
+          "doi": "https://doi.org/10.56726/irjmets45402",
+          "is_oa": true,
+          "landing_page_url": "http://doi.org/10.56726/irjmets45402",
+          "pdf_url": "https://doi.org/10.56726/irjmets45402",
+          "source": {
+            "id": "https://openalex.org/S4387282513",
+            "display_name": "International Research Journal of Modernization in Engineering Technology and Science",
+            "issn_l": "2582-5208",
+            "issn": [
+              "2582-5208"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "journal"
+          },
+          "license": "other-oa",
+          "license_id": "https://openalex.org/licenses/other-oa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "International Research Journal of Modernization in Engineering Technology and Science",
+          "raw_type": "journal-article"
+        },
+        "sustainable_development_goals": [],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "pdf": true,
+          "grobid_xml": true
+        },
+        "content_urls": {
+          "pdf": "https://content.openalex.org/works/W4387844134.pdf",
+          "grobid_xml": "https://content.openalex.org/works/W4387844134.grobid-xml"
+        },
+        "referenced_works_count": 10,
+        "referenced_works": [
+          "https://openalex.org/W2921273078",
+          "https://openalex.org/W2941071152",
+          "https://openalex.org/W2946364701",
+          "https://openalex.org/W3153283239",
+          "https://openalex.org/W4281251447",
+          "https://openalex.org/W4297371058",
+          "https://openalex.org/W4308318514",
+          "https://openalex.org/W4366320165",
+          "https://openalex.org/W4381333594",
+          "https://openalex.org/W4382894120"
+        ],
+        "related_works": [
+          "https://openalex.org/W7082162720",
+          "https://openalex.org/W7214960530",
+          "https://openalex.org/W12823887",
+          "https://openalex.org/W1018600446",
+          "https://openalex.org/W6930799367",
+          "https://openalex.org/W3000659064",
+          "https://openalex.org/W2770559264",
+          "https://openalex.org/W4297792633",
+          "https://openalex.org/W7141358986",
+          "https://openalex.org/W7090061429"
+        ],
+        "abstract_inverted_index": {
+          "In": [
+            0
+          ],
+          "today's": [
+            1
+          ],
+          "digital": [
+            2,
+            166
+          ],
+          "age": [
+            3
+          ],
+          "with": [
+            4,
+            153
+          ],
+          "cloud": [
+            5,
+            23,
+            72,
+            135,
+            146,
+            160
+          ],
+          "computing": [
+            6
+          ],
+          "at": [
+            7
+          ],
+          "its": [
+            8,
+            40
+          ],
+          "forefront,": [
+            9
+          ],
+          "the": [
+            10,
+            17,
+            54,
+            65,
+            78,
+            84,
+            91,
+            102
+          ],
+          "importance": [
+            11
+          ],
+          "of": [
+            12,
+            36,
+            67,
+            80
+          ],
+          "robust": [
+            13
+          ],
+          "security": [
+            14,
+            117,
+            136,
+            147,
+            161
+          ],
+          "frameworks,": [
+            15
+          ],
+          "especially": [
+            16
+          ],
+          "Shared": [
+            18
+          ],
+          "Responsibility": [
+            19
+          ],
+          "Model": [
+            20,
+            47
+          ],
+          "(SRM)": [
+            21
+          ],
+          "in": [
+            22,
+            108,
+            163
+          ],
+          "security,": [
+            24
+          ],
+          "is": [
+            25
+          ],
+          "increasingly": [
+            26
+          ],
+          "recognized.": [
+            27
+          ],
+          "Literature": [
+            28
+          ],
+          "has": [
+            29
+          ],
+          "focused": [
+            30
+          ],
+          "on": [
+            31,
+            145
+          ],
+          "technical": [
+            32
+          ],
+          "and": [
+            33,
+            90,
+            105,
+            122
+          ],
+          "legal": [
+            34
+          ],
+          "aspects": [
+            35
+          ],
+          "SRM": [
+            37,
+            69
+          ],
+          "deployment": [
+            38,
+            66
+          ],
+          "leaving": [
+            39
+          ],
+          "strategic": [
+            41,
+            155
+          ],
+          "integration": [
+            42
+          ],
+          "through": [
+            43
+          ],
+          "Cloud": [
+            44,
+            94
+          ],
+          "Security": [
+            45,
+            87,
+            95
+          ],
+          "Maturity": [
+            46,
+            88,
+            96
+          ],
+          "(CSMM)": [
+            48
+          ],
+          "underexplored.": [
+            49
+          ],
+          "This": [
+            50
+          ],
+          "research": [
+            51
+          ],
+          "meticulously": [
+            52
+          ],
+          "explores": [
+            53
+          ],
+          "escalating": [
+            55
+          ],
+          "necessity": [
+            56
+          ],
+          "for": [
+            57,
+            114,
+            130,
+            157
+          ],
+          "employing": [
+            58
+          ],
+          "a": [
+            59,
+            68,
+            154
+          ],
+          "CSMM": [
+            60
+          ],
+          "amidst": [
+            61
+          ],
+          "organizations,": [
+            62
+          ],
+          "strategically": [
+            63
+          ],
+          "integrating": [
+            64
+          ],
+          "during": [
+            70
+          ],
+          "their": [
+            71,
+            134,
+            159
+          ],
+          "adoption": [
+            73
+          ],
+          "journey.": [
+            74
+          ],
+          "It": [
+            75
+          ],
+          "delves": [
+            76
+          ],
+          "into": [
+            77
+          ],
+          "nuances": [
+            79
+          ],
+          "two": [
+            81
+          ],
+          "primary": [
+            82
+          ],
+          "CSMMs:": [
+            83
+          ],
+          "vendor-specific": [
+            85
+          ],
+          "\"AWS": [
+            86
+          ],
+          "Model\"": [
+            89
+          ],
+          "vendor-neutral": [
+            92
+          ],
+          "\"CSA": [
+            93
+          ],
+          "Model\".A": [
+            97
+          ],
+          "detailed": [
+            98
+          ],
+          "comparative": [
+            99
+          ],
+          "analysis": [
+            100
+          ],
+          "reveals": [
+            101
+          ],
+          "intricacies,": [
+            103
+          ],
+          "benefits,": [
+            104
+          ],
+          "challenges": [
+            106
+          ],
+          "inherent": [
+            107
+          ],
+          "each": [
+            109
+          ],
+          "model,": [
+            110
+          ],
+          "offering": [
+            111
+          ],
+          "practical": [
+            112
+          ],
+          "insights": [
+            113
+          ],
+          "diverse": [
+            115
+          ],
+          "organizational": [
+            116
+          ],
+          "needs.": [
+            118
+          ],
+          "By": [
+            119
+          ],
+          "blending": [
+            120
+          ],
+          "theoretical": [
+            121
+          ],
+          "pragmatical": [
+            123
+          ],
+          "perspectives,": [
+            124
+          ],
+          "this": [
+            125
+          ],
+          "study": [
+            126
+          ],
+          "provides": [
+            127
+          ],
+          "actionable": [
+            128
+          ],
+          "recommendations": [
+            129
+          ],
+          "organizations": [
+            131,
+            152
+          ],
+          "to": [
+            132
+          ],
+          "customize": [
+            133
+          ],
+          "approach.": [
+            137
+          ],
+          "The": [
+            138
+          ],
+          "manifesto": [
+            139
+          ],
+          "not": [
+            140
+          ],
+          "only": [
+            141
+          ],
+          "augments": [
+            142
+          ],
+          "scholarly": [
+            143
+          ],
+          "discussions": [
+            144
+          ],
+          "maturity": [
+            148
+          ],
+          "but": [
+            149
+          ],
+          "also": [
+            150
+          ],
+          "equips": [
+            151
+          ],
+          "blueprint": [
+            156
+          ],
+          "tailoring": [
+            158
+          ],
+          "initiatives": [
+            162
+          ],
+          "an": [
+            164
+          ],
+          "ever-evolving": [
+            165
+          ],
+          "landscape.": [
+            167
+          ]
+        },
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4387844134",
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 1
+          },
+          {
+            "year": 2023,
+            "cited_by_count": 1
+          }
+        ],
+        "updated_date": "2026-11-29T10:15:13.290424",
+        "created_date": "2023-10-22T00:00:00"
+      }
+    ],
+    "group_by": []
+  }
+}

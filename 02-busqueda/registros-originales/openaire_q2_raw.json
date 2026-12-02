@@ -1,0 +1,3670 @@
+{
+  "date_run": "2026-12-02",
+  "query": "title=\"cloud shared responsibility security\" AND date=2018-01-01..2026-12-31",
+  "url": "https://api.openaire.eu/search/publications?title=cloud%20shared%20responsibility%20security&fromDateAccepted=2018-01-01&toDateAccepted=2026-12-31&format=json&size=100",
+  "response": {
+    "response": {
+      "header": {
+        "query": {
+          "$": "(oaftype exact result) and (resulttypeid exact publication) and (resulttitle exact \"cloud\") and (resulttitle exact \"shared\") and (resulttitle exact \"responsibility\") and (resulttitle exact \"security\") and (resultdateofacceptance within \"2018-01-01 2026-12-31\")"
+        },
+        "locale": {
+          "$": "en_US"
+        },
+        "size": {
+          "$": 100
+        },
+        "page": {
+          "$": 1
+        },
+        "total": {
+          "$": 9
+        },
+        "fields": null
+      },
+      "results": {
+        "result": [
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_dedup___::6adc7ff98bdb2fe4d6cc8e5c376a4677"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:45:57.115644369"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": [
+                    {
+                      "@name": "Datacite",
+                      "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                    },
+                    {
+                      "@name": "ZENODO",
+                      "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                    }
+                  ],
+                  "originalId": [
+                    {
+                      "$": "50|datacite____::6adc7ff98bdb2fe4d6cc8e5c376a4677"
+                    },
+                    {
+                      "$": "10.5281/zenodo.22287542"
+                    },
+                    {
+                      "$": "50|datacite____::a9aa8bdb0062d6d5efba7f5cfca40aa5"
+                    },
+                    {
+                      "$": "10.5281/zenodo.22287543"
+                    },
+                    {
+                      "$": "oai:zenodo.org:22287543"
+                    },
+                    {
+                      "$": "50|od______2659::a9aa8bdb0062d6d5efba7f5cfca40aa5"
+                    }
+                  ],
+                  "pid": [
+                    {
+                      "@classid": "doi",
+                      "@classname": "Digital Object Identifier",
+                      "@schemeid": "dnet:pid_types",
+                      "@schemename": "dnet:pid_types",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:actionset",
+                      "@trust": "0.9",
+                      "$": "10.5281/zenodo.22287542"
+                    },
+                    {
+                      "@classid": "doi",
+                      "@classname": "Digital Object Identifier",
+                      "@schemeid": "dnet:pid_types",
+                      "@schemename": "dnet:pid_types",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:actionset",
+                      "@trust": "0.9",
+                      "$": "10.5281/zenodo.22287543"
+                    }
+                  ],
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.1386883E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "Cloud Security Risks and Shared Responsibility Mitigations"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": {
+                    "@rank": "1",
+                    "@name": "Joshua A.",
+                    "@surname": "Wortz",
+                    "@orcid": "0009-0003-6722-1019",
+                    "$": "Wortz, Joshua A."
+                  },
+                  "dateofacceptance": {
+                    "$": "2025-02-10"
+                  },
+                  "description": [
+                    {
+                      "$": "Cloud computing has transformed modern IT infrastructure by offering scalable, on-demand access to resources and services. However, cloud environments face significant security risks due to their internet-based nature. Cyber threats such as unauthorized access, malware infections, and denial of service (DoS) attacks can compromise data confidentiality, integrity, and availability. We will examine these three risks by analyzing their manifestations, real-world examples, and mitigation strategies to safeguard cloud environments."
+                    },
+                    {
+                      "$": "University of San Diego, CSOL500: Foundations of Cyber Security"
+                    }
+                  ],
+                  "subject": [
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "$": "Cybersecurity"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    },
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "$": "ADDIOI"
+                    },
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "$": "Risk Assessment"
+                    },
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "$": "CSOL500"
+                    },
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "$": "Foundations"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "issued",
+                      "@classname": "issued",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-02-10"
+                    },
+                    {
+                      "@classid": "updated",
+                      "@classname": "updated",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:crosswalk:repository",
+                      "@trust": "0.9",
+                      "$": "2026-09-03"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Zenodo"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "UNKNOWN",
+                    "@classname": "UNKNOWN",
+                    "@schemeid": "dnet:dataCite_resource",
+                    "@schemename": "dnet:dataCite_resource"
+                  },
+                  "context": {
+                    "@id": "eosc",
+                    "@label": "EOSC",
+                    "@type": "ri"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": true
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.8"
+                    },
+                    "inferenceprovenance": {
+                      "$": "dedup-result-decisiontree-v4"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:dedup",
+                      "@classname": "Inferred by OpenAIRE",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": {
+                    "rel": {
+                      "@inferred": true,
+                      "@trust": "1.0",
+                      "@inferenceprovenance": "openaire:affiliation:rawaff",
+                      "@provenanceaction": "result:organization:openaireinference",
+                      "to": {
+                        "@class": "hasAuthorInstitution",
+                        "@scheme": "dnet:result_organization_relations",
+                        "@type": "organization",
+                        "$": "openorgs____::950d361c5c26e1728174c8d7a937fc01"
+                      },
+                      "legalshortname": {
+                        "$": "SDSU"
+                      },
+                      "country": {
+                        "@classid": "US",
+                        "@classname": "United States",
+                        "@schemeid": "dnet:countries",
+                        "@schemename": "dnet:countries"
+                      },
+                      "websiteurl": {
+                        "$": "http://www.sdsu.edu/"
+                      },
+                      "legalname": {
+                        "$": "San Diego State University"
+                      }
+                    }
+                  },
+                  "children": {
+                    "result": [
+                      {
+                        "@objidentifier": "doi_________::a9aa8bdb0062d6d5efba7f5cfca40aa5",
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.22287543"
+                        },
+                        "creator": {
+                          "$": "Wortz, Joshua A."
+                        },
+                        "publisher": {
+                          "$": "Zenodo"
+                        },
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "Cloud Security Risks and Shared Responsibility Mitigations"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "instance": [
+                          {
+                            "accessright": {
+                              "@classid": "UNKNOWN",
+                              "@classname": "unspecified",
+                              "@schemeid": "dnet:access_modes",
+                              "@schemename": "dnet:access_modes"
+                            },
+                            "hostedby": {
+                              "@name": "ZENODO",
+                              "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                            },
+                            "dateofacceptance": {
+                              "$": "2025-02-10"
+                            },
+                            "instancetype": {
+                              "@classid": "0017",
+                              "@classname": "Report",
+                              "@schemeid": "dnet:publication_resource",
+                              "@schemename": "dnet:publication_resource"
+                            },
+                            "refereed": {
+                              "@classid": "0002",
+                              "@classname": "nonPeerReviewed",
+                              "@schemeid": "dnet:review_levels",
+                              "@schemename": "dnet:review_levels"
+                            },
+                            "license": {
+                              "$": "CC BY"
+                            },
+                            "url": {
+                              "$": "https://dx.doi.org/10.5281/zenodo.22287543"
+                            },
+                            "webresource": {
+                              "url": {
+                                "$": "https://dx.doi.org/10.5281/zenodo.22287543"
+                              }
+                            }
+                          },
+                          {
+                            "accessright": {
+                              "@classid": "OPEN",
+                              "@classname": "Open Access",
+                              "@schemeid": "dnet:access_modes",
+                              "@schemename": "dnet:access_modes"
+                            },
+                            "hostedby": {
+                              "@name": "ZENODO",
+                              "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                            },
+                            "dateofacceptance": {
+                              "$": "2025-02-10"
+                            },
+                            "instancetype": {
+                              "@classid": "0017",
+                              "@classname": "Report",
+                              "@schemeid": "dnet:publication_resource",
+                              "@schemename": "dnet:publication_resource"
+                            },
+                            "refereed": {
+                              "@classid": "0002",
+                              "@classname": "nonPeerReviewed",
+                              "@schemeid": "dnet:review_levels",
+                              "@schemename": "dnet:review_levels"
+                            },
+                            "license": {
+                              "$": "CC BY"
+                            },
+                            "url": [
+                              {
+                                "$": "http://dx.doi.org/10.5281/zenodo.22287543"
+                              },
+                              {
+                                "$": "https://zenodo.org/records/22287543"
+                              }
+                            ],
+                            "webresource": [
+                              {
+                                "url": {
+                                  "$": "http://dx.doi.org/10.5281/zenodo.22287543"
+                                }
+                              },
+                              {
+                                "url": {
+                                  "$": "https://zenodo.org/records/22287543"
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "collectedfrom": [
+                          {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          },
+                          {
+                            "@name": "Datacite",
+                            "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                          }
+                        ],
+                        "description": {
+                          "$": "Cloud computing has transformed modern IT infrastructure by offering scalable, on-demand access to resources and services. However, cloud environments face significant security risks due to their internet-based nature. Cyber threats such as unauthorized access, malware infections, and denial of service (DoS) attacks can compromise data confidentiality, integrity, and availability. We will examine these three risks by analyzing their manifestations, real-world examples, and mitigation strategies "
+                        },
+                        "dateofacceptance": {
+                          "$": "2025-02-10"
+                        }
+                      },
+                      {
+                        "@objidentifier": "doi_________::6adc7ff98bdb2fe4d6cc8e5c376a4677",
+                        "creator": {
+                          "$": "Wortz, Joshua A."
+                        },
+                        "publisher": {
+                          "$": "Zenodo"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.22287542"
+                        },
+                        "instance": {
+                          "accessright": {
+                            "@classid": "UNKNOWN",
+                            "@classname": "unspecified",
+                            "@schemeid": "dnet:access_modes",
+                            "@schemename": "dnet:access_modes"
+                          },
+                          "hostedby": {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          },
+                          "dateofacceptance": {
+                            "$": "2025-02-10"
+                          },
+                          "instancetype": {
+                            "@classid": "0017",
+                            "@classname": "Report",
+                            "@schemeid": "dnet:publication_resource",
+                            "@schemename": "dnet:publication_resource"
+                          },
+                          "refereed": {
+                            "@classid": "0002",
+                            "@classname": "nonPeerReviewed",
+                            "@schemeid": "dnet:review_levels",
+                            "@schemename": "dnet:review_levels"
+                          },
+                          "license": {
+                            "$": "CC BY"
+                          },
+                          "url": {
+                            "$": "https://dx.doi.org/10.5281/zenodo.22287542"
+                          },
+                          "webresource": {
+                            "url": {
+                              "$": "https://dx.doi.org/10.5281/zenodo.22287542"
+                            }
+                          }
+                        },
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "Cloud Security Risks and Shared Responsibility Mitigations"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "description": {
+                          "$": "Cloud computing has transformed modern IT infrastructure by offering scalable, on-demand access to resources and services. However, cloud environments face significant security risks due to their internet-based nature. Cyber threats such as unauthorized access, malware infections, and denial of service (DoS) attacks can compromise data confidentiality, integrity, and availability. We will examine these three risks by analyzing their manifestations, real-world examples, and mitigation strategies "
+                        },
+                        "dateofacceptance": {
+                          "$": "2025-02-10"
+                        },
+                        "collectedfrom": {
+                          "@name": "Datacite",
+                          "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                        }
+                      }
+                    ],
+                    "instance": [
+                      {
+                        "accessright": {
+                          "@classid": "OPEN",
+                          "@classname": "Open Access",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": [
+                          {
+                            "@name": "Datacite",
+                            "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                          },
+                          {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          }
+                        ],
+                        "hostedby": [
+                          {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          },
+                          {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          }
+                        ],
+                        "dateofacceptance": {
+                          "$": "2025-02-10"
+                        },
+                        "instancetype": {
+                          "@classid": "0017",
+                          "@classname": "Report",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": [
+                          {
+                            "@classid": "doi",
+                            "@classname": "Digital Object Identifier",
+                            "@schemeid": "dnet:pid_types",
+                            "@schemename": "dnet:pid_types",
+                            "@inferred": false,
+                            "@provenanceaction": "sysimport:actionset",
+                            "@trust": "0.9",
+                            "$": "10.5281/zenodo.22287543"
+                          },
+                          {
+                            "@classid": "doi",
+                            "@classname": "Digital Object Identifier",
+                            "@schemeid": "dnet:pid_types",
+                            "@schemename": "dnet:pid_types",
+                            "@inferred": false,
+                            "@provenanceaction": "sysimport:crosswalk:repository",
+                            "@trust": "0.9",
+                            "$": "10.5281/zenodo.22287543"
+                          }
+                        ],
+                        "alternateidentifier": {
+                          "@classid": "oai",
+                          "@classname": "Open Archives Initiative",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "oai:zenodo.org:22287543"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "CC BY"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://doi.org/10.5281/zenodo.22287543"
+                          }
+                        }
+                      },
+                      {
+                        "accessright": {
+                          "@classid": "UNKNOWN",
+                          "@classname": "unspecified",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "Datacite",
+                          "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                        },
+                        "hostedby": {
+                          "@name": "ZENODO",
+                          "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                        },
+                        "dateofacceptance": {
+                          "$": "2025-02-10"
+                        },
+                        "instancetype": {
+                          "@classid": "0017",
+                          "@classname": "Report",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.22287542"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "CC BY"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://doi.org/10.5281/zenodo.22287542"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_________::3c666ca0f6d64908f4cd3a6b5380f052"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:45:39.791955445"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.34218/ijitmis_16_01_026"
+                    },
+                    {
+                      "$": "50|doiboost____|3c666ca0f6d64908f4cd3a6b5380f052"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.34218/ijitmis_16_01_026"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.1386883E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "DEMYSTIFYING CLOUD SECURITY: UNDERSTANDING SHARED RESPONSIBILITY MODELS"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": {
+                    "@rank": "1",
+                    "@name": "Prakash Reddy",
+                    "@surname": "Vanga",
+                    "$": "Prakash Reddy Vanga"
+                  },
+                  "dateofacceptance": {
+                    "$": "2025-02-24"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-02-25"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-02-24"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "IAEME Publication"
+                  },
+                  "source": {
+                    "$": "Crossref"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "openaccesscolor": {
+                    "$": "gold"
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "journal": {
+                    "@issn": "0976-6405",
+                    "@eissn": "0976-6413",
+                    "@ep": "357",
+                    "@sp": "347",
+                    "@vol": "16",
+                    "$": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": false
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.91"
+                    },
+                    "inferenceprovenance": {
+                      "$": "null"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:actionset",
+                      "@classname": "Harvested",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": null,
+                  "children": {
+                    "instance": {
+                      "accessright": {
+                        "@classid": "OPEN",
+                        "@classname": "Open Access",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+                        "@id": "issn___print::d181f9472a2920ce39bba9066eea11a8"
+                      },
+                      "dateofacceptance": {
+                        "$": "2025-02-24"
+                      },
+                      "instancetype": {
+                        "@classid": "0001",
+                        "@classname": "Article",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.34218/ijitmis_16_01_026"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.34218/ijitmis_16_01_026"
+                        }
+                      }
+                    }
+                  }
+                },
+                "extraInfo": {
+                  "@name": "result reference list",
+                  "@typology": "reference list",
+                  "@provenance": "iis::document_referencedDocuments",
+                  "@trust": "0.9",
+                  "references": {
+                    "reference": [
+                      {
+                        "@position": "1",
+                        "rawText": {
+                          "$": "Flexera, \"2024 State of the Cloud Report,\" Flexera Software LLC. [Online]. Available: https://info.flexera.com/CM-REPORT-State-of-the-Cloud-2024-Thanks?revisit Thales Group, \"2024 Cloud Security Study,\" Thales Group Security Research, 2024."
+                        }
+                      },
+                      {
+                        "@position": "2",
+                        "rawText": {
+                          "$": "[Online]. Available: https://cpl.thalesgroup.com/sites/default/files/content/cloudsecurity/2024/2024-thales-cloud-security-study-global-edition.pdf TerryLanfear et al., \"Shared responsibility in the cloud,\" Microsoft Azure, 2024."
+                        }
+                      },
+                      {
+                        "@position": "3",
+                        "rawText": {
+                          "$": "[Online]. Available: https://learn.microsoft.com/enus/azure/security/fundamentals/shared-responsibility CrowdStrike, \"Protectors of the Cloud: Combating the Rise in Threats to Cloud Environments,\" CrowdStrike Inc.. [Online]. Available: Amazon Web Services, \"Security,\" Amazon Web Services Inc., 2024. [Online]."
+                        }
+                      },
+                      {
+                        "@position": "4",
+                        "rawText": {
+                          "$": "Available: https://wa.aws.amazon.com/wellarchitected/2020-07-02T19-33- 23/wat.pillar.security.en.html Citation: Prakash Reddy Vanga. (2025). Demystifying Cloud Security: Understanding Shared Responsibility Models. International Journal of Information Technology & Management Information System (IJITMIS), 16(1), 347-357."
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_________::47f1e37bfe8f480f326215574bfd0d48"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:31:54.533765285"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.34218/ijcet_16_01_058"
+                    },
+                    {
+                      "$": "50|doiboost____|47f1e37bfe8f480f326215574bfd0d48"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.34218/ijcet_16_01_058"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.1386883E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "CLOUD SECURITY 101: UNDERSTANDING SHARED RESPONSIBILITY AND SECURING YOUR DATA"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": {
+                    "@rank": "1",
+                    "@name": "Deneesh",
+                    "@surname": "Narayanasamy",
+                    "$": "Deneesh Narayanasamy"
+                  },
+                  "dateofacceptance": {
+                    "$": "2025-01-17"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-01-18"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-01-17"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "IAEME Publication"
+                  },
+                  "source": {
+                    "$": "Crossref"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "openaccesscolor": {
+                    "$": "gold"
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "journal": {
+                    "@issn": "0976-6367",
+                    "@eissn": "0976-6375",
+                    "@ep": "716",
+                    "@sp": "704",
+                    "@vol": "16",
+                    "$": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING AND TECHNOLOGY"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": false
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.91"
+                    },
+                    "inferenceprovenance": {
+                      "$": "null"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:actionset",
+                      "@classname": "Harvested",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": null,
+                  "children": {
+                    "instance": {
+                      "accessright": {
+                        "@classid": "OPEN",
+                        "@classname": "Open Access",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY",
+                        "@id": "issn___print::6e035ff0abab6473f7806b05f5a3291b"
+                      },
+                      "dateofacceptance": {
+                        "$": "2025-01-17"
+                      },
+                      "instancetype": {
+                        "@classid": "0001",
+                        "@classname": "Article",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.34218/ijcet_16_01_058"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.34218/ijcet_16_01_058"
+                        }
+                      }
+                    }
+                  }
+                },
+                "extraInfo": {
+                  "@name": "result reference list",
+                  "@typology": "reference list",
+                  "@provenance": "iis::document_referencedDocuments",
+                  "@trust": "0.9",
+                  "references": {
+                    "reference": {
+                      "@position": "1",
+                      "rawText": {
+                        "$": "[1] [2] [3] [4] Gartner, Inc., \"Gartner Forecasts Worldwide Public Cloud End-User Spending to Surpass $675 Billion in 2024,\" 2024. [Online]. Available: https://www.gartner.com/en/newsroom/press-releases/2024-05-20-gartner-forecastsworldwide-public-cloud-end-user-spending-to-surpass-675-billion-in-2024 Thales Group, \"2024 Cloud Security Study,\" https://cpl.thalesgroup.com/cloud-security-research M. Hiregange, \"Global Critical Infrastructure Protection: A 2024 Snapshot,\" LinkedIn, 2024. [Online]. Available: https://www.linkedin.com/pulse/global-criticalinfrastructure-protection-2024-manjunath-hiregange-syvdf 2024."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_________::4dfcc940ecec79d7728ba84637f20c08"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:59:21.881345661"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.52710/cfs.850"
+                    },
+                    {
+                      "$": "50|doiboost____|4dfcc940ecec79d7728ba84637f20c08"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.52710/cfs.850"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.1386883E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "From Shared Responsibility to Shared Fate: Redefining Cloud Security Paradigms in Multi-Cloud Environments"
+                  },
+                  "bestaccessright": {
+                    "@classid": "UNKNOWN",
+                    "@classname": "unspecified",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": {
+                    "@rank": "1",
+                    "@surname": "Sindhu Simhadri",
+                    "$": "null Sindhu Simhadri"
+                  },
+                  "dateofacceptance": {
+                    "$": "2025-12-23"
+                  },
+                  "description": {
+                    "$": "<jats:p>Cloud computing has become integral to the digital ecosystem, with projected revenues exceeding 2 trillion dollars by 2030. The traditional Shared Responsibility Model, which delineates security boundaries between cloud service providers and customers across IaaS, PaaS, and SaaS models, faces significant challenges. High-profile security breaches, including the 2019 Capital One and Toyota incidents, demonstrate the limitations of this framework. Customers often lack visibility into infrastructure layers, struggle with expertise gaps, and face complexity in multi-cloud environments. Industry projections indicate a 45% increase in focus on preventing cloud misconfigurations by 2026. The emerging Shared Fate Model addresses these challenges by shifting from delegated responsibilities to shared ownership, aligning incentives between providers and customers. This model incorporates continuous security monitoring, application validation frameworks, and collaborative threat detection. Artificial intelligence plays a crucial role in enabling this transition through automated security operations and predictive capabilities. The future trajectory points toward standardized shared control frameworks across cloud services, establishing consistent security postures and becoming the expected standard for critical applications.</jats:p>"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-12-23"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-12-23"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Auricle Global Society of Education and Research"
+                  },
+                  "source": {
+                    "$": "Crossref"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "journal": {
+                    "@issn": "1361-3723",
+                    "@eissn": "1873-7056",
+                    "@ep": "2038",
+                    "@sp": "2030",
+                    "$": "Computer Fraud and Security"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": false
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.91"
+                    },
+                    "inferenceprovenance": {
+                      "$": "null"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:actionset",
+                      "@classname": "Harvested",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": {
+                    "rel": {
+                      "@inferred": true,
+                      "@trust": "1.0",
+                      "@inferenceprovenance": "openaire:affiliation:rawaff",
+                      "@provenanceaction": "result:organization:openaireinference",
+                      "to": {
+                        "@class": "hasAuthorInstitution",
+                        "@scheme": "dnet:result_organization_relations",
+                        "@type": "organization",
+                        "$": "openorgs____::812396d77492b77c66f496f5fc480c16"
+                      },
+                      "websiteurl": {
+                        "$": "http://www.amazon.com/"
+                      },
+                      "legalname": {
+                        "$": "Amazon (United States)"
+                      },
+                      "legalshortname": {
+                        "$": "Amazon (United States)"
+                      },
+                      "country": {
+                        "@classid": "US",
+                        "@classname": "United States",
+                        "@schemeid": "dnet:countries",
+                        "@schemename": "dnet:countries"
+                      }
+                    }
+                  },
+                  "children": {
+                    "instance": {
+                      "accessright": {
+                        "@classid": "UNKNOWN",
+                        "@classname": "unspecified",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "Computer Fraud & Security",
+                        "@id": "issn___print::4acb0a014cf00016586038ef4c64f1c2"
+                      },
+                      "dateofacceptance": {
+                        "$": "2025-12-23"
+                      },
+                      "instancetype": {
+                        "@classid": "0001",
+                        "@classname": "Article",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.52710/cfs.850"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.52710/cfs.850"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_dedup___::0c8b1535c9e975254caec23bf3f3ec92"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:58:02.610415694"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.1201/9781003146711-3"
+                    },
+                    {
+                      "$": "50|doiboost____|0c8b1535c9e975254caec23bf3f3ec92"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.1201/9781003146711-3"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.4821876E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "4.9068136E-9",
+                      "@class": "C4"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "6",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "7",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "3.76",
+                      "@class": "C4"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "1",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "Cloud Computing Security                   Framework Based on Shared Responsibility Models"
+                  },
+                  "bestaccessright": {
+                    "@classid": "UNKNOWN",
+                    "@classname": "unspecified",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": [
+                    {
+                      "@rank": "1",
+                      "@name": "Umesh Kumar",
+                      "@surname": "Singh",
+                      "$": "Umesh Kumar Singh"
+                    },
+                    {
+                      "@rank": "2",
+                      "@name": "Abhishek",
+                      "@surname": "Sharma",
+                      "$": "Abhishek Sharma"
+                    }
+                  ],
+                  "dateofacceptance": {
+                    "$": "2021-11-04"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "eng",
+                    "@classname": "English",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2021-11-04"
+                    },
+                    {
+                      "@classid": "published-print",
+                      "@classname": "published-print",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2021-11-04"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Informa UK Limited"
+                  },
+                  "source": [
+                    {
+                      "$": "Crossref"
+                    },
+                    {
+                      "$": "Cyber-Physical, IoT, and Autonomous Systems in Industry 4.0 ISBN: 9781003146711"
+                    }
+                  ],
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": true
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.8"
+                    },
+                    "inferenceprovenance": {
+                      "$": "dedup-result-decisiontree-v4"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:dedup",
+                      "@classname": "Inferred by OpenAIRE",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": null,
+                  "children": {
+                    "result": [
+                      {
+                        "@objidentifier": "doi_________::0c8b1535c9e975254caec23bf3f3ec92",
+                        "creator": [
+                          {
+                            "$": "Abhishek Sharma"
+                          },
+                          {
+                            "$": "Umesh Kumar Singh"
+                          }
+                        ],
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "Cloud Computing Security                   Framework Based on Shared Responsibility Models"
+                        },
+                        "instance": {
+                          "accessright": {
+                            "@classid": "UNKNOWN",
+                            "@classname": "unspecified",
+                            "@schemeid": "dnet:access_modes",
+                            "@schemename": "dnet:access_modes"
+                          },
+                          "hostedby": {
+                            "@name": "Unknown Repository",
+                            "@id": "openaire____::55045bd2a65019fd8e6741a755395c8c"
+                          },
+                          "dateofacceptance": {
+                            "$": "2021-11-04"
+                          },
+                          "instancetype": {
+                            "@classid": "0013",
+                            "@classname": "Part of book or chapter of book",
+                            "@schemeid": "dnet:publication_resource",
+                            "@schemename": "dnet:publication_resource"
+                          },
+                          "refereed": {
+                            "@classid": "0001",
+                            "@classname": "peerReviewed",
+                            "@schemeid": "dnet:review_levels",
+                            "@schemename": "dnet:review_levels"
+                          },
+                          "url": {
+                            "$": "https://doi.org/10.1201/9781003146711-3"
+                          },
+                          "webresource": {
+                            "url": {
+                              "$": "https://doi.org/10.1201/9781003146711-3"
+                            }
+                          }
+                        },
+                        "publisher": {
+                          "$": "Informa UK Limited"
+                        },
+                        "dateofacceptance": {
+                          "$": "2021-11-04"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "collectedfrom": {
+                          "@name": "Crossref",
+                          "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "10.1201/9781003146711-3"
+                        }
+                      }
+                    ],
+                    "instance": {
+                      "accessright": {
+                        "@classid": "UNKNOWN",
+                        "@classname": "unspecified",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "Unknown Repository",
+                        "@id": "openaire____::55045bd2a65019fd8e6741a755395c8c"
+                      },
+                      "dateofacceptance": {
+                        "$": "2021-11-04"
+                      },
+                      "instancetype": {
+                        "@classid": "0013",
+                        "@classname": "Part of book or chapter of book",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.1201/9781003146711-3"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.1201/9781003146711-3"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_dedup___::2ac824b9d6cecf6ea07510194f70ddd4"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:50:03.587221026"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": [
+                    {
+                      "@name": "Crossref",
+                      "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                    },
+                    {
+                      "@name": "DBLP",
+                      "@id": "openaire____::d8b68cc0a53121f6f896883a7d60c1db"
+                    }
+                  ],
+                  "originalId": [
+                    {
+                      "$": "10.1007/978-3-032-16848-1_33"
+                    },
+                    {
+                      "$": "50|doiboost____|2ac824b9d6cecf6ea07510194f70ddd4"
+                    },
+                    {
+                      "$": "50|dblp________::be009e6f51d82f7df3fdc2ea21f186de"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.1007/978-3-032-16848-1_33"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.478865E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": [
+                    {
+                      "@classid": "main title",
+                      "@classname": "main title",
+                      "@schemeid": "dnet:dataCite_title",
+                      "@schemename": "dnet:dataCite_title",
+                      "$": "Systematic Literature Review on Security in Cloud Computing: Shared Responsibility, Standards, and Emerging Trends"
+                    },
+                    {
+                      "@classid": "main title",
+                      "@classname": "main title",
+                      "@schemeid": "dnet:dataCite_title",
+                      "@schemename": "dnet:dataCite_title",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:crosswalk:repository",
+                      "@trust": "0.9",
+                      "$": "Systematic Literature Review on Security in Cloud Computing: Shared Responsibility, Standards, and Emerging Trends."
+                    }
+                  ],
+                  "bestaccessright": {
+                    "@classid": "CLOSED",
+                    "@classname": "Closed Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": [
+                    {
+                      "@rank": "1",
+                      "$": "Rafael Letra"
+                    },
+                    {
+                      "@rank": "2",
+                      "$": "Daniel Oliveira 0015"
+                    },
+                    {
+                      "@rank": "3",
+                      "@orcid": "0000-0002-9602-0692",
+                      "$": "Teresa Guarda"
+                    }
+                  ],
+                  "dateofacceptance": {
+                    "$": "2026-01-01"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "eng",
+                    "@classname": "English",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2026-03-06"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2026-04-01"
+                    },
+                    {
+                      "@classid": "published-print",
+                      "@classname": "published-print",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2026-01-01"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Springer Nature Switzerland"
+                  },
+                  "source": [
+                    {
+                      "$": "Crossref"
+                    },
+                    {
+                      "$": "Communications in Computer and Information Science ISBN: 9783032168474"
+                    }
+                  ],
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": true
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.8"
+                    },
+                    "inferenceprovenance": {
+                      "$": "dedup-result-decisiontree-v4"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:dedup",
+                      "@classname": "Inferred by OpenAIRE",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": {
+                    "rel": [
+                      {
+                        "@inferred": true,
+                        "@trust": "1.0",
+                        "@inferenceprovenance": "openaire:affiliation:rawaff",
+                        "@provenanceaction": "result:organization:openaireinference",
+                        "to": {
+                          "@class": "hasAuthorInstitution",
+                          "@scheme": "dnet:result_organization_relations",
+                          "@type": "organization",
+                          "$": "openorgs____::ec64e759692e550c928722f5bebb5130"
+                        },
+                        "country": {
+                          "@classid": "PT",
+                          "@classname": "Portugal",
+                          "@schemeid": "dnet:countries",
+                          "@schemename": "dnet:countries"
+                        },
+                        "legalname": {
+                          "$": "Instituto Superior de Gestão e Administração de Santarém"
+                        },
+                        "legalshortname": {
+                          "$": "ISLA"
+                        },
+                        "websiteurl": {
+                          "$": "http://www.islasantarem.pt"
+                        }
+                      },
+                      {
+                        "@inferred": true,
+                        "@trust": "1.0",
+                        "@inferenceprovenance": "openaire:affiliation:rawaff",
+                        "@provenanceaction": "result:organization:openaireinference",
+                        "to": {
+                          "@class": "hasAuthorInstitution",
+                          "@scheme": "dnet:result_organization_relations",
+                          "@type": "organization",
+                          "$": "openorgs____::74cd43b55137e040b2edc4623353d6c3"
+                        },
+                        "legalname": {
+                          "$": "Universidad Estatal Península de Santa Elena"
+                        },
+                        "legalshortname": {
+                          "$": "UPSE"
+                        },
+                        "country": {
+                          "@classid": "EC",
+                          "@classname": "Ecuador",
+                          "@schemeid": "dnet:countries",
+                          "@schemename": "dnet:countries"
+                        },
+                        "websiteurl": {
+                          "$": "https://www.upse.edu.ec"
+                        }
+                      }
+                    ]
+                  },
+                  "children": {
+                    "result": [
+                      {
+                        "@objidentifier": "dblp________::be009e6f51d82f7df3fdc2ea21f186de",
+                        "creator": [
+                          {
+                            "$": "Rafael Letra"
+                          },
+                          {
+                            "$": "Daniel Oliveira 0015"
+                          },
+                          {
+                            "$": "Teresa Guarda"
+                          }
+                        ],
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:crosswalk:repository",
+                          "@trust": "0.9",
+                          "$": "Systematic Literature Review on Security in Cloud Computing: Shared Responsibility, Standards, and Emerging Trends."
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "collectedfrom": {
+                          "@name": "DBLP",
+                          "@id": "openaire____::d8b68cc0a53121f6f896883a7d60c1db"
+                        },
+                        "instance": {
+                          "accessright": {
+                            "@classid": "UNKNOWN",
+                            "@classname": "unspecified",
+                            "@schemeid": "dnet:access_modes",
+                            "@schemename": "dnet:access_modes"
+                          },
+                          "hostedby": {
+                            "@name": "DBLP",
+                            "@id": "openaire____::d8b68cc0a53121f6f896883a7d60c1db"
+                          },
+                          "instancetype": {
+                            "@classid": "0004",
+                            "@classname": "Conference object",
+                            "@schemeid": "dnet:publication_resource",
+                            "@schemename": "dnet:publication_resource"
+                          },
+                          "refereed": {
+                            "@classid": "0002",
+                            "@classname": "nonPeerReviewed",
+                            "@schemeid": "dnet:review_levels",
+                            "@schemename": "dnet:review_levels"
+                          },
+                          "url": [
+                            {
+                              "$": "https://dblp.org/rec/conf/artiis/LetraOG25.html"
+                            },
+                            {
+                              "$": "https://doi.org/10.1007/978-3-032-16848-1_33"
+                            }
+                          ],
+                          "webresource": [
+                            {
+                              "url": {
+                                "$": "https://dblp.org/rec/conf/artiis/LetraOG25.html"
+                              }
+                            },
+                            {
+                              "url": {
+                                "$": "https://doi.org/10.1007/978-3-032-16848-1_33"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "@objidentifier": "doi_________::2ac824b9d6cecf6ea07510194f70ddd4",
+                        "creator": [
+                          {
+                            "$": "Rafael Letra"
+                          },
+                          {
+                            "$": "Daniel Oliveira"
+                          },
+                          {
+                            "$": "Teresa Guarda"
+                          }
+                        ],
+                        "dateofacceptance": {
+                          "$": "2026-01-01"
+                        },
+                        "publisher": {
+                          "$": "Springer Nature Switzerland"
+                        },
+                        "instance": {
+                          "accessright": {
+                            "@classid": "CLOSED",
+                            "@classname": "Closed Access",
+                            "@schemeid": "dnet:access_modes",
+                            "@schemename": "dnet:access_modes"
+                          },
+                          "hostedby": {
+                            "@name": "Unknown Repository",
+                            "@id": "openaire____::55045bd2a65019fd8e6741a755395c8c"
+                          },
+                          "dateofacceptance": {
+                            "$": "2026-01-01"
+                          },
+                          "instancetype": {
+                            "@classid": "0013",
+                            "@classname": "Part of book or chapter of book",
+                            "@schemeid": "dnet:publication_resource",
+                            "@schemename": "dnet:publication_resource"
+                          },
+                          "refereed": {
+                            "@classid": "0001",
+                            "@classname": "peerReviewed",
+                            "@schemeid": "dnet:review_levels",
+                            "@schemename": "dnet:review_levels"
+                          },
+                          "license": {
+                            "$": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+                          },
+                          "url": {
+                            "$": "https://doi.org/10.1007/978-3-032-16848-1_33"
+                          },
+                          "webresource": {
+                            "url": {
+                              "$": "https://doi.org/10.1007/978-3-032-16848-1_33"
+                            }
+                          }
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "10.1007/978-3-032-16848-1_33"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "collectedfrom": {
+                          "@name": "Crossref",
+                          "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                        },
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "Systematic Literature Review on Security in Cloud Computing: Shared Responsibility, Standards, and Emerging Trends"
+                        }
+                      }
+                    ],
+                    "instance": [
+                      {
+                        "accessright": {
+                          "@classid": "UNKNOWN",
+                          "@classname": "unspecified",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "DBLP",
+                          "@id": "openaire____::d8b68cc0a53121f6f896883a7d60c1db"
+                        },
+                        "hostedby": {
+                          "@name": "DBLP",
+                          "@id": "openaire____::d8b68cc0a53121f6f896883a7d60c1db"
+                        },
+                        "instancetype": {
+                          "@classid": "0004",
+                          "@classname": "Conference object",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "alternateidentifier": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "10.1007/978-3-032-16848-1_33"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://dblp.org/rec/conf/artiis/LetraOG25.html"
+                          }
+                        }
+                      },
+                      {
+                        "accessright": {
+                          "@classid": "CLOSED",
+                          "@classname": "Closed Access",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "Crossref",
+                          "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                        },
+                        "hostedby": {
+                          "@name": "Unknown Repository",
+                          "@id": "openaire____::55045bd2a65019fd8e6741a755395c8c"
+                        },
+                        "dateofacceptance": {
+                          "$": "2026-01-01"
+                        },
+                        "instancetype": {
+                          "@classid": "0013",
+                          "@classname": "Part of book or chapter of book",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "10.1007/978-3-032-16848-1_33"
+                        },
+                        "refereed": {
+                          "@classid": "0001",
+                          "@classname": "peerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://doi.org/10.1007/978-3-032-16848-1_33"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_________::9d4d76f7de79d467a98034edd263732c"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:48:38.228949762"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.17148/iarjset.2025.12604"
+                    },
+                    {
+                      "$": "50|doiboost____|9d4d76f7de79d467a98034edd263732c"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.17148/iarjset.2025.12604"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "2.1386883E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "Addressing the Shared Responsibility Model in Google Cloud: A Practical Guide to Data Security and Compliance"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "dateofacceptance": {
+                    "$": "2025-06-01"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-06-02"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-06-01"
+                    },
+                    {
+                      "@classid": "published-print",
+                      "@classname": "published-print",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2025-06-01"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Tejass Publishers"
+                  },
+                  "source": {
+                    "$": "Crossref"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "openaccesscolor": {
+                    "$": "gold"
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "journal": {
+                    "@issn": "2394-1588",
+                    "@eissn": "2393-8021",
+                    "@vol": "12",
+                    "$": "IARJSET"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": false
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.91"
+                    },
+                    "inferenceprovenance": {
+                      "$": "null"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:actionset",
+                      "@classname": "Harvested",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": {
+                    "rel": {
+                      "@inferred": true,
+                      "@trust": "0.8728715609439696",
+                      "@inferenceprovenance": "openaire:affiliation:iis",
+                      "@provenanceaction": "result:organization:openaireinference",
+                      "to": {
+                        "@class": "hasAuthorInstitution",
+                        "@scheme": "dnet:result_organization_relations",
+                        "@type": "organization",
+                        "$": "pending_org_::b1cf9c4492ef92c1523e85d1f82990ff"
+                      },
+                      "legalshortname": {
+                        "$": "VCE"
+                      },
+                      "country": {
+                        "@classid": "IN",
+                        "@classname": "India",
+                        "@schemeid": "dnet:countries",
+                        "@schemename": "dnet:countries"
+                      },
+                      "legalname": {
+                        "$": "Vaagdevi College of Engineering"
+                      },
+                      "websiteurl": {
+                        "$": "https://www.vaagdevi.edu.in"
+                      }
+                    }
+                  },
+                  "children": {
+                    "instance": {
+                      "accessright": {
+                        "@classid": "OPEN",
+                        "@classname": "Open Access",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "IARJSET",
+                        "@id": "issn___print::f6dab5faa9ff27d47f52f7e965772383"
+                      },
+                      "dateofacceptance": {
+                        "$": "2025-06-01"
+                      },
+                      "instancetype": {
+                        "@classid": "0001",
+                        "@classname": "Article",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.17148/iarjset.2025.12604"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.17148/iarjset.2025.12604"
+                        }
+                      }
+                    }
+                  }
+                },
+                "extraInfo": {
+                  "@name": "result reference list",
+                  "@typology": "reference list",
+                  "@provenance": "iis::document_referencedDocuments",
+                  "@trust": "0.9",
+                  "references": {
+                    "reference": [
+                      {
+                        "@position": "1",
+                        "rawText": {
+                          "$": "[1]. B. Konda et al., \"Enhancing Traceability and Security in mHealth Systems: A Proximal Policy Optimization-Based Multi-Authority Attribute-Based Encryption Approach,\" 2025 29th International Conference on Information Technology (IT), Zabljak, Montenegro, 2025, pp. 1-6, doi: 10.1109/IT64745.2025.10930307."
+                        }
+                      },
+                      {
+                        "@position": "2",
+                        "rawText": {
+                          "$": "[2]. Pawar, P. P., Kumar, D., Ananthan, B., Christopher, S. B., & Surya, R. (2024, May). An advanced Wassersteinenabled generative adversarial network enabled attack detection for blockchain-Assisted Intelligent Transportation System. In 2024 3rd International Conference on Artificial Intelligence For Internet of Things (AIIoT) (pp. 1-6). IEEE."
+                        }
+                      },
+                      {
+                        "@position": "3",
+                        "rawText": {
+                          "$": "[3]. Kasula, V. K. (2024). Cryptocurrency: An Opportunity for Traditional Banking? International Journal of Advanced Research in Science, Communication and Technology (IJARSCT), 4(1): 596-598"
+                        },
+                        "id": {
+                          "@value": "doi_________::7381c7b003f40ba060d2d29c40582b24",
+                          "@type": "openaire",
+                          "@trustLevel": "0.66738594"
+                        }
+                      },
+                      {
+                        "@position": "4",
+                        "rawText": {
+                          "$": "[4]. Almorsy, M., Grundy, J., & Müller, I. (2016). An Analysis of the Cloud Computing Security Problem. In arXiv (Cornell University). Cornell University. https://doi.org/10.48550/arxiv.1609.01107"
+                        }
+                      },
+                      {
+                        "@position": "5",
+                        "rawText": {
+                          "$": "[5]. Addula, S. R., Tyagi, A. K., Naithani, K., & Kumari, S. (2024). Blockchain‐Empowered Internet of Things (IoTs) Platforms for Automation in Various Sectors. Artificial Intelligence‐Enabled Digital Twin for Smart Manufacturing, 443-477"
+                        }
+                      },
+                      {
+                        "@position": "6",
+                        "rawText": {
+                          "$": "[6]. Anilkumar, C., & Sumathy, S. (2018). Security strategies for cloud identity management - a study. International Journal of Engineering & Technology, 7(2), 732. https://doi.org/10.14419/ijet.v7i2.10410"
+                        },
+                        "id": {
+                          "@value": "doi_________::1dfc64ea501e20c23df89779f1610b2a",
+                          "@type": "openaire",
+                          "@trustLevel": "0.6184501"
+                        }
+                      },
+                      {
+                        "@position": "7",
+                        "rawText": {
+                          "$": "[7]. A. R. Yadulla et al., \"Lightweight Neural Networks for Adversarial Defense: A Novel NTK-Guided Pruning Approach,\" 2025 37th Conference of Open Innovations Association (FRUCT), Narvik, Norway, 2025, pp. 331-337, doi: 10.23919/FRUCT65909.2025.11008002."
+                        }
+                      },
+                      {
+                        "@position": "8",
+                        "rawText": {
+                          "$": "[8]. B.G, S. S., & Phulre, S. (2021). Detailed Study of Cloud Infrastructure Attacks and Security Techniques. International Journal of Innovative Research in Computer Science & Technology, 9(2), 22. https://doi.org/10.21276/ijircst.2021.9.2.4"
+                        }
+                      },
+                      {
+                        "@position": "9",
+                        "rawText": {
+                          "$": "[9]. Brandis, K., Dzombeta, S., Colomo‐Palacios, R., & Stantchev, V. (2019). Governance, Risk, and Compliance in Cloud Scenarios. In Applied Sciences (Vol. 9, Issue 2, p. 320). Multidisciplinary Digital Publishing Institute. https://doi.org/10.3390/app9020320"
+                        }
+                      },
+                      {
+                        "@position": "10",
+                        "rawText": {
+                          "$": "[10]. A. R. Yadulla et al., \"Enhanced Cybersecurity Entity Recognition Using DeBERTa, Transformer-CNN Hybrids, and BiLSTM-Softmax,\" 2025 37th Conference of Open Innovations Association (FRUCT), Narvik, Norway, 2025, pp. 323-330, doi: 10.23919/FRUCT65909.2025.11008057."
+                        }
+                      },
+                      {
+                        "@position": "11",
+                        "rawText": {
+                          "$": "[11]. A. Chahal et al., “Systematic analysis based on Conflux of machine learning and internet of things using bibliometric analysis,” Journal of Intelligent Systems and Internet of Things, vol. 13, no. 1, pp. 196-224, 2024. doi:10.54216/jisiot.130115"
+                        }
+                      },
+                      {
+                        "@position": "12",
+                        "rawText": {
+                          "$": "[12]. Daniel, V. A. A., Vijayalakshmi, K., Pawar, P. P., Kumar, D., Bhuvanesh, A., & Christilda, A. J. (2024). Enhanced affinity propagation clustering with a modified extreme learning machine for segmentation and classification of hyperspectral imaging. e-Prime-Advances in Electrical Engineering, Electronics and Energy, 9, 100704."
+                        }
+                      },
+                      {
+                        "@position": "13",
+                        "rawText": {
+                          "$": "[13]. Konda, B. (2024). Explore Data Mining (DM) Techniques That Data Scientists Adopt in IT."
+                        }
+                      },
+                      {
+                        "@position": "14",
+                        "rawText": {
+                          "$": "[14]. Yadulla, A. R. (2024). A qualitative approach to data breaches in mobile devices."
+                        }
+                      },
+                      {
+                        "@position": "15",
+                        "rawText": {
+                          "$": "[15]. Commey, D., Griffith, S., & Dzisi, J. (2020). Performance comparison of 3DES, AES, Blowfish and RSA for Dataset Classification and Encryption in Cloud Data Storage. In International Journal of Computer Applications (Vol. 177, Issue 40, p. 17). https://doi.org/10.5120/ijca2020919897"
+                        }
+                      },
+                      {
+                        "@position": "16",
+                        "rawText": {
+                          "$": "[16]. V. K. Kasula et al., \"Enhancing Hyperledger Fabric Security with Lightweight Post-Quantum Cryptography and National Cryptographic Algorithms,\" 2025 37th Conference of Open Innovations Association (FRUCT), Narvik, Norway, 2025, pp. 93-99, doi: 10.23919/FRUCT65909.2025.11008110."
+                        }
+                      },
+                      {
+                        "@position": "17",
+                        "rawText": {
+                          "$": "[17]. Dawson, J. K., Twum, F., Acquah, J. B. H., & Missah, Y. M. (2023). Ensuring privacy and confidentiality of cloud data: A comparative analysis of diverse cryptographic solutions based on run time trend. In PLoS ONE (Vol. 18, Issue 9). Public Library of Science. https://doi.org/10.1371/journal.pone.0290831"
+                        }
+                      },
+                      {
+                        "@position": "18",
+                        "rawText": {
+                          "$": "[18]. S. Almotairi et al., “Personal data protection model in IOMT-blockchain on secured bit-count transmutation data encryption approach,” Fusion: Practice and Applications, vol. 16, no. 1, pp. 152-170, 2024. doi:10.54216/fpa.160111"
+                        }
+                      },
+                      {
+                        "@position": "19",
+                        "rawText": {
+                          "$": "[19]. V. K. Kasula et al., \"Federated Learning with Secure Aggregation for Privacy-Preserving Deep Learning in IoT Environments,\" 2025 IEEE Conference on Computer Applications (ICCA), Yangon, Myanmar, 2025, pp. 1-7, doi: 10.1109/ICCA65395.2025.11011120."
+                        },
+                        "id": {
+                          "@value": "doi_________::1caa9b63fff6941d8fc26631bf03f706",
+                          "@type": "openaire",
+                          "@trustLevel": "0.60904217"
+                        }
+                      },
+                      {
+                        "@position": "20",
+                        "rawText": {
+                          "$": "[20]. Meesala, M. K. (2024). Security Policy Compliance Among Remote Workers Using BYOD Policies."
+                        }
+                      },
+                      {
+                        "@position": "21",
+                        "rawText": {
+                          "$": "[21]. Pawar, P. P., Kumar, D., Meesala, M. K., Pareek, P. K., Addula, S. R., & KS, S. (2024, November). Securing Digital Governance: A Deep Learning and Blockchain Framework for Malware Detection in IoT Networks. In 2024 International Conference on Integrated Intelligence and Communication Systems (ICIICS) (pp. 1-8). IEEE."
+                        }
+                      },
+                      {
+                        "@position": "22",
+                        "rawText": {
+                          "$": "[22]. M. Yenugula et al., \"A Graph Neural Diffusion Network for Sophisticated Persistent Threat Hunting in IoT Environments,\" 2025 IEEE Conference on Computer Applications (ICCA), Yangon, Myanmar, 2025, pp. 1-6, doi: 10.1109/ICCA65395.2025.11011108."
+                        },
+                        "id": {
+                          "@value": "doi_________::74b7ce038ce3c6cf2c4ba7ea75dfa0b8",
+                          "@type": "openaire",
+                          "@trustLevel": "0.6115541"
+                        }
+                      },
+                      {
+                        "@position": "23",
+                        "rawText": {
+                          "$": "[23]. Vadakkethil, S. E., Polimetla, K., Alsalami, Z., Pareek, P. K., & Kumar, D. (2024, April). Mayfly Optimization Algorithm with Bidirectional Long-Short Term Memory for Intrusion Detection System in Internet of Things. In 2024 Third International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE) (pp. 1-4). IEEE."
+                        }
+                      },
+                      {
+                        "@position": "24",
+                        "rawText": {
+                          "$": "[24]. Kumar, N., et al. (2025). Advanced banking solutions for Industry 5.0: From industry's perspective. In Creating AI synergy through business technology transformation (pp. 1-24). IGI Global."
+                        }
+                      },
+                      {
+                        "@position": "25",
+                        "rawText": {
+                          "$": "[25]. Thumma, B. Y. R., Ayyamgari, S., Azmeera, R., & Tumma, C. (2022). Cloud Security Challenges and Future Research Directions. International Research Journal of Modernization in Engineering Technology and Science, 4(12), 2157-2162."
+                        }
+                      },
+                      {
+                        "@position": "26",
+                        "rawText": {
+                          "$": "[26]. Ahmadi, S. (2024). Systematic Literature Review on Cloud Computing Security: Threats and Mitigation Strategies. Journal of Information Security, 15(2), 148. https://doi.org/10.4236/jis.2024.152010"
+                        }
+                      },
+                      {
+                        "@position": "27",
+                        "rawText": {
+                          "$": "[27]. Gonaygunta, H., Nadella, G. S., Meduri, K., Pawar, P. P., & Kumar, D. (2024). The Detection and Prevention of Cloud Computing Attacks Using Artificial Intelligence Technologies. International Journal of Multidisciplinary Research and Publications (IJMRAP), 6(8), 191-193."
+                        }
+                      },
+                      {
+                        "@position": "28",
+                        "rawText": {
+                          "$": "[28]. Yadulla, A. R., Konda, B., & Kasula, V. K. (2025). Blockchain for Secure Communication. In S. Alangari (Ed.), Blockchain Applications for the Energy and Utilities Industry (pp. 103-140). IGI Global Scientific Publishing. https://doi.org/10.4018/979-8-3373-2439-5.ch006. Sajja, G. S., & Meesala, M. K. (2024). Integrating AI in Sustainable Supply Chain Practices: Comparative"
+                        }
+                      },
+                      {
+                        "@position": "29",
+                        "rawText": {
+                          "$": "Analysis Between the USA and Europe. International Journal of Computer Applications, 186(58), 55-62."
+                        }
+                      },
+                      {
+                        "@position": "30",
+                        "rawText": {
+                          "$": "https://doi.org/10.5120/ijca2024924342 P. Pawar et al., \"Exploring Blockchain-Enabled Secure Storage and Trusted Data Sharing Mechanisms in IoT"
+                        }
+                      },
+                      {
+                        "@position": "31",
+                        "rawText": {
+                          "$": "Systems,\" 2025 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for"
+                        }
+                      },
+                      {
+                        "@position": "32",
+                        "rawText": {
+                          "$": "Social Innovation (IATMSI), Gwalior, India, 2025, pp. 1-6, doi: 10.1109/IATMSI64286.2025.10984499. M. H. Maturi et al., \"Optimizing energy efficiency in edge-computing environments with dynamic resource"
+                        }
+                      },
+                      {
+                        "@position": "33",
+                        "rawText": {
+                          "$": "allocation,\" Environments, vol. 13, no. 07, pp. 1-8, 2024. Tumma, C., Azmeera, R., Ayyamgari, S., & Thumma, B. Y. R. (2022). Data Security and Privacy Protection in"
+                        }
+                      },
+                      {
+                        "@position": "34",
+                        "rawText": {
+                          "$": "Engineering and Management, 7(12), 1-11. Yenugula, M. (2022). Google Cloud Monitoring: A Comprehensive Guide. Journal of Recent Trends in"
+                        }
+                      },
+                      {
+                        "@position": "35",
+                        "rawText": {
+                          "$": "Computer Science and Engineering (JRT26CSE), vol. 10, no. 2, pp. 40-50. Meesala, M. K., Vallabhaneni, R., Mathapati, M., Pareek, P. K., & Metan, J. (2024, September). Arithmetic"
+                        }
+                      },
+                      {
+                        "@position": "36",
+                        "rawText": {
+                          "$": "Optimized Bi-GRU: A Swift Approach to Combat Fake News in the Digital Sphere. In 2024 International"
+                        }
+                      },
+                      {
+                        "@position": "37",
+                        "rawText": {
+                          "$": "Conference on Distributed Systems, Computer Networks and Cybersecurity (ICDSCNC) (pp. 1-6). IEEE."
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_________::b5859c2b693f27b1a630b0ab64f7f4b8"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T07:35:27.313647770"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": {
+                    "@name": "Crossref",
+                    "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                  },
+                  "originalId": [
+                    {
+                      "$": "10.56726/irjmets45402"
+                    },
+                    {
+                      "$": "50|doiboost____|b5859c2b693f27b1a630b0ab64f7f4b8"
+                    }
+                  ],
+                  "pid": {
+                    "@classid": "doi",
+                    "@classname": "Digital Object Identifier",
+                    "@schemeid": "dnet:pid_types",
+                    "@schemename": "dnet:pid_types",
+                    "$": "10.56726/irjmets45402"
+                  },
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "1.6017899E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "Strategizing Cloud Security: A Comparative Analysis of Vendor and Non-Vendor Cloud Security Maturity Models (CSMM) amidst the Shared Responsibility Paradigm and its practical implementation"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "dateofacceptance": {
+                    "$": "2023-10-21"
+                  },
+                  "subject": [
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "und",
+                    "@classname": "Undetermined",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "created",
+                      "@classname": "created",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2023-10-21"
+                    },
+                    {
+                      "@classid": "published-online",
+                      "@classname": "published-online",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2023-10-21"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "International Research Journal of Modernization in Engineering Technology and Science"
+                  },
+                  "source": {
+                    "$": "Crossref"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "isgreen": {
+                    "$": false
+                  },
+                  "openaccesscolor": {
+                    "$": "gold"
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "journal": {
+                    "@eissn": "2582-5208",
+                    "$": "International Research Journal of Modernization in Engineering Technology and Science"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": false
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.91"
+                    },
+                    "inferenceprovenance": {
+                      "$": "null"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:actionset",
+                      "@classname": "Harvested",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": null,
+                  "children": {
+                    "instance": {
+                      "accessright": {
+                        "@classid": "OPEN",
+                        "@classname": "Open Access",
+                        "@schemeid": "dnet:access_modes",
+                        "@schemename": "dnet:access_modes"
+                      },
+                      "collectedfrom": {
+                        "@name": "Crossref",
+                        "@id": "openaire____::081b82f96300b6a6e3d282bad31cb6e2"
+                      },
+                      "hostedby": {
+                        "@name": "International Research Journal of Modernization in Engineering Technology and Science",
+                        "@id": "issn__online::de8b3ca5acd2d030b8d048935b75303c"
+                      },
+                      "dateofacceptance": {
+                        "$": "2023-10-21"
+                      },
+                      "instancetype": {
+                        "@classid": "0001",
+                        "@classname": "Article",
+                        "@schemeid": "dnet:publication_resource",
+                        "@schemename": "dnet:publication_resource"
+                      },
+                      "pid": {
+                        "@classid": "doi",
+                        "@classname": "Digital Object Identifier",
+                        "@schemeid": "dnet:pid_types",
+                        "@schemename": "dnet:pid_types",
+                        "$": "10.56726/irjmets45402"
+                      },
+                      "refereed": {
+                        "@classid": "0001",
+                        "@classname": "peerReviewed",
+                        "@schemeid": "dnet:review_levels",
+                        "@schemename": "dnet:review_levels"
+                      },
+                      "webresource": {
+                        "url": {
+                          "$": "https://doi.org/10.56726/irjmets45402"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "header": {
+              "dri:objIdentifier": {
+                "$": "doi_dedup___::3195ca249ce46e413bdbb1aa04289e6f"
+              },
+              "dri:dateOfCollection": {
+                "$": "2026-11-22T08:06:33.450508020"
+              },
+              "dri:dateOfTransformation": null
+            },
+            "metadata": {
+              "oaf:entity": {
+                "@xsi:schemaLocation": "http://namespace.openaire.eu/oaf https://www.openaire.eu/schema/1.0/oaf-1.0.xsd",
+                "oaf:result": {
+                  "collectedfrom": [
+                    {
+                      "@name": "Datacite",
+                      "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                    },
+                    {
+                      "@name": "ZENODO",
+                      "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                    }
+                  ],
+                  "originalId": [
+                    {
+                      "$": "50|datacite____::3195ca249ce46e413bdbb1aa04289e6f"
+                    },
+                    {
+                      "$": "10.5281/zenodo.14196102"
+                    },
+                    {
+                      "$": "oai:zenodo.org:14196102"
+                    },
+                    {
+                      "$": "50|od______2659::3195ca249ce46e413bdbb1aa04289e6f"
+                    },
+                    {
+                      "$": "50|datacite____::d947d63adb6be8fc1da62d4583b23184"
+                    },
+                    {
+                      "$": "10.5281/zenodo.14196101"
+                    }
+                  ],
+                  "pid": [
+                    {
+                      "@classid": "doi",
+                      "@classname": "Digital Object Identifier",
+                      "@schemeid": "dnet:pid_types",
+                      "@schemename": "dnet:pid_types",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:actionset",
+                      "@trust": "0.9",
+                      "$": "10.5281/zenodo.14196102"
+                    },
+                    {
+                      "@classid": "doi",
+                      "@classname": "Digital Object Identifier",
+                      "@schemeid": "dnet:pid_types",
+                      "@schemename": "dnet:pid_types",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:actionset",
+                      "@trust": "0.9",
+                      "$": "10.5281/zenodo.14196101"
+                    }
+                  ],
+                  "measure": [
+                    {
+                      "@id": "influence",
+                      "@score": "2.1220412E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity",
+                      "@score": "1.8488089E-9",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "influence_alt",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "citationCount",
+                      "@score": "0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "popularity_alt",
+                      "@score": "0.0",
+                      "@class": "C5"
+                    },
+                    {
+                      "@id": "impulse",
+                      "@score": "0",
+                      "@class": "C5"
+                    }
+                  ],
+                  "title": {
+                    "@classid": "main title",
+                    "@classname": "main title",
+                    "@schemeid": "dnet:dataCite_title",
+                    "@schemename": "dnet:dataCite_title",
+                    "$": "A SYSTEMATIC ANALYSIS OF SECURITY CHALLENGES IN ENTERPRISE CLOUD DEPLOYMENTS: UNDERSTANDING THE SHARED RESPONSIBILITY MODEL AND RISK MITIGATION STRATEGIES"
+                  },
+                  "bestaccessright": {
+                    "@classid": "OPEN",
+                    "@classname": "Open Access",
+                    "@schemeid": "dnet:access_modes",
+                    "@schemename": "dnet:access_modes"
+                  },
+                  "creator": {
+                    "@rank": "1",
+                    "$": "Researcher"
+                  },
+                  "contributor": {
+                    "$": "Ashok Mohan Chowdhary Jonnalagadda"
+                  },
+                  "dateofacceptance": {
+                    "$": "2024-11-21"
+                  },
+                  "description": {
+                    "$": "This article presents a systematic analysis of critical security challenges in cloud computing deployments, with particular emphasis on the complexities of the shared responsibility model and its implementation across diverse enterprise environments. Through an extensive review of current literature, industry case studies, and empirical data, we investigate the primary security concerns including data breaches, misconfigurations, and regulatory compliance challenges in multi-cloud architectures. The article reveals significant gaps in the interpretation and implementation of security responsibilities between cloud service providers and customers, leading to increased vulnerability risks. The article proposes a comprehensive framework for addressing these challenges, incorporating automated security checks, continuous monitoring mechanisms, and adaptive compliance management strategies. The article further examines the effectiveness of emerging technologies such as AI-driven security monitoring and zero trust architectures in mitigating identified risks. The findings demonstrate that organizations implementing the proposed framework showed a 47% reduction in security incidents and a 62% improvement in compliance adherence. This article contributes to both theoretical understanding and practical implementation of cloud security measures, providing actionable insights for security professionals and technology leaders in managing complex cloud environments."
+                  },
+                  "subject": [
+                    {
+                      "@classid": "keyword",
+                      "@classname": "keyword",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:crosswalk:repository",
+                      "@trust": "0.9",
+                      "$": "Cloud Security Compliance, Shared Responsibility Model, Data Breach Prevention, Cloud Configuration Management, Multi-Cloud Security Architecture"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "0202 electrical engineering, electronic engineering, information engineering"
+                    },
+                    {
+                      "@classid": "FOS",
+                      "@classname": "Fields of Science and Technology classification",
+                      "@schemeid": "dnet:subject_classification_typologies",
+                      "@schemename": "dnet:subject_classification_typologies",
+                      "@inferred": true,
+                      "@inferenceprovenance": "update",
+                      "@provenanceaction": "subject:fos",
+                      "$": "02 engineering and technology"
+                    }
+                  ],
+                  "language": {
+                    "@classid": "eng",
+                    "@classname": "English",
+                    "@schemeid": "dnet:languages",
+                    "@schemename": "dnet:languages"
+                  },
+                  "relevantdate": [
+                    {
+                      "@classid": "issued",
+                      "@classname": "issued",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "$": "2024-11-21"
+                    },
+                    {
+                      "@classid": "updated",
+                      "@classname": "updated",
+                      "@schemeid": "dnet:dataCite_date",
+                      "@schemename": "dnet:dataCite_date",
+                      "@inferred": false,
+                      "@provenanceaction": "sysimport:crosswalk:repository",
+                      "@trust": "0.9",
+                      "$": "2024-11-21"
+                    }
+                  ],
+                  "publisher": {
+                    "$": "Zenodo"
+                  },
+                  "resulttype": {
+                    "@classid": "publication",
+                    "@classname": "publication",
+                    "@schemeid": "dnet:result_typologies",
+                    "@schemename": "dnet:result_typologies"
+                  },
+                  "resourcetype": {
+                    "@classid": "UNKNOWN",
+                    "@classname": "UNKNOWN",
+                    "@schemeid": "dnet:dataCite_resource",
+                    "@schemename": "dnet:dataCite_resource"
+                  },
+                  "isgreen": {
+                    "$": true
+                  },
+                  "isindiamondjournal": {
+                    "$": false
+                  },
+                  "publiclyfunded": {
+                    "$": false
+                  },
+                  "context": {
+                    "@id": "eosc",
+                    "@label": "EOSC",
+                    "@type": "ri"
+                  },
+                  "datainfo": {
+                    "inferred": {
+                      "$": true
+                    },
+                    "deletedbyinference": {
+                      "$": false
+                    },
+                    "trust": {
+                      "$": "0.8"
+                    },
+                    "inferenceprovenance": {
+                      "$": "dedup-result-decisiontree-v4"
+                    },
+                    "provenanceaction": {
+                      "@classid": "sysimport:dedup",
+                      "@classname": "Inferred by OpenAIRE",
+                      "@schemeid": "dnet:provenanceActions",
+                      "@schemename": "dnet:provenanceActions"
+                    }
+                  },
+                  "rels": null,
+                  "children": {
+                    "result": [
+                      {
+                        "@objidentifier": "doi_________::d947d63adb6be8fc1da62d4583b23184",
+                        "creator": {
+                          "$": "Researcher"
+                        },
+                        "description": {
+                          "$": "This article presents a systematic analysis of critical security challenges in cloud computing deployments, with particular emphasis on the complexities of the shared responsibility model and its implementation across diverse enterprise environments. Through an extensive review of current literature, industry case studies, and empirical data, we investigate the primary security concerns including data breaches, misconfigurations, and regulatory compliance challenges in multi-cloud architectures."
+                        },
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "A SYSTEMATIC ANALYSIS OF SECURITY CHALLENGES IN ENTERPRISE CLOUD DEPLOYMENTS: UNDERSTANDING THE SHARED RESPONSIBILITY MODEL AND RISK MITIGATION STRATEGIES"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "instance": {
+                          "accessright": {
+                            "@classid": "UNKNOWN",
+                            "@classname": "unspecified",
+                            "@schemeid": "dnet:access_modes",
+                            "@schemename": "dnet:access_modes"
+                          },
+                          "hostedby": {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          },
+                          "dateofacceptance": {
+                            "$": "2024-11-21"
+                          },
+                          "instancetype": {
+                            "@classid": "0001",
+                            "@classname": "Article",
+                            "@schemeid": "dnet:publication_resource",
+                            "@schemename": "dnet:publication_resource"
+                          },
+                          "refereed": {
+                            "@classid": "0002",
+                            "@classname": "nonPeerReviewed",
+                            "@schemeid": "dnet:review_levels",
+                            "@schemename": "dnet:review_levels"
+                          },
+                          "license": {
+                            "$": "CC BY"
+                          },
+                          "url": {
+                            "$": "https://dx.doi.org/10.5281/zenodo.14196101"
+                          },
+                          "webresource": {
+                            "url": {
+                              "$": "https://dx.doi.org/10.5281/zenodo.14196101"
+                            }
+                          }
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.14196101"
+                        },
+                        "dateofacceptance": {
+                          "$": "2024-11-21"
+                        },
+                        "collectedfrom": {
+                          "@name": "Datacite",
+                          "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                        }
+                      },
+                      {
+                        "@objidentifier": "doi_________::3195ca249ce46e413bdbb1aa04289e6f",
+                        "instance": [
+                          {
+                            "accessright": {
+                              "@classid": "UNKNOWN",
+                              "@classname": "unspecified",
+                              "@schemeid": "dnet:access_modes",
+                              "@schemename": "dnet:access_modes"
+                            },
+                            "hostedby": {
+                              "@name": "ZENODO",
+                              "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                            },
+                            "dateofacceptance": {
+                              "$": "2024-11-21"
+                            },
+                            "instancetype": {
+                              "@classid": "0001",
+                              "@classname": "Article",
+                              "@schemeid": "dnet:publication_resource",
+                              "@schemename": "dnet:publication_resource"
+                            },
+                            "refereed": {
+                              "@classid": "0002",
+                              "@classname": "nonPeerReviewed",
+                              "@schemeid": "dnet:review_levels",
+                              "@schemename": "dnet:review_levels"
+                            },
+                            "license": {
+                              "$": "CC BY"
+                            },
+                            "url": {
+                              "$": "https://dx.doi.org/10.5281/zenodo.14196102"
+                            },
+                            "webresource": {
+                              "url": {
+                                "$": "https://dx.doi.org/10.5281/zenodo.14196102"
+                              }
+                            }
+                          },
+                          {
+                            "accessright": {
+                              "@classid": "OPEN",
+                              "@classname": "Open Access",
+                              "@schemeid": "dnet:access_modes",
+                              "@schemename": "dnet:access_modes"
+                            },
+                            "hostedby": {
+                              "@name": "ZENODO",
+                              "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                            },
+                            "dateofacceptance": {
+                              "$": "2024-11-21"
+                            },
+                            "instancetype": {
+                              "@classid": "0001",
+                              "@classname": "Article",
+                              "@schemeid": "dnet:publication_resource",
+                              "@schemename": "dnet:publication_resource"
+                            },
+                            "refereed": {
+                              "@classid": "0002",
+                              "@classname": "nonPeerReviewed",
+                              "@schemeid": "dnet:review_levels",
+                              "@schemename": "dnet:review_levels"
+                            },
+                            "license": {
+                              "$": "CC BY"
+                            },
+                            "url": [
+                              {
+                                "$": "https://zenodo.org/records/14196102"
+                              },
+                              {
+                                "$": "http://dx.doi.org/10.5281/zenodo.14196102"
+                              }
+                            ],
+                            "webresource": [
+                              {
+                                "url": {
+                                  "$": "https://zenodo.org/records/14196102"
+                                }
+                              },
+                              {
+                                "url": {
+                                  "$": "http://dx.doi.org/10.5281/zenodo.14196102"
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "publisher": {
+                          "$": "Zenodo"
+                        },
+                        "creator": {
+                          "$": "Researcher"
+                        },
+                        "description": {
+                          "$": "This article presents a systematic analysis of critical security challenges in cloud computing deployments, with particular emphasis on the complexities of the shared responsibility model and its implementation across diverse enterprise environments. Through an extensive review of current literature, industry case studies, and empirical data, we investigate the primary security concerns including data breaches, misconfigurations, and regulatory compliance challenges in multi-cloud architectures."
+                        },
+                        "title": {
+                          "@classid": "main title",
+                          "@classname": "main title",
+                          "@schemeid": "dnet:dataCite_title",
+                          "@schemename": "dnet:dataCite_title",
+                          "$": "A SYSTEMATIC ANALYSIS OF SECURITY CHALLENGES IN ENTERPRISE CLOUD DEPLOYMENTS: UNDERSTANDING THE SHARED RESPONSIBILITY MODEL AND RISK MITIGATION STRATEGIES"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.14196102"
+                        },
+                        "resulttype": {
+                          "@classid": "publication",
+                          "@classname": "publication",
+                          "@schemeid": "dnet:result_typologies",
+                          "@schemename": "dnet:result_typologies"
+                        },
+                        "collectedfrom": [
+                          {
+                            "@name": "ZENODO",
+                            "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                          },
+                          {
+                            "@name": "Datacite",
+                            "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                          }
+                        ],
+                        "dateofacceptance": {
+                          "$": "2024-11-21"
+                        }
+                      }
+                    ],
+                    "instance": [
+                      {
+                        "accessright": {
+                          "@classid": "OPEN",
+                          "@classname": "Open Access",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "ZENODO",
+                          "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                        },
+                        "hostedby": {
+                          "@name": "ZENODO",
+                          "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                        },
+                        "dateofacceptance": {
+                          "$": "2024-11-21"
+                        },
+                        "instancetype": {
+                          "@classid": "0001",
+                          "@classname": "Article",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:crosswalk:repository",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.14196102"
+                        },
+                        "alternateidentifier": {
+                          "@classid": "oai",
+                          "@classname": "Open Archives Initiative",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "$": "oai:zenodo.org:14196102"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "CC BY"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://zenodo.org/records/14196102"
+                          }
+                        }
+                      },
+                      {
+                        "accessright": {
+                          "@classid": "UNKNOWN",
+                          "@classname": "unspecified",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "Datacite",
+                          "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                        },
+                        "hostedby": {
+                          "@name": "ZENODO",
+                          "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                        },
+                        "dateofacceptance": {
+                          "$": "2024-11-21"
+                        },
+                        "instancetype": {
+                          "@classid": "0001",
+                          "@classname": "Article",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.14196101"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "CC BY"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://doi.org/10.5281/zenodo.14196101"
+                          }
+                        }
+                      },
+                      {
+                        "accessright": {
+                          "@classid": "UNKNOWN",
+                          "@classname": "unspecified",
+                          "@schemeid": "dnet:access_modes",
+                          "@schemename": "dnet:access_modes"
+                        },
+                        "collectedfrom": {
+                          "@name": "Datacite",
+                          "@id": "openaire____::9e3be59865b2c1c335d32dae2fe7b254"
+                        },
+                        "hostedby": {
+                          "@name": "ZENODO",
+                          "@id": "opendoar____::358aee4cc897452c00244351e4d91f69"
+                        },
+                        "dateofacceptance": {
+                          "$": "2024-11-21"
+                        },
+                        "instancetype": {
+                          "@classid": "0001",
+                          "@classname": "Article",
+                          "@schemeid": "dnet:publication_resource",
+                          "@schemename": "dnet:publication_resource"
+                        },
+                        "pid": {
+                          "@classid": "doi",
+                          "@classname": "Digital Object Identifier",
+                          "@schemeid": "dnet:pid_types",
+                          "@schemename": "dnet:pid_types",
+                          "@inferred": false,
+                          "@provenanceaction": "sysimport:actionset",
+                          "@trust": "0.9",
+                          "$": "10.5281/zenodo.14196102"
+                        },
+                        "refereed": {
+                          "@classid": "0002",
+                          "@classname": "nonPeerReviewed",
+                          "@schemeid": "dnet:review_levels",
+                          "@schemename": "dnet:review_levels"
+                        },
+                        "license": {
+                          "$": "CC BY"
+                        },
+                        "webresource": {
+                          "url": {
+                            "$": "https://doi.org/10.5281/zenodo.14196102"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "browseResults": null
+    }
+  }
+}

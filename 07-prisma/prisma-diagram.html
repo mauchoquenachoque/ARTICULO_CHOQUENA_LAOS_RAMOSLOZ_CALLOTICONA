@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { margin: 0; padding: 18px 22px; background: #ffffff; color: #111827; width: 1120px; }
+  h2 { text-align: center; font-size: 16px; margin: 0 0 10px 0; font-weight: 700; color: #0f172a; }
+  table { width: 100%; border-collapse: separate; border-spacing: 6px 5px; table-layout: fixed; }
+  .phase { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-weight: 700; font-size: 12.5px; letter-spacing: 0.4px; border-radius: 6px; padding: 6px 4px; border: 1.5px solid #cbd5e1; }
+  .p-id { background: #fef3c7; border-color: #d97706; color: #78350f; }
+  .p-scr { background: #dbeafe; border-color: #2563eb; color: #1e3a8a; }
+  .p-inc { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+  .hdr { background: #f1f5f9; border: 1.5px solid #64748b; border-radius: 6px; padding: 7px 10px; text-align: center; font-weight: 700; font-size: 12.5px; color: #0f172a; }
+  .box { border: 1.5px solid #334155; border-radius: 6px; padding: 8px 11px; font-size: 11.6px; line-height: 1.35; background: #ffffff; vertical-align: middle; }
+  .muted { background: #f8fafc; border-color: #64748b; }
+  .final { background: #f0fdf4; border: 2px solid #15803d; text-align: center; font-size: 12.5px; padding: 11px; }
+  .ar { text-align: center; font-size: 16px; font-weight: 700; color: #334155; padding: 0; line-height: 1; }
+  .note { margin-top: 8px; font-size: 10.8px; color: #475569; }
+</style>
+</head>
+<body>
+<h2>Diagrama de Flujo PRISMA 2020: Selección de Estudios y Fuentes Normativas</h2>
+<table>
+  <colgroup>
+    <col style="width:36px;">
+    <col style="width:28%;">
+    <col style="width:24px;">
+    <col style="width:28%;">
+    <col style="width:14px;">
+    <col style="width:19%;">
+    <col style="width:24px;">
+    <col style="width:17%;">
+  </colgroup>
+  <tr>
+    <td></td>
+    <td colspan="3" class="hdr">Identificación de estudios mediante bases de datos</td>
+    <td></td>
+    <td colspan="3" class="hdr">Identificación mediante otros métodos</td>
+  </tr>
+  <tr>
+    <td class="phase p-id">Identificación</td>
+    <td class="box">
+      <strong>Registros identificados en bases de datos (n = 188):</strong><br/>
+      • OpenAlex: n = 98 (Q1 = 92; Q2 = 6)<br/>
+      • OpenAIRE: n = 59 (Q3 = 50; Q4 = 9)<br/>
+      • arXiv (cs.CR / cs.DC): n = 31
+    </td>
+    <td class="ar">→</td>
+    <td class="box muted">
+      <strong>Registros eliminados antes del tamizaje:</strong><br/>
+      • Duplicados eliminados (DOI / título): <strong>n = 25</strong>
+    </td>
+    <td></td>
+    <td class="box">
+      <strong>Organizaciones y sitios web (n = 9):</strong><br/>
+      • NIST SP 800 (n = 8)<br/>
+      • Microsoft Learn (n = 1)
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td><td class="ar">↓</td><td></td><td></td><td></td><td class="ar">↓</td><td></td><td></td>
+  </tr>
+  <tr>
+    <td rowspan="5" class="phase p-scr">Tamizaje y Elegibilidad</td>
+    <td class="box">
+      <strong>Registros tamizados (título y resumen)</strong><br/>
+      <strong>(n = 163)</strong>
+    </td>
+    <td class="ar">→</td>
+    <td class="box muted">
+      <strong>Registros excluidos en tamizaje (n = 124):</strong><br/>
+      • E3 (Descriptivo / sin evaluación): n = 69<br/>
+      • E1 (Fuera de ámbito temático): n = 33<br/>
+      • E2 (Sin resumen ni OA): n = 16<br/>
+      • E5 (Fuera de 2018–2026): n = 4<br/>
+      • E4 (Borrador/duplicado normativo): n = 2
+    </td>
+    <td></td>
+    <td class="box"><strong>Informes buscados para recuperación (n = 9)</strong></td>
+    <td class="ar">→</td>
+    <td class="box muted"><strong>Informes no recuperados (n = 0)</strong></td>
+  </tr>
+  <tr>
+    <td class="ar">↓</td><td></td><td></td><td></td><td class="ar">↓</td><td></td><td></td>
+  </tr>
+  <tr>
+    <td class="box">
+      <strong>Informes buscados para recuperación</strong><br/>
+      <strong>(n = 39)</strong>
+    </td>
+    <td class="ar">→</td>
+    <td class="box muted">
+      <strong>Informes no recuperados (n = 19):</strong><br/>
+      • Muro de pago / sin OA: n = 14<br/>
+      • Bloqueo anti-bot editorial: n = 5
+    </td>
+    <td></td>
+    <td class="box"><strong>Informes evaluados para elegibilidad (n = 9)</strong></td>
+    <td class="ar">→</td>
+    <td class="box muted"><strong>Informes excluidos (n = 0)</strong></td>
+  </tr>
+  <tr>
+    <td class="ar">↓</td><td></td><td></td><td></td><td class="ar" style="color:#15803d;">↓</td><td></td><td></td>
+  </tr>
+  <tr>
+    <td class="box">
+      <strong>Informes evaluados para elegibilidad a texto completo</strong><br/>
+      <strong>(n = 20)</strong>
+    </td>
+    <td class="ar">→</td>
+    <td class="box muted">
+      <strong>Informes excluidos a texto completo (n = 3):</strong><br/>
+      • E1 (Fuera de nube IaaS/PaaS/SaaS): n = 2<br/>
+      • E1/E2 (Continuo IoT y DOI no resoluble): n = 1
+    </td>
+    <td></td>
+    <td class="box" style="background:#f0fdf4; border-color:#16a34a; text-align:center;">
+      <strong>Fuentes normativas integradas (n = 9)</strong>
+    </td>
+    <td></td><td></td>
+  </tr>
+  <tr>
+    <td></td><td class="ar">↓</td><td></td><td></td><td></td><td class="ar" style="color:#15803d;">↙</td><td></td><td></td>
+  </tr>
+  <tr>
+    <td class="phase p-inc">Inclusión</td>
+    <td colspan="7" class="box final">
+      <strong>Estudios y documentos incluidos en la revisión sistemática: n = 26</strong><br/>
+      Estudios científicos de bases bibliográficas: <strong>n = 17</strong> &nbsp;|&nbsp; Documentos normativos y técnicos oficiales (NIST / Microsoft): <strong>n = 9</strong>
+    </td>
+  </tr>
+</table>
+<div class="note">
+  <em>Nota.</em> Adaptado de Page et al. (2021), PRISMA 2020. Todos los conteos proceden de consultas reales ejecutadas el 2 de diciembre de 2026 y conciliadas en <code>07-prisma/prisma-counts.json</code>.
+</div>
+</body>
+</html>

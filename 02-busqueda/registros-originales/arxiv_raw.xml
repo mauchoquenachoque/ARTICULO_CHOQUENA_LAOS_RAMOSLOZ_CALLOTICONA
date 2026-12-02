@@ -1,0 +1,783 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/p8SvjCuE/d2rrHAXfeSGAAQvvKA</id>
+  <title>arXiv Query: search_query=(cat:cs.CR OR cat:cs.DC) AND (all:cloud AND all:"access control" AND (all:"zero trust" OR all:"data security" OR all:"shared responsibility" OR all:container) )&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-02T16:52:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(cat:cs.CR+OR+cat:cs.DC)+AND+(all:cloud+AND+(all:%22access+control%22+AND+(all:%22zero+trust%22+OR+(all:%22data+security%22+OR+(all:%22shared+responsibility%22+OR+all:container)))))&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>31</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2309.01293v2</id>
+    <title>Zero Trust Real-Time Lightweight Access Control Protocol for Mobile Cloud-Based IoT Sensors</title>
+    <updated>2023-10-14T21:53:19Z</updated>
+    <link href="https://arxiv.org/abs/2309.01293v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.01293v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In IoT, smart sensors enable data collection, real-time monitoring, decision-making, and automation, but their proliferation exposes them to cybersecurity threats. Zero Trust Architecture enhances IoT security by challenging conventional trust models and emphasizing continuous trust verification in the overall \$875.0 billion IoT market projected by 2025. This paper presents a new zero-trust real-time lightweight access control protocol for Cloud-centric dynamic IoT sensor networks. This protocol empowers data owners, referred to as sensor coordinators, to define intricate access policies, blending recipient identifiers and data-related attributes for data encryption. Additionally, the protocol incorporates efficient cryptographic primitives, eliminating the need for reliance on a trusted party. Furthermore, it ensures real-time data access while preserving data confidentiality and user privacy through seamless data upload to the cloud and the offloading of computationally intensive tasks from resource-constrained data owners and sensors. The protocol utilizes Merkle Trees for lightweight, ongoing trust measurement of sensors, ensuring efficient trust assessment by sensor coordinators. Simultaneously, the cloud conducts thorough trust evaluations for network entities including users. Comprehensive security analysis and performance evaluation highlight the protocol's effectiveness in tackling the multifaceted security challenges of IoT ecosystems while ensuring scalability and high availability.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-04T00:11:45Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Atefeh Mohseni-Ejiyeh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21870v1</id>
+    <title>Authentication and identity management based on zero trust security model in micro-cloud environment</title>
+    <updated>2024-10-29T09:06:13Z</updated>
+    <link href="https://arxiv.org/abs/2410.21870v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21870v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The abilities of traditional perimeter-based security architectures are rapidly decreasing as more enterprise assets are moved toward the cloud environment. From a security viewpoint, the Zero Trust framework can better track and block external attackers while limiting security breaches resulting from insider attacks in the cloud paradigm. Furthermore, Zero Trust can better accomplish access privileges for users and devices across cloud environments to enable the secure sharing of resources. Moreover, the concept of zero trust architecture in cloud computing requires the integration of complex practices on multiple layers of system architecture, as well as a combination of a variety of existing technologies. This paper focuses on authentication mechanisms, calculation of trust score, and generation of policies in order to establish required access control to resources. The main objective is to incorporate an unbiased trust score as a part of policy expressions while preserving the configurability and adaptiveness of parameters of interest. Finally, the proof-of-concept is demonstrated on a micro-cloud plat-form solution.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T09:06:13Z</published>
+    <arxiv:comment>10 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Ivana Kovacevic</name>
+    </author>
+    <author>
+      <name>Milan Stojkov</name>
+    </author>
+    <author>
+      <name>Milos Simic</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-50755-7_45</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-50755-7_45" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.07764v1</id>
+    <title>Improved hierarchical role based access control model for cloud computing</title>
+    <updated>2020-11-16T07:49:32Z</updated>
+    <link href="https://arxiv.org/abs/2011.07764v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.07764v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cloud computing is considered as the one of the most dominant paradigm in field of information technology which offers on demand cost effective services such as Software as a service (SAAS), Infrastructure as a service (IAAS) and Platform as a service (PAAS).Promising all these services as it is, this cloud computing paradigm still associates number of challenges such as data security, abuse of cloud services, malicious insider and cyber-attacks. Among all these security requirements of cloud computing access control is the one of the fundamental requirement in order to avoid unauthorized access to a system and organizational assets. Main purpose of this research is to review the existing methods of cloud access control models and their variants pros and cons and to identify further related research directions for developing an improved access control model for public cloud data storage. We have presented detailed access control requirement analysis for cloud computing and have identified important gaps, which are not fulfilled by conventional access control models. As the outcome of the study we have come up with an improved access control model with hybrid cryptographic schema and hybrid cloud architecture and practical implementation of it. We have tested our model for security implications, performance, functionality and data integrity to prove the validity. We have used AES and RSA cryptographic algorithms to implement the cryptographic schema and used public and private cloud to enforce our access control security and reliability.By validating and testing we have proved that our model can withstand against most of the cyber attacks in real cloud environment. Hence it has improved capabilities compared with other previous access control models that we have reviewed through literature.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-16T07:49:32Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>International Research Conference on Smart Computing and Systems Engineering ( 2018 )</arxiv:journal_ref>
+    <author>
+      <name>N. N. Thilakarathne</name>
+    </author>
+    <author>
+      <name>Dilani Wickramaaarachchi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.09025v1</id>
+    <title>Lockbox -- A Zero Trust Architecture for Secure Processing of Sensitive Cloud Workloads</title>
+    <updated>2026-03-09T23:45:00Z</updated>
+    <link href="https://arxiv.org/abs/2603.09025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.09025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Enterprises increasingly rely on cloud-based applications to process highly sensitive data artifacts. Although cloud adoption improves agility and scalability, it also introduces new security challenges such as expanded attack surfaces, a wider radius of attack from credential compromise, and challenges maintaining strict access controls across users, services, and workflows. These challenges are especially acute for applications that handle privileged data and execute security-critical analysis, where traditional trust boundaries and ad hoc safeguards are insufficient. This paper presents Lockbox; a Zero Trust architecture designed for secure processing of sensitive cloud workloads under strict enterprise security and governance requirements. Lockbox applies explicit trust verification, strong isolation, least-privilege access, and policy-driven enforcement throughout the entire application lifecycle, from user authentication and document ingestion to analysis execution and result storage. The system incorporates modern cloud security primitives including; role-based access control, centralized key management, encryption in transit and at rest, and controlled integration with cloud-based data processing services, ensuring that sensitive artifacts remain protected and accessible only to authorized users. We discuss the usage of Lockbox in processing highly sensitive cybersecurity reports and demonstrate how this architecture enables organizations to safely adopt advanced capabilities, including AI-assisted processing, without weakening their security posture.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-09T23:45:00Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Vamshi Krishna Thotempudi</name>
+    </author>
+    <author>
+      <name>Mahima Agarwal</name>
+    </author>
+    <author>
+      <name>Raghav Batta</name>
+    </author>
+    <author>
+      <name>Anjali Mangal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.16067v1</id>
+    <title>A Multi-Cloud Framework for Zero-Trust Workload Authentication</title>
+    <updated>2025-10-17T04:11:31Z</updated>
+    <link href="https://arxiv.org/abs/2510.16067v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.16067v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Static, long-lived credentials for workload authentication create untenable security risks that violate Zero-Trust principles. This paper presents a multi-cloud framework using Workload Identity Federation (WIF) and OpenID Connect (OIDC) for secretless authentication. Our approach uses cryptographically-verified, ephemeral tokens, allowing workloads to authenticate without persistent private keys and mitigating credential theft. We validate this framework in an enterprise-scale Kubernetes environment, which significantly reduces the attack surface. The model offers a unified solution to manage workload identities across disparate clouds, enabling future implementation of robust, attribute-based access control.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-17T04:11:31Z</published>
+    <arxiv:comment>Cyber Security Experimentation and Test (CSET) at the Annual Computer Security Applications Conference (ACSAC) 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Saurabh Deochake</name>
+    </author>
+    <author>
+      <name>Ryan Murphy</name>
+    </author>
+    <author>
+      <name>Jeremiah Gearheart</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.11836v1</id>
+    <title>Securing Generative AI in Healthcare: A Zero-Trust Architecture Powered by Confidential Computing on Google Cloud</title>
+    <updated>2025-11-14T19:56:52Z</updated>
+    <link href="https://arxiv.org/abs/2511.11836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.11836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The integration of Generative Artificial Intelligence (GenAI) in healthcare is impeded by significant security challenges unaddressed by traditional frameworks, precisely the data-in-use gap where sensitive patient data and proprietary AI models are exposed during active processing. To address this, the paper proposes the Confidential Zero-Trust Framework (CZF), a novel security paradigm that synergistically combines Zero-Trust Architecture for granular access control with the hardware-enforced data isolation of Confidential Computing. We detailed a multi-tiered architectural blueprint for implementing the CZF on Google Cloud and analyzed its efficacy against real-world threats. The CZF provides a defense-in-depth architecture where data remains encrypted while in-use within a hardware-based Trusted Execution Environment (TEE). The framework's use of remote attestation offers cryptographic proof of workload integrity, transforming compliance from a procedural exercise into a verifiable technical fact and enabling secure, multi-party collaborations previously blocked by security and intellectual property concerns. By closing the data-in-use gap and enforcing Zero-Trust principles, the CZF provides a robust and verifiable framework that establishes the necessary foundation of trust to enable the responsible adoption of transformative AI technologies in healthcare.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-14T19:56:52Z</published>
+    <arxiv:comment>19 Pages, 1 Figure, 1 Table</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Adaobi Amanna</name>
+    </author>
+    <author>
+      <name>Ishana Shinde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.01750v1</id>
+    <title>Immutable Views -- Access control (to your information) for masses</title>
+    <updated>2015-05-07T15:43:04Z</updated>
+    <link href="https://arxiv.org/abs/1505.01750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.01750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There are a lot of on going efforts in the research community as well as industry around providing privacy-preserving and secure storage for personal data. Although, over time it has adopted many tag lines such as Personal Information Hub [12], personal container [8], DataBox [4], Personal Data Store (PDS) [3] and many others, these are essentially reincarnations of a simple idea: provide a secure way and place for users to store their information and allow them to provision who has access to that information. In this paper, we would like to discuss a way to facilitate access control mechanism (AC) in the various "personal cloud" proposals.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-07T15:43:04Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yan Shvartzshnaider</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.01732v1</id>
+    <title>Combined Hyper-Extensible Extremely-Secured Zero-Trust CIAM-PAM architecture</title>
+    <updated>2025-01-03T09:49:25Z</updated>
+    <link href="https://arxiv.org/abs/2501.01732v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.01732v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Customer Identity and Access Management (CIAM) systems play a pivotal role in securing enterprise infrastructures. However, the complexity of implementing these systems requires careful architectural planning to ensure positive Return on Investment (RoI) and avoid costly delays. The proliferation of Active Persistent cyber threats, coupled with advancements in AI, cloud computing, and geographically distributed customer populations, necessitates a paradigm shift towards adaptive and zero-trust security frameworks. This paper introduces the Combined Hyper-Extensible Extremely-Secured Zero-Trust (CHEZ) CIAM-PAM architecture, designed specifically for large-scale enterprises. The CHEZ PL CIAM-PAM framework addresses critical security gaps by integrating federated identity management (private and public identities), password-less authentication, adaptive multi-factor authentication (MFA), microservice-based PEP (Policy Entitlement Point), multi-layer RBAC (Role Based Access Control) and multi-level trust systems. This future-proof design also includes end-to-end data encryption, and seamless integration with state-of-the-art AI-based threat detection systems, while ensuring compliance with stringent regulatory standards.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-03T09:49:25Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Shivom Aggarwal</name>
+    </author>
+    <author>
+      <name>Shourya Mehra</name>
+    </author>
+    <author>
+      <name>Safeer Sathar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.02481v1</id>
+    <title>Secure Namespaced Kernel Audit for Containers</title>
+    <updated>2021-11-03T19:18:24Z</updated>
+    <link href="https://arxiv.org/abs/2111.02481v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.02481v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the wide usage of container-based cloud computing, container auditing for security analysis relies mostly on built-in host audit systems, which often lack the ability to capture high-fidelity container logs. State-of-the-art reference-monitor-based audit techniques greatly improve the quality of audit logs, but their system-wide architecture is too costly to be adapted for individual containers. Moreover, these techniques typically require extensive kernel modifications, making them difficult to deploy in practical settings.
+  In this paper, we present saBPF (secure audit BPF), an extension of the eBPF framework capable of deploying secure system-level audit mechanisms at the container granularity. We demonstrate the practicality of saBPF in Kubernetes by designing an audit framework, an intrusion detection system, and a lightweight access control mechanism. We evaluate saBPF and show that it is comparable in performance and security guarantees to audit systems from the literature that are implemented directly in the kernel.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-03T19:18:24Z</published>
+    <arxiv:comment>15 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Soo Yee Lim</name>
+    </author>
+    <author>
+      <name>Bogdan Stelea</name>
+    </author>
+    <author>
+      <name>Xueyuan Han</name>
+    </author>
+    <author>
+      <name>Thomas Pasquier</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.14061v1</id>
+    <title>Isolation Is Not Confidentiality: Security Boundaries of Geometric Access Control in RAG</title>
+    <updated>2026-11-10T13:25:54Z</updated>
+    <link href="https://arxiv.org/abs/2611.14061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.14061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-Augmented Generation (RAG) systems increasingly rely on vector databases containing documents governed by different access-control policies. Recent search-preserving geometric approaches enforce such access control by structuring the embedding space so that transformed embeddings, which we call protected representations, remain retrievable without exposing information across policy boundaries.
+  We provide a unified security analysis of this paradigm, covering policy isolation, representation confidentiality, query forgery resistance, and policy-membership hiding. We consider both a curious cloud service provider observing the protected representations stored in the vector database and a curious user holding aligned pairs of original embeddings and protected representations. Evaluating the available implementations of the works proposing these geometric transformation mechanisms across three encoders, we find that geometric transformations preserve retrieval utility and provide strong policy isolation, but do not provide the other security properties. A curious user can recover the original embeddings from a few hundred pairs and forge policy-compatible queries at a higher cost that grows with encoder dimension for secret per-policy transformations. Moreover, policy-dependent geometry can leak policy membership even when unauthorized retrieval is prevented. These results show that policy isolation, confidentiality, forgery resistance, and membership hiding are distinct security objectives.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T13:25:54Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Steve Nouyep</name>
+    </author>
+    <author>
+      <name>Maxime Puys</name>
+    </author>
+    <author>
+      <name>Sébastien Salva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.10750v1</id>
+    <title>An Efficient Encryption Scheme with Verifiable Outsourced Decryption in Mobile Cloud Computing</title>
+    <updated>2018-10-25T07:46:27Z</updated>
+    <link href="https://arxiv.org/abs/1810.10750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.10750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing number of mobile applications and the popularity of cloud computing, the combination of these two techniques that named mobile cloud computing (MCC) attracts great attention in recent years. A promising public key encryption scheme, Attribute-Based Encryption (ABE), especially the Ciphertext Policy Attribute-Based Encryption (CP-ABE), has been used for realizing fine-grained access control on encrypted data stored in MCC. However, the computational overhead of encryption and decryption grow with the complexity of the access policy. Thus, maintaining data security as well as efficiency of data processing in MCC are important and challenging issues. In this paper, we propose an efficient encryption method based on CP-ABE, which can lower the overhead on data owners. To further reduce the decryption overhead on data receivers, we additionally propose a verifiable outsourced decryption scheme. By security analysis and performance evaluation, the proposed scheme is proved to be secure as well as efficient.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-25T07:46:27Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Jing Li</name>
+    </author>
+    <author>
+      <name>Zhitao Guan</name>
+    </author>
+    <author>
+      <name>Xiaojiang Du</name>
+    </author>
+    <author>
+      <name>Zijian Zhang</name>
+    </author>
+    <author>
+      <name>Jun Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.01966v2</id>
+    <title>Optimizing Spot Instance Reliability and Security Using Cloud-Native Data and Tools</title>
+    <updated>2025-03-06T16:26:41Z</updated>
+    <link href="https://arxiv.org/abs/2502.01966v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01966v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper represents "Cloudlab", a comprehensive, cloud - native laboratory designed to support network security research and training. Built on Google Cloud and adhering to GitOps methodologies, Cloudlab facilitates the the creation, testing, and deployment of secure, containerized workloads using Kubernetes and serverless architectures. The lab integrates tools like Palo Alto Networks firewalls, Bridgecrew for "Security as Code," and automated GitHub workflows to establish a robust Continuous Integration/Continuous Machine Learning pipeline. By providing an adaptive and scalable environment, Cloudlab supports advanced security concepts such as role-based access control, Policy as Code, and container security. This initiative enables data scientists and engineers to explore cutting-edge practices in a dynamic cloud-native ecosystem, fostering innovation and improving operational resilience in modern IT infrastructures.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-04T03:25:01Z</published>
+    <arxiv:comment>7 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Muhammad Saqib</name>
+    </author>
+    <author>
+      <name>Shubham Malhotra</name>
+    </author>
+    <author>
+      <name>Dipkumar Mehta</name>
+    </author>
+    <author>
+      <name>Jagdish Jangid</name>
+    </author>
+    <author>
+      <name>Fnu Yashu</name>
+    </author>
+    <author>
+      <name>Sachin Dixit</name>
+    </author>
+    <arxiv:doi>10.52783/jisem.v10i14s.2387</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.52783/jisem.v10i14s.2387" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1503.08115v1</id>
+    <title>A Distributed Approach to Privacy on the Cloud</title>
+    <updated>2015-03-27T15:58:31Z</updated>
+    <link href="https://arxiv.org/abs/1503.08115v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.08115v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The increasing adoption of Cloud-based data processing and storage poses a number of privacy issues. Users wish to preserve full control over their sensitive data and cannot accept it to be fully accessible to an external storage provider. Previous research in this area was mostly addressed at techniques to protect data stored on untrusted database servers; however, I argue that the Cloud architecture presents a number of specific problems and issues. This dissertation contains a detailed analysis of open issues. To handle them, I present a novel approach where confidential data is stored in a highly distributed partitioned database, partly located on the Cloud and partly on the clients. In my approach, data can be either private or shared; the latter is shared in a secure manner by means of simple grant-and-revoke permissions. I have developed a proof-of-concept implementation using an in-memory RDBMS with row-level data encryption in order to achieve fine-grained data access control. This type of approach is rarely adopted in conventional outsourced RDBMSs because it requires several complex steps. Benchmarks of my proofof-concept implementation show that my approach overcomes most of the problems.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-27T15:58:31Z</published>
+    <arxiv:comment>PhD Thesis in Computer Science at University of Milan - Italy 2012 March 6th</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Francesco Pagano</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1506.04391v3</id>
+    <title>CamFlow: Managed Data-sharing for Cloud Services</title>
+    <updated>2015-12-21T15:35:09Z</updated>
+    <link href="https://arxiv.org/abs/1506.04391v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1506.04391v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A model of cloud services is emerging whereby a few trusted providers manage the underlying hardware and communications whereas many companies build on this infrastructure to offer higher level, cloud-hosted PaaS services and/or SaaS applications. From the start, strong isolation between cloud tenants was seen to be of paramount importance, provided first by virtual machines (VM) and later by containers, which share the operating system (OS) kernel. Increasingly it is the case that applications also require facilities to effect isolation and protection of data managed by those applications. They also require flexible data sharing with other applications, often across the traditional cloud-isolation boundaries; for example, when government provides many related services for its citizens on a common platform. Similar considerations apply to the end-users of applications. But in particular, the incorporation of cloud services within `Internet of Things' architectures is driving the requirements for both protection and cross-application data sharing.
+  These concerns relate to the management of data. Traditional access control is application and principal/role specific, applied at policy enforcement points, after which there is no subsequent control over where data flows; a crucial issue once data has left its owner's control by cloud-hosted applications and within cloud-services. Information Flow Control (IFC), in addition, offers system-wide, end-to-end, flow control based on the properties of the data. We discuss the potential of cloud-deployed IFC for enforcing owners' dataflow policy with regard to protection and sharing, as well as safeguarding against malicious or buggy software. In addition, the audit log associated with IFC provides transparency, giving configurable system-wide visibility over data flows. [...]</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-06-14T13:20:42Z</published>
+    <arxiv:comment>14 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Thomas F. J. -M. Pasquier</name>
+    </author>
+    <author>
+      <name>Jatinder Singh</name>
+    </author>
+    <author>
+      <name>David Eyers</name>
+    </author>
+    <author>
+      <name>Jean Bacon</name>
+    </author>
+    <arxiv:doi>10.1109/TCC.2015.2489211</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TCC.2015.2489211" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.18377v2</id>
+    <title>PlanTwin: Privacy-Preserving Planning Abstractions for Cloud-Assisted LLM Agents</title>
+    <updated>2026-03-20T12:22:16Z</updated>
+    <link href="https://arxiv.org/abs/2603.18377v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.18377v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cloud-hosted large language models (LLMs) have become the de facto planners in agentic systems, coordinating tools and guiding execution over local environments. In many deployments, however, the environment being planned over is private, containing source code, files, credentials, and metadata that cannot be exposed to the cloud. Existing solutions address adjacent concerns, such as execution isolation, access control, or confidential inference, but they do not control what cloud planners observe during planning: within the permitted scope, \textit{raw environment state is still exposed}.
+  We introduce PlanTwin, a privacy-preserving architecture for cloud-assisted planning without exposing raw local context. The key idea is to project the real environment into a \textit{planning-oriented digital twin}: a schema-constrained and de-identified abstract graph that preserves planning-relevant structure while removing reconstructable details. The cloud planner operates solely on this sanitized twin through a bounded capability interface, while a local gatekeeper enforces safety policies and cumulative disclosure budgets. We further formalize the privacy-utility trade-off as a capability granularity problem, define architectural privacy goals using $(k,δ)$-anonymity and $ε$-unlinkability, and mitigate compositional leakage through multi-turn disclosure control.
+  We implement PlanTwin as middleware between local agents and cloud planners and evaluate it on 60 agentic tasks across ten domains with four cloud planners. PlanTwin achieves full sensitive-item non-disclosure (SND = 1.0) while maintaining planning quality close to full-context systems: three of four planners achieve PQS $&gt; 0.79$, and the full pipeline incurs less than 2.2\% utility loss.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-19T00:32:53Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Guangsheng Yu</name>
+    </author>
+    <author>
+      <name>Qin Wang</name>
+    </author>
+    <author>
+      <name>Rui Lang</name>
+    </author>
+    <author>
+      <name>Shuai Su</name>
+    </author>
+    <author>
+      <name>Xu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.11096v1</id>
+    <title>Key-Aggregate Searchable Encryption, Revisited: Formal Foundations for Cloud Applications, and Their Implementation</title>
+    <updated>2019-08-29T08:30:30Z</updated>
+    <link href="https://arxiv.org/abs/1908.11096v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.11096v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the use of a cloud storage, sharing of data with efficient access control is an important requirement in addition to data security and privacy. Cui et al. (IEEE Trans. on Comp. 2016) proposed \textit{key-aggregate searchable encryption (KASE)}, which allows a data owner to issue an \textit{aggregate key} that enables a user to search in an authorized subset of encrypted files by generating an encrypted keyword called \textit{trapdoor}. While the idea of KASE is elegant, to the best of our knowledge, its security has never been discussed formally. In this paper, we discuss the security of KASE formally and propose provably secure schemes. The construction of a secure KASE scheme is non-trivial, and we will show that the KASE scheme of Cui et al. is insecure under our definitions. We first introduce our provably secure scheme, named \textit{first construction}, with respect to encrypted files and aggregate keys in a single-server setting. In comparison with the scheme of Cui et al., the first construction is secure without increased computational costs. Then, we introduce another provably secure scheme, named \textit{main construction}, with respect to trapdoors in a two-server setting. The main construction guarantees the privacy of a search, encrypted files, and aggregate keys. Considering 5,000 encrypted files, the first construction can finish search within three seconds and the main construction can finish search within six seconds.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-29T08:30:30Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>IEEE Access (Volume: 8, Issue:1. 20 January 2020)</arxiv:journal_ref>
+    <author>
+      <name>Masahiro Kamimura</name>
+    </author>
+    <author>
+      <name>Naoto Yanai</name>
+    </author>
+    <author>
+      <name>Shingo Okamura</name>
+    </author>
+    <author>
+      <name>Jason Paul Cruz</name>
+    </author>
+    <arxiv:doi>10.1109/ACCESS.2020.2967793</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ACCESS.2020.2967793" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1410.6593v1</id>
+    <title>Cloud-based Privacy Preserving Image Storage, Sharing and Search</title>
+    <updated>2014-10-24T06:44:59Z</updated>
+    <link href="https://arxiv.org/abs/1410.6593v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1410.6593v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High-resolution cameras produce huge volume of high quality images everyday. It is extremely challenging to store, share and especially search those huge images, for which increasing number of cloud services are presented to support such functionalities. However, images tend to contain rich sensitive information (\eg, people, location and event), and people's privacy concerns hinder their readily participation into the services provided by untrusted third parties. In this work, we introduce PIC: a Privacy-preserving large-scale Image search system on Cloud. Our system enables efficient yet secure content-based image search with fine-grained access control, and it also provides privacy-preserving image storage and sharing among users. Users can specify who can/cannot search on their images when using the system, and they can search on others' images if they satisfy the condition specified by the image owners. Majority of the computationally intensive jobs are outsourced to the cloud side, and users only need to submit the query and receive the result throughout the entire image search. Specially, to deal with massive images, we design our system suitable for distributed and parallel computation and introduce several optimizations to further expedite the search process. We implement a prototype of PIC including both cloud side and client side. The cloud side is a cluster of computers with distributed file system (Hadoop HDFS) and MapReduce architecture (Hadoop MapReduce). The client side is built for both Windows OS laptops and Android phones. We evaluate the prototype system with large sets of real-life photos. Our security analysis and evaluation results show that PIC successfully protect the image privacy at a low cost of computation and communication.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-10-24T06:44:59Z</published>
+    <arxiv:comment>15 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Lan Zhang</name>
+    </author>
+    <author>
+      <name>Taeho Jung</name>
+    </author>
+    <author>
+      <name>Puchun Feng</name>
+    </author>
+    <author>
+      <name>Xiang-Yang Li</name>
+    </author>
+    <author>
+      <name>Yunhao Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.07836v1</id>
+    <title>Optimizing Intra-Container Communication with Memory Protection Keys: A Novel Approach to Secure and Efficient Microservice Interaction</title>
+    <updated>2025-05-04T13:34:56Z</updated>
+    <link href="https://arxiv.org/abs/2505.07836v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.07836v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In modern cloud-native applications, microservices are commonly deployed in containerized environments to ensure scalability and flexibility. However, inter-process communication (IPC) between co-located microservices often suffers from significant overhead, especially when traditional networking protocols are employed within containers. This paper introduces a novel approach, MPKLink, leveraging Intel Memory Protection Keys (MPK) to enhance intra-container communication efficiency while ensuring security. By utilizing shared memory with MPK-based access control, we eliminate unnecessary networking latencies, leading to reduced resource consumption and faster response times. We present a comprehensive evaluation of MPKLink, demonstrating its superior performance over conventional methods such as REST and gRPC within microservice architectures. Furthermore, we explore the integration of this approach with existing container orchestration platforms, showcasing its seamless adoption in real-world deployment scenarios. This work provides a transformative solution for developers looking to optimize communication in microservices while maintaining the integrity and security of containerized applications.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-04T13:34:56Z</published>
+    <arxiv:comment>7 pages, 3 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Fnu Yashu</name>
+    </author>
+    <author>
+      <name>Shubham Malhotra</name>
+    </author>
+    <author>
+      <name>Muhammad Saqib</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2001.04490v1</id>
+    <title>A Blockchain-Encryption-Based Approach to Protect Fog Federations from Rogue Nodes</title>
+    <updated>2020-01-13T19:01:50Z</updated>
+    <link href="https://arxiv.org/abs/2001.04490v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.04490v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>People have used cloud computing approach to store their data remotely. As auspicious as this approach is, it brings forth many challenges: from data security to time latency issues with data computation as well as delivery to end users. Fog computing has emerged as an extension for cloud computing to bring data processing and storage close to end-users; however, it minimizes the time latency issue but still suffers from data security challenges. For instance, when a fog node providing services to end users is compromised, the users' data security can be violated. Thus, this paper proposes a secure and fine-grained data access control scheme by integrating the CP-ABE algorithm and blockchain concept to prevent fog nodes from violating end users' data security in a situation where a compromised fog node is being ousted. We also classify the fog nodes into fog federations, based on their attributes such as services and locations, to minimize the time latency and communication overhead between fog nodes and cloud server. Further, the exploitation and integration of the blockchain concept and the CP-ABE algorithm enables fog nodes in the same fog federation to perform the authorization process in a distributed manner. In addition, to solve time latency and communication overhead problems, we equip every fog node with an off-chain database to store most frequently accessed data files for specific time, and with an on-chain access control policies table (On-chain Files Tracking Table) which must be protected from being tampered by malicious (rogue) fog nodes. Therefore, blockchain plays a vital role here as it is tamper-proof by nature. We demonstrate our scheme's efficiency and feasibility by designing algorithms and conducting a security analysis. The provided analysis shows that the proposed scheme is efficient and feasible in ousting malicious (rogue) fog nodes.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-13T19:01:50Z</published>
+    <arxiv:comment>8 pages, accepted at 3rd CSNet 2019 Cyber Security in Networking Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mohammed Alshehri</name>
+    </author>
+    <author>
+      <name>Brajendra Panda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.00599v1</id>
+    <title>Secure outsourced calculations with homomorphic encryption</title>
+    <updated>2018-12-03T08:27:14Z</updated>
+    <link href="https://arxiv.org/abs/1812.00599v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.00599v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rapid development of cloud computing, the privacy security incidents occur frequently, especially data security issues. Cloud users would like to upload their sensitive information to cloud service providers in encrypted form rather than the raw data, and to prevent the misuse of data. The main challenge is to securely process or analyze these encrypted data without disclosing any useful information, and to achieve the rights management efficiently. In this paper, we propose the encrypted data processing protocols for cloud computing by utilizing additively homomorphic encryption and proxy cryptography. For the traditional homomorphic encryption schemes with many limitations, which are not suitable for cloud computing applications. We simulate a cloud computing scenario with flexible access control and extend the original homomorphic cryptosystem to suit our scenario by supporting various arithmetical calculations. We also prove the correctness and security of our protocols, and analyze the advantages and performance by comparing with some latest works.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-03T08:27:14Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>Advanced Computing: An International Journal (ACIJ), Vol.9, No.6, November 2018</arxiv:journal_ref>
+    <author>
+      <name>Qi Wang</name>
+    </author>
+    <author>
+      <name>Dehua Zhou</name>
+    </author>
+    <author>
+      <name>Yanling Li</name>
+    </author>
+    <arxiv:doi>10.5121/acij.2018.9601</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/acij.2018.9601" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.07864v1</id>
+    <title>Secure Data Access for Wireless Body Sensor Networks</title>
+    <updated>2018-10-25T07:49:15Z</updated>
+    <link href="https://arxiv.org/abs/1811.07864v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.07864v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, with the support of mobile cloud computing, a large number of health related data collected from various body sensor networks can be managed efficiently. However, to ensure data security and data privacy in cloud-integrated body sensor networks is an important and challenging issue. In this paper, we present a novel secure access control mechanism Mask Certificate Attribute Based Encryption for cloud integrated body sensor networks. A specific signature is designed to mask the plaintext, then the masked data can be securely outsourced to cloud severs. An authorization certificate composing of the signature and related privilege items is constructed that is used to grant privileges to data receivers. To ensure security, a unique value is chosen to mask the certificate for each data receiver. The analysis shows that the proposed scheme has less computational cost and storage cost compared with other popular models.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-25T07:49:15Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zhitao Guan</name>
+    </author>
+    <author>
+      <name>Tingting Yang</name>
+    </author>
+    <author>
+      <name>Xiaojiang Du</name>
+    </author>
+    <author>
+      <name>Mohsen Guizani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.09559v1</id>
+    <title>Identity and Access Management for the Computing Continuum</title>
+    <updated>2025-06-11T09:45:25Z</updated>
+    <link href="https://arxiv.org/abs/2506.09559v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.09559v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The computing continuum introduces new challenges for access control due to its dynamic, distributed, and heterogeneous nature. In this paper, we propose a Zero-Trust (ZT) access control solution that leverages decentralized identification and authentication mechanisms based on Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs). Additionally, we employ Relationship-Based Access Control (ReBAC) to define policies that capture the evolving trust relationships inherent in the continuum. Through a proof-of-concept implementation, we demonstrate the feasibility and efficiency of our solution, highlighting its potential to enhance security and trust in decentralized environments.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-11T09:45:25Z</published>
+    <arxiv:comment>Proceedings of the 2nd International Workshop on MetaOS for the Cloud-Edge-IoT Continuum, pp 33-39. 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Chalima Dimitra Nassar Kyriakidou</name>
+    </author>
+    <author>
+      <name>Athanasia Maria Papathanasiou</name>
+    </author>
+    <author>
+      <name>Vasilios A. Siris</name>
+    </author>
+    <author>
+      <name>Nikos Fotiou</name>
+    </author>
+    <author>
+      <name>George C. Polyzos</name>
+    </author>
+    <author>
+      <name>Eduardo Cánovas Martínez</name>
+    </author>
+    <author>
+      <name>Antonio Skarmeta</name>
+    </author>
+    <arxiv:doi>10.1145/3721889.372192</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3721889.372192" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.20260v1</id>
+    <title>SA2FE: A Secure, Anonymous, Auditable, and Fair Edge Computing Service Offloading Framework</title>
+    <updated>2025-04-28T21:05:03Z</updated>
+    <link href="https://arxiv.org/abs/2504.20260v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.20260v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The inclusion of pervasive computing devices in a democratized edge computing ecosystem can significantly expand the capability and coverage of near-end computing for large-scale applications. However, offloading user tasks to heterogeneous and decentralized edge devices comes with the dual risk of both endangered user data security and privacy due to the curious base station or malicious edge servers, and unfair offloading and malicious attacks targeting edge servers from other edge servers and/or users. Existing solutions to edge access control and offloading either rely on "always-on" cloud servers with reduced edge benefits or fail to protect sensitive user service information. To address these challenges, this paper presents SA2FE, a novel framework for edge access control, offloading and accounting. We design a rerandomizable puzzle primitive and a corresponding scheme to protect sensitive service information from eavesdroppers and ensure fair offloading decisions, while a blind token-based scheme safeguards user privacy, prevents double spending, and ensures usage accountability. The security of SA2FE is proved under the Universal Composability framework, and its performance and scalability are demonstrated with implementation on commodity mobile devices and edge servers.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-28T21:05:03Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Xiaojian Wang</name>
+    </author>
+    <author>
+      <name>Huayue Gu</name>
+    </author>
+    <author>
+      <name>Zhouyu Li</name>
+    </author>
+    <author>
+      <name>Fangtong Zhou</name>
+    </author>
+    <author>
+      <name>Ruozhou Yu</name>
+    </author>
+    <author>
+      <name>Dejun Yang</name>
+    </author>
+    <author>
+      <name>Guoliang Xue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.12610v1</id>
+    <title>Partially Trusting the Service Mesh Control Plane</title>
+    <updated>2022-10-23T04:02:12Z</updated>
+    <link href="https://arxiv.org/abs/2210.12610v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.12610v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Zero Trust is a novel cybersecurity model that focuses on continually evaluating trust to prevent the initiation and horizontal spreading of attacks. A cloud-native Service Mesh is an example of Zero Trust Architecture that can filter out external threats. However, the Service Mesh does not shield the Application Owner from internal threats, such as a rogue administrator of the cluster where their application is deployed. In this work, we are enhancing the Service Mesh to allow the definition and reinforcement of a Verifiable Configuration that is defined and signed off by the Application Owner. Backed by automated digital signing solutions and confidential computing technologies, the Verifiable Configuration allows changing the trust model of the Service Mesh, from the data plane fully trusting the control plane to partially trusting it. This lets the application benefit from all the functions provided by the Service Mesh (resource discovery, traffic management, mutual authentication, access control, observability), while ensuring that the Cluster Administrator cannot change the state of the application in a way that was not intended by the Application Owner.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-23T04:02:12Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Constantin Adam</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Abdulhamid Adebayo</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hubertus Franke</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Edward Snible</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tobin Feldman-Fitzthum</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>James Cadden</name>
+      <arxiv:affiliation>IBM T.J. Watson Research Center</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nerla Jean-Louis</name>
+      <arxiv:affiliation>University of Illinois at Urbana-Champaign</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.18411v3</id>
+    <title>Federated Single Sign-On and Zero Trust Co-design for AI and HPC Digital Research Infrastructures</title>
+    <updated>2024-11-26T06:56:16Z</updated>
+    <link href="https://arxiv.org/abs/2410.18411v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.18411v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scientific workflows have become highly heterogenous, leveraging distributed facilities such as High Performance Computing (HPC), Artificial Intelligence (AI), Machine Learning (ML), scientific instruments (data-driven pipelines) and edge computing. As a result, Identity and Access Management (IAM) and Cybersecurity challenges across the diverse hardware and software stacks are growing. Nevertheless, scientific productivity relies on lowering access barriers via seamless, single sign-on (SSO) and federated login while ensuring access controls and compliance. We present an implementation of a federated IAM solution, which is coupled with multiple layers of security controls, multi-factor authentication, cloud-native protocols, and time-limited role-based access controls (RBAC) that has been co-designed and deployed for the Isambard-AI and HPC supercomputing Digital Research Infrastructures (DRIs) in the UK. Isambard DRIs as a national research resource are expected to comply with regulatory frameworks. Implementation details for monitoring, alerting and controls are outlined in the paper alongside selected user stories for demonstrating IAM workflows for different roles.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-24T03:57:45Z</published>
+    <arxiv:comment>9 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Sadaf R. Alam</name>
+    </author>
+    <author>
+      <name>Christopher Woods</name>
+    </author>
+    <author>
+      <name>Matt Williams</name>
+    </author>
+    <author>
+      <name>Dave Moore</name>
+    </author>
+    <author>
+      <name>Isaac Prior</name>
+    </author>
+    <author>
+      <name>Ethan Williams</name>
+    </author>
+    <author>
+      <name>Anna Price</name>
+    </author>
+    <author>
+      <name>James Womack</name>
+    </author>
+    <author>
+      <name>Simon McIntosh-Smith</name>
+    </author>
+    <author>
+      <name>Fan Yang-Turner</name>
+    </author>
+    <author>
+      <name>Matt Pryor</name>
+    </author>
+    <author>
+      <name>Ilja Livenson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.11572v1</id>
+    <title>Lic-Sec: an enhanced AppArmor Docker security profile generator</title>
+    <updated>2020-09-24T09:42:56Z</updated>
+    <link href="https://arxiv.org/abs/2009.11572v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.11572v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Along with the rapid development of cloud computing technology, containerization technology has drawn much attention from both industry and academia. In this paper, we perform a comparative measurement analysis of Docker-sec, which is a Linux Security Module proposed in 2018, and a new AppArmor profile generator called Lic-Sec, which combines Docker-sec with a modified version of LiCShield, which is also a Linux Security Module proposed in 2015. Docker-sec and LiCShield can be used to enhance Docker container security based on mandatory access control and allows protection of the container without manually configurations. Lic-Sec brings together their strengths and provides stronger protection. We evaluate the effectiveness and performance of Docker-sec and Lic-Sec by testing them with real-world attacks. We generate an exploit database with 42 exploits effective on Docker containers selected from the latest 400 exploits on Exploit-db. We launch these exploits on containers spawned with Docker-sec and Lic-Sec separately. Our evaluations show that for demanding images, Lic-Sec gives protection for all privilege escalation attacks for which Docker-sec failed to give protection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-24T09:42:56Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Hui Zhu</name>
+    </author>
+    <author>
+      <name>Christian Gehrmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.09550v1</id>
+    <title>Enabling Multi-Client Authorization in Dynamic SSE</title>
+    <updated>2026-03-10T11:59:00Z</updated>
+    <link href="https://arxiv.org/abs/2603.09550v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.09550v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Outsourcing encrypted data to the cloud creates a fundamental tension between data privacy and functional searchability. Current Searchable Symmetric Encryption (SSE) solutions frequently have significant limitations, such as excessive metadata leakage, or a lack of fine-grained access control. These issues restrict the scalability of secure searches in real-world applications where multiple clients require different levels of authorization. Our paper proposes MASSE, a dynamic multi-client SSE scheme incorporating attribute-based access control, which expands the OXT framework. With MASSE, clients are restricted sto searching for keywords authorized by their specific attribute sets, and the server remains unaware of the keywords and attributes. MASSE supports practical dynamic updates to documents, and client authorizations, including revocation, without requiring reencryption of the database or indices, or a large number of interactions. We formally prove the security of MASSE, that is, forward and backward privacy under a well-defined leakage profile, and token unforgeability. An experimental evaluation in a database containing 100 keywords, each associated with 150 documents, demonstrates the practical efficiency of MASSE. It takes less than two seconds to generate 10 to 100 keyword queries and 14 seconds to retrieve 50 matching documents. Theoretical results show that MASSE outperforms competing solutions, including OXT, and can be scaled to large encrypted databases. MASSE is also suitable for dynamic cloud deployments.
+  Keywords: Searchable Encryption, SSE, Multi-Client, Attribute Based SSE, Access Control, Revocation, OXT</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-10T11:59:00Z</published>
+    <arxiv:comment>16 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Seydina Ousmane Diallo</name>
+    </author>
+    <author>
+      <name>Maryline Laurent</name>
+    </author>
+    <author>
+      <name>Nesrine Kaaniche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.10582v2</id>
+    <title>Exploiting Kubernetes' Image Pull Implementation to Deny Node Availability</title>
+    <updated>2025-08-08T08:32:51Z</updated>
+    <link href="https://arxiv.org/abs/2401.10582v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.10582v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kubernetes (K8s) has grown in popularity over the past few years to become the de-facto standard for container orchestration in cloud-native environments. While research is not new to topics such as containerization and access control security, the Application Programming Interface (API) interactions between K8s and its runtime interfaces have not been studied thoroughly. In particular, the CRI-API is responsible for abstracting the container runtime, managing the creation and lifecycle of containers along with the downloads of the respective images. However, this decoupling of concerns and the abstraction of the container runtime renders K8s unaware of the status of the downloading process of the container images, obstructing the monitoring of the resources allocated to such process. In this paper, we discuss how this lack of status information can be exploited as a Denial of Service attack in a K8s cluster. We show how such attacks can impact worker nodes, generating up to 95% average CPU usage, prevent downloads of new container images, and increase I/O and network usage for a potentially unlimited amount of time. We argue that solving this problem would require a radical architectural change in the relationship between K8s and the CRI-API, which would be unfeasible in the short term. Thus, as a stopgap solution, we propose MAGI: an eBPF-based, proof-of-concept mitigation that detects and terminates potential attacks.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-19T09:49:53Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Luis Augusto Dias Knob</name>
+    </author>
+    <author>
+      <name>Matteo Franzil</name>
+    </author>
+    <author>
+      <name>Domenico Siracusa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.18155v1</id>
+    <title>eBPF-PATROL: Protective Agent for Threat Recognition and Overreach Limitation using eBPF in Containerized and Virtualized Environments</title>
+    <updated>2025-11-22T18:51:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.18155v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.18155v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing use and adoption of cloud and cloud-native computing, the underlying technologies (i.e., containerization and virtualization) have become foundational. However, strict isolation and maintaining runtime security in these environments has become increasingly challenging. Existing approaches like seccomp and Mandatory Access Control (MAC) frameworks offer some protection up to a limit, but often lack context awareness, syscall argument filtering, and adaptive enforcement, providing the ability to adjust decisions at runtime based on observed application behavior, workload changes, or detected anomalies rather than relying solely on static or predefined rules.This paper introduces eBPF-PATROL (eBPF-Protective Agent for Threat Recognition and Overreach Limitation), an extensible lightweight runtime security agent that uses extended Berkeley Packet Filter (eBPF) technology to monitor and enforce policies in containerized and virtualized environments. By intercepting system calls, analyzing execution context, and applying user-defined rules, eBPF-PATROL detects and prevents real-time boundary violations, such as reverse shells, privilege escalation, and container escape attempts. We describe the architecture, implementation, and evaluation of eBPF-PATROL, demonstrating its low overhead (&lt; 2.5 percent) and high detection accuracy across real-world attack scenarios.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.OS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-22T18:51:36Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Sangam Ghimire</name>
+    </author>
+    <author>
+      <name>Nirjal Bhurtel</name>
+    </author>
+    <author>
+      <name>Roshan Sahani</name>
+    </author>
+    <author>
+      <name>Sudan Jha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.13447v1</id>
+    <title>Blockchain-Enhanced Framework for Secure Third-Party Vendor Risk Management and Vigilant Security Controls</title>
+    <updated>2024-11-20T16:42:14Z</updated>
+    <link href="https://arxiv.org/abs/2411.13447v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.13447v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In an era of heightened digital interconnectedness, businesses increasingly rely on third-party vendors to enhance their operational capabilities. However, this growing dependency introduces significant security risks, making it crucial to develop a robust framework to mitigate potential vulnerabilities. This paper proposes a comprehensive secure framework for managing third-party vendor risk, integrating blockchain technology to ensure transparency, traceability, and immutability in vendor assessments and interactions. By leveraging blockchain, the framework enhances the integrity of vendor security audits, ensuring that vendor assessments remain up-to-date and tamperproof. This proposed framework leverages smart contracts to reduce human error while ensuring real-time monitoring of compliance and security controls. By evaluating critical security controls-such as data encryption, access control mechanisms, multi-factor authentication, and zero-trust architecture-this approach strengthens an organization's defense against emerging cyber threats. Additionally, continuous monitoring enabled by blockchain ensures the immutability and transparency of vendor compliance processes. In this paper, a case study on iHealth's transition to AWS Cloud demonstrates the practical implementation of the framework, showing a significant reduction in vulnerabilities and marked improvement in incident response times. Through the adoption of this blockchain-enabled approach, organizations can mitigate vendor risks, streamline compliance, and enhance their overall security posture.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-20T16:42:14Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Deepti Gupta</name>
+    </author>
+    <author>
+      <name>Lavanya Elluri</name>
+    </author>
+    <author>
+      <name>Avi Jain</name>
+    </author>
+    <author>
+      <name>Shafika Showkat Moni</name>
+    </author>
+    <author>
+      <name>Omer Aslan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2304.00127v1</id>
+    <title>Combining Blockchain and IOT for Decentralized Healthcare Data Management</title>
+    <updated>2023-03-31T20:55:34Z</updated>
+    <link href="https://arxiv.org/abs/2304.00127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.00127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of the Internet of Things (IoT) has resulted in a significant increase in research on e-health. As the amount of patient data grows, it has become increasingly challenging to protect patients' privacy. Patient data is commonly stored in the cloud, making it difficult for users to control and protect their information. Moreover, the recent rise in security and surveillance breaches in the healthcare industry has highlighted the need for a better approach to data storage and protection. Traditional models that rely on third-party control over patients' healthcare data are no longer reliable, as they have proven vulnerable to security breaches. To address these issues, blockchain technology has emerged as a promising solution. Blockchain-based protocols have the potential to provide a secure and efficient system for e-health applications that does not require trust in third-party intermediaries. The proposed protocol outlined in this paper uses a blockchain-based approach to manage patient data securely and efficiently. Unlike Bitcoin, which is primarily used for financial transactions, the protocol described here is designed specifically for e-health applications. It employs a consensus mechanism that is more suitable for resource constrained IoT devices, thereby reducing network costs and increasing efficiency. The proposed protocol also provides a privacy-preserving access control mechanism that enables patients to have more control over their healthcare data. By leveraging blockchain technology, the protocol ensures that only authorized individuals can access the patient's data, which helps prevent data breaches and other security issues. Finally, the security and privacy of the proposed protocol are analysed to ensure that it meets the necessary standards for data protection.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-31T20:55:34Z</published>
+    <arxiv:comment>17 pages, 1 figures, 3 table. arXiv admin note: substantial text overlap with arXiv:2109.14812</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <arxiv:journal_ref>International Journal on Cryptography and Information Security (IJCIS), Vol. 13, No.1, March 2023, Page 35-50</arxiv:journal_ref>
+    <author>
+      <name>Sajad Meisami</name>
+    </author>
+    <author>
+      <name>Sadaf Meisami</name>
+    </author>
+    <author>
+      <name>Melina Yousefi</name>
+    </author>
+    <author>
+      <name>Mohammad Reza Aref</name>
+    </author>
+    <arxiv:doi>10.5121/ijcis.2023.13102</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5121/ijcis.2023.13102" title="doi"/>
+  </entry>
+</feed>

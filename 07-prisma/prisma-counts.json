@@ -1,0 +1,68 @@
+{
+  "identification": {
+    "databases": {
+      "OpenAlex": 98,
+      "OpenAIRE": 59,
+      "arXiv": 31
+    },
+    "registers": {},
+    "other_sources": {
+      "Organizaciones y sitios web (NIST y Microsoft Learn)": 9
+    }
+  },
+  "removed_before_screening": {
+    "Registros duplicados eliminados": 25
+  },
+  "records_excluded_screening": 124,
+  "reports_not_retrieved": 19,
+  "reports_excluded": {
+    "E1: Fuera de alcance en modelos de nube (IaaS/PaaS/SaaS)": 2,
+    "E1/E2: Fuera de alcance y DOI no verificable": 1
+  },
+  "other_sources_not_retrieved": 0,
+  "other_sources_excluded": {},
+  "studies_included": 26,
+  "reports_included": 26,
+  "search_log": [
+    {
+      "source": "OpenAlex",
+      "platform": "OpenAlex API",
+      "query": "title.search:cloud AND \"access control\" AND (security OR \"zero trust\" OR forensic),publication_year:2018-2026,has_abstract:true,type:article",
+      "date_run": "2026-12-02",
+      "hits": 92,
+      "limits": "2018-2026, has_abstract:true, type:article"
+    },
+    {
+      "source": "OpenAlex",
+      "platform": "OpenAlex API",
+      "query": "title.search:\"shared responsibility\" AND cloud,publication_year:2018-2026,has_abstract:true,type:article",
+      "date_run": "2026-12-02",
+      "hits": 6,
+      "limits": "2018-2026, has_abstract:true, type:article"
+    },
+    {
+      "source": "OpenAIRE",
+      "platform": "OpenAIRE Graph API",
+      "query": "title=\"cloud access control zero trust\" AND date=2018-01-01..2026-12-31",
+      "date_run": "2026-12-02",
+      "hits": 50,
+      "limits": "2018-2026, publications"
+    },
+    {
+      "source": "OpenAIRE",
+      "platform": "OpenAIRE Graph API",
+      "query": "title=\"cloud shared responsibility security\" AND date=2018-01-01..2026-12-31",
+      "date_run": "2026-12-02",
+      "hits": 9,
+      "limits": "2018-2026, publications"
+    },
+    {
+      "source": "arXiv",
+      "platform": "arXiv API",
+      "query": "(cat:cs.CR OR cat:cs.DC) AND (all:cloud AND all:\"access control\" AND (all:\"zero trust\" OR all:\"data security\" OR all:\"shared responsibility\" OR all:container))",
+      "date_run": "2026-12-02",
+      "hits": 31,
+      "limits": "cs.CR, cs.DC"
+    }
+  ]
+}
